@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://arrive-accuracy-plenty-cope.trycloudflare.com/a/local-security-check/
+https://universities-johnny-innovation-farm.trycloudflare.com/a/local-security-check/
 
-[Click here to open](https://arrive-accuracy-plenty-cope.trycloudflare.com/a/local-security-check/)
+[Click here to open](https://universities-johnny-innovation-farm.trycloudflare.com/a/local-security-check/)
 
 - Local: http://127.0.0.1:8803/
 - Source: https://github.com/dipak5501/java-desksec
 - Last feature: Enhance Local Security Check Utility
-- Link updated: 2026-11-28T00:10:15.168Z
+- Link updated: 2026-12-01T09:23:55.052Z

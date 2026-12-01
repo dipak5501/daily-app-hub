@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://arrive-accuracy-plenty-cope.trycloudflare.com/a/local-crypto/
+https://universities-johnny-innovation-farm.trycloudflare.com/a/local-crypto/
 
-[Click here to open](https://arrive-accuracy-plenty-cope.trycloudflare.com/a/local-crypto/)
+[Click here to open](https://universities-johnny-innovation-farm.trycloudflare.com/a/local-crypto/)
 
 - Local: http://127.0.0.1:8791/
 - Source: https://github.com/dipak5501/crypto-tracker-local
 - Last feature: Local Crypto Tracker Enhancements
-- Link updated: 2026-11-28T00:10:14.972Z
+- Link updated: 2026-12-01T09:23:54.822Z

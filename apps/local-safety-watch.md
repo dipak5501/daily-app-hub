@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://arrive-accuracy-plenty-cope.trycloudflare.com/a/local-safety-watch/
+https://universities-johnny-innovation-farm.trycloudflare.com/a/local-safety-watch/
 
-[Click here to open](https://arrive-accuracy-plenty-cope.trycloudflare.com/a/local-safety-watch/)
+[Click here to open](https://universities-johnny-innovation-farm.trycloudflare.com/a/local-safety-watch/)
 
 - Local: http://127.0.0.1:8797/
 - Source: https://github.com/dipak5501/safety-watch
 - Last feature: Enhance Local Safety Watch with Community Feedback
-- Link updated: 2026-11-28T00:10:15.039Z
+- Link updated: 2026-12-01T09:23:54.956Z

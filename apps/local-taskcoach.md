@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://arrive-accuracy-plenty-cope.trycloudflare.com/a/local-taskcoach/
+https://universities-johnny-innovation-farm.trycloudflare.com/a/local-taskcoach/
 
-[Click here to open](https://arrive-accuracy-plenty-cope.trycloudflare.com/a/local-taskcoach/)
+[Click here to open](https://universities-johnny-innovation-farm.trycloudflare.com/a/local-taskcoach/)
 
 - Local: http://127.0.0.1:8809/
 - Source: —
 - Last feature: Enhance Local Task Management
-- Link updated: 2026-11-28T00:10:15.247Z
+- Link updated: 2026-12-01T09:23:55.140Z

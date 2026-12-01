@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://arrive-accuracy-plenty-cope.trycloudflare.com/a/flashcard-builder/
+https://universities-johnny-innovation-farm.trycloudflare.com/a/flashcard-builder/
 
-[Click here to open](https://arrive-accuracy-plenty-cope.trycloudflare.com/a/flashcard-builder/)
+[Click here to open](https://universities-johnny-innovation-farm.trycloudflare.com/a/flashcard-builder/)
 
 - Local: http://127.0.0.1:8798/
 - Source: https://github.com/dipak5501/lang-flashcards
 - Last feature: Enhance Flashcard Builder with Modern Features
-- Link updated: 2026-11-28T00:10:15.056Z
+- Link updated: 2026-12-01T09:23:54.976Z
