@@ -8,5 +8,5 @@ https://universities-johnny-innovation-farm.trycloudflare.com/a/cleanmydevice/
 
 - Local: http://127.0.0.1:8794/
 - Source: https://github.com/dipak5501/cleanmydevice-local
-- Last feature: Optimize Device Performance with Latest Trends
+- Last feature: Optimize Device Performance with CleanMyDevice
 - Link updated: 2026-12-01T09:23:54.860Z
