@@ -1,212 +1,212 @@
 {
-  "updatedAt": "2026-12-01T09:23:55.147Z",
+  "updatedAt": "2026-12-02T07:49:22.138Z",
   "apps": [
     {
       "slug": "clearinstall",
       "title": "ClearInstall",
       "repo": "dipak5501/clearinstall",
-      "url": "https://universities-johnny-innovation-farm.trycloudflare.com/a/clearinstall/",
+      "url": "https://explicit-enjoying-completed-cherry.trycloudflare.com/a/clearinstall/",
       "port": 8787,
       "lastFeature": "Enhance ClearInstall with Real-Time Dependency Risk Alerts",
-      "updatedAt": "2026-12-01T09:23:54.781Z"
+      "updatedAt": "2026-12-02T07:49:21.720Z"
     },
     {
       "slug": "codeclip",
       "title": "Code Snippet Clipper and Organizer",
       "repo": "dipak5501/codeclip-app",
-      "url": "https://universities-johnny-innovation-farm.trycloudflare.com/a/codeclip/",
+      "url": "https://explicit-enjoying-completed-cherry.trycloudflare.com/a/codeclip/",
       "port": 8788,
       "lastFeature": "Enhance CodeClip with Trend Signals",
-      "updatedAt": "2026-12-01T09:23:54.793Z"
+      "updatedAt": "2026-12-02T07:49:21.731Z"
     },
     {
       "slug": "local-wiki",
       "title": "Local Wiki Explorer",
       "repo": "dipak5501/localwiki-explorer",
-      "url": "https://universities-johnny-innovation-farm.trycloudflare.com/a/local-wiki/",
+      "url": "https://explicit-enjoying-completed-cherry.trycloudflare.com/a/local-wiki/",
       "port": 8789,
       "lastFeature": "Enhance Local Wiki Explorer with Public Trend Signals",
-      "updatedAt": "2026-12-01T09:23:54.803Z"
+      "updatedAt": "2026-12-02T07:49:21.741Z"
     },
     {
       "slug": "local-music",
       "title": "Local Music Explorer",
       "repo": "dipak5501/local-music-explorer",
-      "url": "https://universities-johnny-innovation-farm.trycloudflare.com/a/local-music/",
+      "url": "https://explicit-enjoying-completed-cherry.trycloudflare.com/a/local-music/",
       "port": 8790,
       "lastFeature": "Enhance Local Music Explorer",
-      "updatedAt": "2026-12-01T09:23:54.813Z"
+      "updatedAt": "2026-12-02T07:49:21.750Z"
     },
     {
       "slug": "local-crypto",
       "title": "Local Crypto Tracker",
       "repo": "dipak5501/crypto-tracker-local",
-      "url": "https://universities-johnny-innovation-farm.trycloudflare.com/a/local-crypto/",
+      "url": "https://explicit-enjoying-completed-cherry.trycloudflare.com/a/local-crypto/",
       "port": 8791,
       "lastFeature": "Enhance Local Crypto Tracker with Public Trend Signals",
-      "updatedAt": "2026-12-01T09:23:54.822Z"
+      "updatedAt": "2026-12-02T07:49:21.759Z"
     },
     {
       "slug": "local-artists",
       "title": "Local Artists Directory",
       "repo": "dipak5501/local-artists-directory",
-      "url": "https://universities-johnny-innovation-farm.trycloudflare.com/a/local-artists/",
+      "url": "https://explicit-enjoying-completed-cherry.trycloudflare.com/a/local-artists/",
       "port": 8792,
       "lastFeature": "Enhance Local Artists Directory",
-      "updatedAt": "2026-12-01T09:23:54.833Z"
+      "updatedAt": "2026-12-02T07:49:21.769Z"
     },
     {
       "slug": "codecleaner",
       "title": "Code Cleaner",
       "repo": "dipak5501/code-cleaner-app",
-      "url": "https://universities-johnny-innovation-farm.trycloudflare.com/a/codecleaner/",
+      "url": "https://explicit-enjoying-completed-cherry.trycloudflare.com/a/codecleaner/",
       "port": 8793,
       "lastFeature": "Optimize Code Snippets with Advanced Tools",
-      "updatedAt": "2026-12-01T09:23:54.845Z"
+      "updatedAt": "2026-12-02T07:49:21.779Z"
     },
     {
       "slug": "cleanmydevice",
       "title": "CleanMyDevice",
       "repo": "dipak5501/cleanmydevice-local",
-      "url": "https://universities-johnny-innovation-farm.trycloudflare.com/a/cleanmydevice/",
+      "url": "https://explicit-enjoying-completed-cherry.trycloudflare.com/a/cleanmydevice/",
       "port": 8794,
       "lastFeature": "Optimize Device Performance with CleanMyDevice",
-      "updatedAt": "2026-12-01T09:23:54.860Z"
+      "updatedAt": "2026-12-02T07:49:21.789Z"
     },
     {
       "slug": "privacy-guard",
       "title": "Privacy Guard",
       "repo": "dipak5501/privacy-guard",
-      "url": "https://universities-johnny-innovation-farm.trycloudflare.com/a/privacy-guard/",
+      "url": "https://explicit-enjoying-completed-cherry.trycloudflare.com/a/privacy-guard/",
       "port": 8795,
       "lastFeature": "Enhance Privacy Guard with Real-Time Monitoring Features",
-      "updatedAt": "2026-12-01T09:23:54.894Z"
+      "updatedAt": "2026-12-02T07:49:21.801Z"
     },
     {
       "slug": "local-safety",
       "title": "Local Safety Hub",
       "repo": "dipak5501/safety-hub",
-      "url": "https://universities-johnny-innovation-farm.trycloudflare.com/a/local-safety/",
+      "url": "https://explicit-enjoying-completed-cherry.trycloudflare.com/a/local-safety/",
       "port": 8796,
       "lastFeature": "Enhance Local Safety Hub with Trend Signals",
-      "updatedAt": "2026-12-01T09:23:54.930Z"
+      "updatedAt": "2026-12-02T07:49:21.812Z"
     },
     {
       "slug": "local-safety-watch",
       "title": "Local Safety Watch",
       "repo": "dipak5501/safety-watch",
-      "url": "https://universities-johnny-innovation-farm.trycloudflare.com/a/local-safety-watch/",
+      "url": "https://explicit-enjoying-completed-cherry.trycloudflare.com/a/local-safety-watch/",
       "port": 8797,
       "lastFeature": "Enhance Local Safety Watch with Trend Signals",
-      "updatedAt": "2026-12-01T09:23:54.956Z"
+      "updatedAt": "2026-12-02T07:49:21.823Z"
     },
     {
       "slug": "flashcard-builder",
       "title": "Flashcard Builder for Language Learning",
       "repo": "dipak5501/lang-flashcards",
-      "url": "https://universities-johnny-innovation-farm.trycloudflare.com/a/flashcard-builder/",
+      "url": "https://explicit-enjoying-completed-cherry.trycloudflare.com/a/flashcard-builder/",
       "port": 8798,
       "lastFeature": "Enhance Flashcard Builder for Language Learning",
-      "updatedAt": "2026-12-01T09:23:54.976Z"
+      "updatedAt": "2026-12-02T07:49:21.857Z"
     },
     {
       "slug": "local-eventfinder",
       "title": "Local Event Finder",
       "repo": "dipak5501/event-finder-local",
-      "url": "https://universities-johnny-innovation-farm.trycloudflare.com/a/local-eventfinder/",
+      "url": "https://explicit-enjoying-completed-cherry.trycloudflare.com/a/local-eventfinder/",
       "port": 8799,
       "lastFeature": "Enhance Local Event Finder",
-      "updatedAt": "2026-12-01T09:23:55.006Z"
+      "updatedAt": "2026-12-02T07:49:21.915Z"
     },
     {
       "slug": "py-taskbench",
       "title": "PyTaskBench",
       "repo": null,
-      "url": "https://universities-johnny-innovation-farm.trycloudflare.com/a/py-taskbench/",
+      "url": "https://explicit-enjoying-completed-cherry.trycloudflare.com/a/py-taskbench/",
       "port": 8800,
       "lastFeature": null,
-      "updatedAt": "2026-12-01T09:23:55.012Z"
+      "updatedAt": "2026-12-02T07:49:21.947Z"
     },
     {
       "slug": "java-desklist",
       "title": "Java DeskList",
       "repo": "dipak5501/java-desklist",
-      "url": "https://universities-johnny-innovation-farm.trycloudflare.com/a/java-desklist/",
+      "url": "https://explicit-enjoying-completed-cherry.trycloudflare.com/a/java-desklist/",
       "port": 8801,
       "lastFeature": "Enhance Java DeskList",
-      "updatedAt": "2026-12-01T09:23:55.025Z"
+      "updatedAt": "2026-12-02T07:49:21.962Z"
     },
     {
       "slug": "local-security-audit",
       "title": "Local Security Audit Tool",
       "repo": "dipak5501/sec-audit-tool",
-      "url": "https://universities-johnny-innovation-farm.trycloudflare.com/a/local-security-audit/",
+      "url": "https://explicit-enjoying-completed-cherry.trycloudflare.com/a/local-security-audit/",
       "port": 8802,
       "lastFeature": null,
-      "updatedAt": "2026-12-01T09:23:55.038Z"
+      "updatedAt": "2026-12-02T07:49:21.976Z"
     },
     {
       "slug": "local-security-check",
       "title": "Local Security Check Utility",
       "repo": "dipak5501/java-desksec",
-      "url": "https://universities-johnny-innovation-farm.trycloudflare.com/a/local-security-check/",
+      "url": "https://explicit-enjoying-completed-cherry.trycloudflare.com/a/local-security-check/",
       "port": 8803,
       "lastFeature": "Enhance Local Security Check Utility",
-      "updatedAt": "2026-12-01T09:23:55.052Z"
+      "updatedAt": "2026-12-02T07:49:21.993Z"
     },
     {
       "slug": "local-task-manager",
       "title": "Local Task Manager",
       "repo": "dipak5501/local-task-manager",
-      "url": "https://universities-johnny-innovation-farm.trycloudflare.com/a/local-task-manager/",
+      "url": "https://explicit-enjoying-completed-cherry.trycloudflare.com/a/local-task-manager/",
       "port": 8804,
       "lastFeature": null,
-      "updatedAt": "2026-12-01T09:23:55.064Z"
+      "updatedAt": "2026-12-02T07:49:22.007Z"
     },
     {
       "slug": "local-storyboard",
       "title": "Local Storyboard Creator",
       "repo": "dipak5501/local-storyboard-java",
-      "url": "https://universities-johnny-innovation-farm.trycloudflare.com/a/local-storyboard/",
+      "url": "https://explicit-enjoying-completed-cherry.trycloudflare.com/a/local-storyboard/",
       "port": 8805,
       "lastFeature": "Enhance Local Storyboard Creator",
-      "updatedAt": "2026-12-01T09:23:55.076Z"
+      "updatedAt": "2026-12-02T07:49:22.019Z"
     },
     {
       "slug": "local-storyteller",
       "title": "Local Storyteller",
       "repo": "dipak5501/local-storyteller",
-      "url": "https://universities-johnny-innovation-farm.trycloudflare.com/a/local-storyteller/",
+      "url": "https://explicit-enjoying-completed-cherry.trycloudflare.com/a/local-storyteller/",
       "port": 8806,
       "lastFeature": null,
-      "updatedAt": "2026-12-01T09:23:55.089Z"
+      "updatedAt": "2026-12-02T07:49:22.034Z"
     },
     {
       "slug": "local-agent",
       "title": "Local Agent Management Utility",
       "repo": "dipak5501/local-agent-manager",
-      "url": "https://universities-johnny-innovation-farm.trycloudflare.com/a/local-agent/",
+      "url": "https://explicit-enjoying-completed-cherry.trycloudflare.com/a/local-agent/",
       "port": 8807,
       "lastFeature": "Enhance Local Agent Management Utility",
-      "updatedAt": "2026-12-01T09:23:55.101Z"
+      "updatedAt": "2026-12-02T07:49:22.050Z"
     },
     {
       "slug": "py-taskcoach",
       "title": "Task Coach for Local Task Management",
       "repo": "dipak5501/task-coach-py",
-      "url": "https://universities-johnny-innovation-farm.trycloudflare.com/a/py-taskcoach/",
+      "url": "https://explicit-enjoying-completed-cherry.trycloudflare.com/a/py-taskcoach/",
       "port": 8808,
       "lastFeature": null,
-      "updatedAt": "2026-12-01T09:23:55.113Z"
+      "updatedAt": "2026-12-02T07:49:22.103Z"
     },
     {
       "slug": "local-taskcoach",
       "title": "Local Task Management and Checklist Tool",
       "repo": null,
-      "url": "https://universities-johnny-innovation-farm.trycloudflare.com/a/local-taskcoach/",
+      "url": "https://explicit-enjoying-completed-cherry.trycloudflare.com/a/local-taskcoach/",
       "port": 8809,
       "lastFeature": "Enhancements for Local Task Management Tool",
-      "updatedAt": "2026-12-01T09:23:55.140Z"
+      "updatedAt": "2026-12-02T07:49:22.135Z"
     }
   ]
 }

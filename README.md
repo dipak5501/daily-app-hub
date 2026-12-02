@@ -2,15 +2,15 @@
 
 Tap any URL below on your **phone or laptop**. No VPN.
 
-**Last refreshed:** 2026-12-01T09:23:55.147Z
+**Last refreshed:** 2026-12-02T07:49:22.138Z
 
 ## Live apps
 
 ### ClearInstall
 
-**https://universities-johnny-innovation-farm.trycloudflare.com/a/clearinstall/**
+**https://explicit-enjoying-completed-cherry.trycloudflare.com/a/clearinstall/**
 
-[Open ClearInstall](https://universities-johnny-innovation-farm.trycloudflare.com/a/clearinstall/)
+[Open ClearInstall](https://explicit-enjoying-completed-cherry.trycloudflare.com/a/clearinstall/)
 
 Source: https://github.com/dipak5501/clearinstall
 Local port: `127.0.0.1:8787`
@@ -19,9 +19,9 @@ Local port: `127.0.0.1:8787`
 
 ### Code Snippet Clipper and Organizer
 
-**https://universities-johnny-innovation-farm.trycloudflare.com/a/codeclip/**
+**https://explicit-enjoying-completed-cherry.trycloudflare.com/a/codeclip/**
 
-[Open Code Snippet Clipper and Organizer](https://universities-johnny-innovation-farm.trycloudflare.com/a/codeclip/)
+[Open Code Snippet Clipper and Organizer](https://explicit-enjoying-completed-cherry.trycloudflare.com/a/codeclip/)
 
 Source: https://github.com/dipak5501/codeclip-app
 Local port: `127.0.0.1:8788`
@@ -30,9 +30,9 @@ Local port: `127.0.0.1:8788`
 
 ### Local Wiki Explorer
 
-**https://universities-johnny-innovation-farm.trycloudflare.com/a/local-wiki/**
+**https://explicit-enjoying-completed-cherry.trycloudflare.com/a/local-wiki/**
 
-[Open Local Wiki Explorer](https://universities-johnny-innovation-farm.trycloudflare.com/a/local-wiki/)
+[Open Local Wiki Explorer](https://explicit-enjoying-completed-cherry.trycloudflare.com/a/local-wiki/)
 
 Source: https://github.com/dipak5501/localwiki-explorer
 Local port: `127.0.0.1:8789`
@@ -41,9 +41,9 @@ Local port: `127.0.0.1:8789`
 
 ### Local Music Explorer
 
-**https://universities-johnny-innovation-farm.trycloudflare.com/a/local-music/**
+**https://explicit-enjoying-completed-cherry.trycloudflare.com/a/local-music/**
 
-[Open Local Music Explorer](https://universities-johnny-innovation-farm.trycloudflare.com/a/local-music/)
+[Open Local Music Explorer](https://explicit-enjoying-completed-cherry.trycloudflare.com/a/local-music/)
 
 Source: https://github.com/dipak5501/local-music-explorer
 Local port: `127.0.0.1:8790`
@@ -52,9 +52,9 @@ Local port: `127.0.0.1:8790`
 
 ### Local Crypto Tracker
 
-**https://universities-johnny-innovation-farm.trycloudflare.com/a/local-crypto/**
+**https://explicit-enjoying-completed-cherry.trycloudflare.com/a/local-crypto/**
 
-[Open Local Crypto Tracker](https://universities-johnny-innovation-farm.trycloudflare.com/a/local-crypto/)
+[Open Local Crypto Tracker](https://explicit-enjoying-completed-cherry.trycloudflare.com/a/local-crypto/)
 
 Source: https://github.com/dipak5501/crypto-tracker-local
 Local port: `127.0.0.1:8791`
@@ -63,9 +63,9 @@ Local port: `127.0.0.1:8791`
 
 ### Local Artists Directory
 
-**https://universities-johnny-innovation-farm.trycloudflare.com/a/local-artists/**
+**https://explicit-enjoying-completed-cherry.trycloudflare.com/a/local-artists/**
 
-[Open Local Artists Directory](https://universities-johnny-innovation-farm.trycloudflare.com/a/local-artists/)
+[Open Local Artists Directory](https://explicit-enjoying-completed-cherry.trycloudflare.com/a/local-artists/)
 
 Source: https://github.com/dipak5501/local-artists-directory
 Local port: `127.0.0.1:8792`
@@ -74,9 +74,9 @@ Local port: `127.0.0.1:8792`
 
 ### Code Cleaner
 
-**https://universities-johnny-innovation-farm.trycloudflare.com/a/codecleaner/**
+**https://explicit-enjoying-completed-cherry.trycloudflare.com/a/codecleaner/**
 
-[Open Code Cleaner](https://universities-johnny-innovation-farm.trycloudflare.com/a/codecleaner/)
+[Open Code Cleaner](https://explicit-enjoying-completed-cherry.trycloudflare.com/a/codecleaner/)
 
 Source: https://github.com/dipak5501/code-cleaner-app
 Local port: `127.0.0.1:8793`
@@ -85,9 +85,9 @@ Local port: `127.0.0.1:8793`
 
 ### CleanMyDevice
 
-**https://universities-johnny-innovation-farm.trycloudflare.com/a/cleanmydevice/**
+**https://explicit-enjoying-completed-cherry.trycloudflare.com/a/cleanmydevice/**
 
-[Open CleanMyDevice](https://universities-johnny-innovation-farm.trycloudflare.com/a/cleanmydevice/)
+[Open CleanMyDevice](https://explicit-enjoying-completed-cherry.trycloudflare.com/a/cleanmydevice/)
 
 Source: https://github.com/dipak5501/cleanmydevice-local
 Local port: `127.0.0.1:8794`
@@ -96,9 +96,9 @@ Local port: `127.0.0.1:8794`
 
 ### Privacy Guard
 
-**https://universities-johnny-innovation-farm.trycloudflare.com/a/privacy-guard/**
+**https://explicit-enjoying-completed-cherry.trycloudflare.com/a/privacy-guard/**
 
-[Open Privacy Guard](https://universities-johnny-innovation-farm.trycloudflare.com/a/privacy-guard/)
+[Open Privacy Guard](https://explicit-enjoying-completed-cherry.trycloudflare.com/a/privacy-guard/)
 
 Source: https://github.com/dipak5501/privacy-guard
 Local port: `127.0.0.1:8795`
@@ -107,9 +107,9 @@ Local port: `127.0.0.1:8795`
 
 ### Local Safety Hub
 
-**https://universities-johnny-innovation-farm.trycloudflare.com/a/local-safety/**
+**https://explicit-enjoying-completed-cherry.trycloudflare.com/a/local-safety/**
 
-[Open Local Safety Hub](https://universities-johnny-innovation-farm.trycloudflare.com/a/local-safety/)
+[Open Local Safety Hub](https://explicit-enjoying-completed-cherry.trycloudflare.com/a/local-safety/)
 
 Source: https://github.com/dipak5501/safety-hub
 Local port: `127.0.0.1:8796`
@@ -118,9 +118,9 @@ Local port: `127.0.0.1:8796`
 
 ### Local Safety Watch
 
-**https://universities-johnny-innovation-farm.trycloudflare.com/a/local-safety-watch/**
+**https://explicit-enjoying-completed-cherry.trycloudflare.com/a/local-safety-watch/**
 
-[Open Local Safety Watch](https://universities-johnny-innovation-farm.trycloudflare.com/a/local-safety-watch/)
+[Open Local Safety Watch](https://explicit-enjoying-completed-cherry.trycloudflare.com/a/local-safety-watch/)
 
 Source: https://github.com/dipak5501/safety-watch
 Local port: `127.0.0.1:8797`
@@ -129,9 +129,9 @@ Local port: `127.0.0.1:8797`
 
 ### Flashcard Builder for Language Learning
 
-**https://universities-johnny-innovation-farm.trycloudflare.com/a/flashcard-builder/**
+**https://explicit-enjoying-completed-cherry.trycloudflare.com/a/flashcard-builder/**
 
-[Open Flashcard Builder for Language Learning](https://universities-johnny-innovation-farm.trycloudflare.com/a/flashcard-builder/)
+[Open Flashcard Builder for Language Learning](https://explicit-enjoying-completed-cherry.trycloudflare.com/a/flashcard-builder/)
 
 Source: https://github.com/dipak5501/lang-flashcards
 Local port: `127.0.0.1:8798`
@@ -140,9 +140,9 @@ Local port: `127.0.0.1:8798`
 
 ### Local Event Finder
 
-**https://universities-johnny-innovation-farm.trycloudflare.com/a/local-eventfinder/**
+**https://explicit-enjoying-completed-cherry.trycloudflare.com/a/local-eventfinder/**
 
-[Open Local Event Finder](https://universities-johnny-innovation-farm.trycloudflare.com/a/local-eventfinder/)
+[Open Local Event Finder](https://explicit-enjoying-completed-cherry.trycloudflare.com/a/local-eventfinder/)
 
 Source: https://github.com/dipak5501/event-finder-local
 Local port: `127.0.0.1:8799`
@@ -151,9 +151,9 @@ Local port: `127.0.0.1:8799`
 
 ### PyTaskBench
 
-**https://universities-johnny-innovation-farm.trycloudflare.com/a/py-taskbench/**
+**https://explicit-enjoying-completed-cherry.trycloudflare.com/a/py-taskbench/**
 
-[Open PyTaskBench](https://universities-johnny-innovation-farm.trycloudflare.com/a/py-taskbench/)
+[Open PyTaskBench](https://explicit-enjoying-completed-cherry.trycloudflare.com/a/py-taskbench/)
 
 Local port: `127.0.0.1:8800`
 
@@ -161,9 +161,9 @@ Local port: `127.0.0.1:8800`
 
 ### Java DeskList
 
-**https://universities-johnny-innovation-farm.trycloudflare.com/a/java-desklist/**
+**https://explicit-enjoying-completed-cherry.trycloudflare.com/a/java-desklist/**
 
-[Open Java DeskList](https://universities-johnny-innovation-farm.trycloudflare.com/a/java-desklist/)
+[Open Java DeskList](https://explicit-enjoying-completed-cherry.trycloudflare.com/a/java-desklist/)
 
 Source: https://github.com/dipak5501/java-desklist
 Local port: `127.0.0.1:8801`
@@ -172,9 +172,9 @@ Local port: `127.0.0.1:8801`
 
 ### Local Security Audit Tool
 
-**https://universities-johnny-innovation-farm.trycloudflare.com/a/local-security-audit/**
+**https://explicit-enjoying-completed-cherry.trycloudflare.com/a/local-security-audit/**
 
-[Open Local Security Audit Tool](https://universities-johnny-innovation-farm.trycloudflare.com/a/local-security-audit/)
+[Open Local Security Audit Tool](https://explicit-enjoying-completed-cherry.trycloudflare.com/a/local-security-audit/)
 
 Source: https://github.com/dipak5501/sec-audit-tool
 Local port: `127.0.0.1:8802`
@@ -183,9 +183,9 @@ Local port: `127.0.0.1:8802`
 
 ### Local Security Check Utility
 
-**https://universities-johnny-innovation-farm.trycloudflare.com/a/local-security-check/**
+**https://explicit-enjoying-completed-cherry.trycloudflare.com/a/local-security-check/**
 
-[Open Local Security Check Utility](https://universities-johnny-innovation-farm.trycloudflare.com/a/local-security-check/)
+[Open Local Security Check Utility](https://explicit-enjoying-completed-cherry.trycloudflare.com/a/local-security-check/)
 
 Source: https://github.com/dipak5501/java-desksec
 Local port: `127.0.0.1:8803`
@@ -194,9 +194,9 @@ Local port: `127.0.0.1:8803`
 
 ### Local Task Manager
 
-**https://universities-johnny-innovation-farm.trycloudflare.com/a/local-task-manager/**
+**https://explicit-enjoying-completed-cherry.trycloudflare.com/a/local-task-manager/**
 
-[Open Local Task Manager](https://universities-johnny-innovation-farm.trycloudflare.com/a/local-task-manager/)
+[Open Local Task Manager](https://explicit-enjoying-completed-cherry.trycloudflare.com/a/local-task-manager/)
 
 Source: https://github.com/dipak5501/local-task-manager
 Local port: `127.0.0.1:8804`
@@ -205,9 +205,9 @@ Local port: `127.0.0.1:8804`
 
 ### Local Storyboard Creator
 
-**https://universities-johnny-innovation-farm.trycloudflare.com/a/local-storyboard/**
+**https://explicit-enjoying-completed-cherry.trycloudflare.com/a/local-storyboard/**
 
-[Open Local Storyboard Creator](https://universities-johnny-innovation-farm.trycloudflare.com/a/local-storyboard/)
+[Open Local Storyboard Creator](https://explicit-enjoying-completed-cherry.trycloudflare.com/a/local-storyboard/)
 
 Source: https://github.com/dipak5501/local-storyboard-java
 Local port: `127.0.0.1:8805`
@@ -216,9 +216,9 @@ Local port: `127.0.0.1:8805`
 
 ### Local Storyteller
 
-**https://universities-johnny-innovation-farm.trycloudflare.com/a/local-storyteller/**
+**https://explicit-enjoying-completed-cherry.trycloudflare.com/a/local-storyteller/**
 
-[Open Local Storyteller](https://universities-johnny-innovation-farm.trycloudflare.com/a/local-storyteller/)
+[Open Local Storyteller](https://explicit-enjoying-completed-cherry.trycloudflare.com/a/local-storyteller/)
 
 Source: https://github.com/dipak5501/local-storyteller
 Local port: `127.0.0.1:8806`
@@ -227,9 +227,9 @@ Local port: `127.0.0.1:8806`
 
 ### Local Agent Management Utility
 
-**https://universities-johnny-innovation-farm.trycloudflare.com/a/local-agent/**
+**https://explicit-enjoying-completed-cherry.trycloudflare.com/a/local-agent/**
 
-[Open Local Agent Management Utility](https://universities-johnny-innovation-farm.trycloudflare.com/a/local-agent/)
+[Open Local Agent Management Utility](https://explicit-enjoying-completed-cherry.trycloudflare.com/a/local-agent/)
 
 Source: https://github.com/dipak5501/local-agent-manager
 Local port: `127.0.0.1:8807`
@@ -238,9 +238,9 @@ Local port: `127.0.0.1:8807`
 
 ### Task Coach for Local Task Management
 
-**https://universities-johnny-innovation-farm.trycloudflare.com/a/py-taskcoach/**
+**https://explicit-enjoying-completed-cherry.trycloudflare.com/a/py-taskcoach/**
 
-[Open Task Coach for Local Task Management](https://universities-johnny-innovation-farm.trycloudflare.com/a/py-taskcoach/)
+[Open Task Coach for Local Task Management](https://explicit-enjoying-completed-cherry.trycloudflare.com/a/py-taskcoach/)
 
 Source: https://github.com/dipak5501/task-coach-py
 Local port: `127.0.0.1:8808`
@@ -249,9 +249,9 @@ Local port: `127.0.0.1:8808`
 
 ### Local Task Management and Checklist Tool
 
-**https://universities-johnny-innovation-farm.trycloudflare.com/a/local-taskcoach/**
+**https://explicit-enjoying-completed-cherry.trycloudflare.com/a/local-taskcoach/**
 
-[Open Local Task Management and Checklist Tool](https://universities-johnny-innovation-farm.trycloudflare.com/a/local-taskcoach/)
+[Open Local Task Management and Checklist Tool](https://explicit-enjoying-completed-cherry.trycloudflare.com/a/local-taskcoach/)
 
 Local port: `127.0.0.1:8809`
 

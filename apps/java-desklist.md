@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://universities-johnny-innovation-farm.trycloudflare.com/a/java-desklist/
+https://explicit-enjoying-completed-cherry.trycloudflare.com/a/java-desklist/
 
-[Click here to open](https://universities-johnny-innovation-farm.trycloudflare.com/a/java-desklist/)
+[Click here to open](https://explicit-enjoying-completed-cherry.trycloudflare.com/a/java-desklist/)
 
 - Local: http://127.0.0.1:8801/
 - Source: https://github.com/dipak5501/java-desklist
 - Last feature: Enhance Java DeskList
-- Link updated: 2026-12-01T09:23:55.025Z
+- Link updated: 2026-12-02T07:49:21.962Z
