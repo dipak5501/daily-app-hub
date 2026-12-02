@@ -8,5 +8,5 @@ https://explicit-enjoying-completed-cherry.trycloudflare.com/a/local-security-ch
 
 - Local: http://127.0.0.1:8803/
 - Source: https://github.com/dipak5501/java-desksec
-- Last feature: Enhance Local Security Check Utility
+- Last feature: Enhancing Local Security Check Utility
 - Link updated: 2026-12-02T07:49:21.993Z
