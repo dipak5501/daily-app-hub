@@ -8,5 +8,5 @@ https://universities-johnny-innovation-farm.trycloudflare.com/a/local-taskcoach/
 
 - Local: http://127.0.0.1:8809/
 - Source: —
-- Last feature: Enhance Local Task Management
+- Last feature: Enhance Local Task Management Tool
 - Link updated: 2026-12-01T09:23:55.140Z

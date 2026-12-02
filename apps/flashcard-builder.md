@@ -8,5 +8,5 @@ https://universities-johnny-innovation-farm.trycloudflare.com/a/flashcard-builde
 
 - Local: http://127.0.0.1:8798/
 - Source: https://github.com/dipak5501/lang-flashcards
-- Last feature: Enhance Flashcard Builder for Language Learning
+- Last feature: Enhance Flashcard Builder with Trend Signals
 - Link updated: 2026-12-01T09:23:54.976Z
