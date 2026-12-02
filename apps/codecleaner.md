@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://explicit-enjoying-completed-cherry.trycloudflare.com/a/codecleaner/
+https://detailed-spoken-dealing-fan.trycloudflare.com/a/codecleaner/
 
-[Click here to open](https://explicit-enjoying-completed-cherry.trycloudflare.com/a/codecleaner/)
+[Click here to open](https://detailed-spoken-dealing-fan.trycloudflare.com/a/codecleaner/)
 
 - Local: http://127.0.0.1:8793/
 - Source: https://github.com/dipak5501/code-cleaner-app
 - Last feature: Optimize Code More Efficiently
-- Link updated: 2026-12-02T07:49:21.779Z
+- Link updated: 2026-12-02T22:22:04.287Z

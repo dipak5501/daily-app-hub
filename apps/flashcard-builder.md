@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://explicit-enjoying-completed-cherry.trycloudflare.com/a/flashcard-builder/
+https://detailed-spoken-dealing-fan.trycloudflare.com/a/flashcard-builder/
 
-[Click here to open](https://explicit-enjoying-completed-cherry.trycloudflare.com/a/flashcard-builder/)
+[Click here to open](https://detailed-spoken-dealing-fan.trycloudflare.com/a/flashcard-builder/)
 
 - Local: http://127.0.0.1:8798/
 - Source: https://github.com/dipak5501/lang-flashcards
 - Last feature: Enhance Flashcard Builder for Language Learning
-- Link updated: 2026-12-02T07:49:21.857Z
+- Link updated: 2026-12-02T22:22:04.733Z

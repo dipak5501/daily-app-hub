@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://explicit-enjoying-completed-cherry.trycloudflare.com/a/cleanmydevice/
+https://detailed-spoken-dealing-fan.trycloudflare.com/a/cleanmydevice/
 
-[Click here to open](https://explicit-enjoying-completed-cherry.trycloudflare.com/a/cleanmydevice/)
+[Click here to open](https://detailed-spoken-dealing-fan.trycloudflare.com/a/cleanmydevice/)
 
 - Local: http://127.0.0.1:8794/
 - Source: https://github.com/dipak5501/cleanmydevice-local
 - Last feature: Enhance CleanMyDevice
-- Link updated: 2026-12-02T07:49:21.789Z
+- Link updated: 2026-12-02T22:22:04.381Z
