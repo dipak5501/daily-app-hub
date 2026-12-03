@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://detailed-spoken-dealing-fan.trycloudflare.com/a/cleanmydevice/
+https://fields-drainage-biodiversity-oriented.trycloudflare.com/a/cleanmydevice/
 
-[Click here to open](https://detailed-spoken-dealing-fan.trycloudflare.com/a/cleanmydevice/)
+[Click here to open](https://fields-drainage-biodiversity-oriented.trycloudflare.com/a/cleanmydevice/)
 
 - Local: http://127.0.0.1:8794/
 - Source: https://github.com/dipak5501/cleanmydevice-local
 - Last feature: Enhance CleanMyDevice
-- Link updated: 2026-12-02T22:22:04.381Z
+- Link updated: 2026-12-03T22:22:32.918Z

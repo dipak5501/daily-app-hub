@@ -1,99 +1,99 @@
 # Direct links
 
-Updated: 2026-12-03T20:17:30.115Z
+Updated: 2026-12-03T22:22:33.277Z
 
 ## ClearInstall
 
-https://detailed-spoken-dealing-fan.trycloudflare.com/a/clearinstall/
+https://fields-drainage-biodiversity-oriented.trycloudflare.com/a/clearinstall/
 
 ## Code Snippet Clipper and Organizer
 
-https://detailed-spoken-dealing-fan.trycloudflare.com/a/codeclip/
+https://fields-drainage-biodiversity-oriented.trycloudflare.com/a/codeclip/
 
 ## Local Wiki Explorer
 
-https://detailed-spoken-dealing-fan.trycloudflare.com/a/local-wiki/
+https://fields-drainage-biodiversity-oriented.trycloudflare.com/a/local-wiki/
 
 ## Local Music Explorer
 
-https://detailed-spoken-dealing-fan.trycloudflare.com/a/local-music/
+https://fields-drainage-biodiversity-oriented.trycloudflare.com/a/local-music/
 
 ## Local Crypto Tracker
 
-https://detailed-spoken-dealing-fan.trycloudflare.com/a/local-crypto/
+https://fields-drainage-biodiversity-oriented.trycloudflare.com/a/local-crypto/
 
 ## Local Artists Directory
 
-https://detailed-spoken-dealing-fan.trycloudflare.com/a/local-artists/
+https://fields-drainage-biodiversity-oriented.trycloudflare.com/a/local-artists/
 
 ## Code Cleaner
 
-https://detailed-spoken-dealing-fan.trycloudflare.com/a/codecleaner/
+https://fields-drainage-biodiversity-oriented.trycloudflare.com/a/codecleaner/
 
 ## CleanMyDevice
 
-https://detailed-spoken-dealing-fan.trycloudflare.com/a/cleanmydevice/
+https://fields-drainage-biodiversity-oriented.trycloudflare.com/a/cleanmydevice/
 
 ## Privacy Guard
 
-https://detailed-spoken-dealing-fan.trycloudflare.com/a/privacy-guard/
+https://fields-drainage-biodiversity-oriented.trycloudflare.com/a/privacy-guard/
 
 ## Local Safety Hub
 
-https://detailed-spoken-dealing-fan.trycloudflare.com/a/local-safety/
+https://fields-drainage-biodiversity-oriented.trycloudflare.com/a/local-safety/
 
 ## Local Safety Watch
 
-https://detailed-spoken-dealing-fan.trycloudflare.com/a/local-safety-watch/
+https://fields-drainage-biodiversity-oriented.trycloudflare.com/a/local-safety-watch/
 
 ## Flashcard Builder for Language Learning
 
-https://detailed-spoken-dealing-fan.trycloudflare.com/a/flashcard-builder/
+https://fields-drainage-biodiversity-oriented.trycloudflare.com/a/flashcard-builder/
 
 ## Local Event Finder
 
-https://detailed-spoken-dealing-fan.trycloudflare.com/a/local-eventfinder/
+https://fields-drainage-biodiversity-oriented.trycloudflare.com/a/local-eventfinder/
 
 ## PyTaskBench
 
-https://detailed-spoken-dealing-fan.trycloudflare.com/a/py-taskbench/
+https://fields-drainage-biodiversity-oriented.trycloudflare.com/a/py-taskbench/
 
 ## Java DeskList
 
-https://detailed-spoken-dealing-fan.trycloudflare.com/a/java-desklist/
+https://fields-drainage-biodiversity-oriented.trycloudflare.com/a/java-desklist/
 
 ## Local Security Audit Tool
 
-https://detailed-spoken-dealing-fan.trycloudflare.com/a/local-security-audit/
+https://fields-drainage-biodiversity-oriented.trycloudflare.com/a/local-security-audit/
 
 ## Local Security Check Utility
 
-https://detailed-spoken-dealing-fan.trycloudflare.com/a/local-security-check/
+https://fields-drainage-biodiversity-oriented.trycloudflare.com/a/local-security-check/
 
 ## Local Task Manager
 
-https://detailed-spoken-dealing-fan.trycloudflare.com/a/local-task-manager/
+https://fields-drainage-biodiversity-oriented.trycloudflare.com/a/local-task-manager/
 
 ## Local Storyboard Creator
 
-https://detailed-spoken-dealing-fan.trycloudflare.com/a/local-storyboard/
+https://fields-drainage-biodiversity-oriented.trycloudflare.com/a/local-storyboard/
 
 ## Local Storyteller
 
-https://detailed-spoken-dealing-fan.trycloudflare.com/a/local-storyteller/
+https://fields-drainage-biodiversity-oriented.trycloudflare.com/a/local-storyteller/
 
 ## Local Agent Management Utility
 
-https://detailed-spoken-dealing-fan.trycloudflare.com/a/local-agent/
+https://fields-drainage-biodiversity-oriented.trycloudflare.com/a/local-agent/
 
 ## Task Coach for Local Task Management
 
-https://detailed-spoken-dealing-fan.trycloudflare.com/a/py-taskcoach/
+https://fields-drainage-biodiversity-oriented.trycloudflare.com/a/py-taskcoach/
 
 ## Local Task Management and Checklist Tool
 
-https://detailed-spoken-dealing-fan.trycloudflare.com/a/local-taskcoach/
+https://fields-drainage-biodiversity-oriented.trycloudflare.com/a/local-taskcoach/
 
 ## Py-Security-Audit
 
-_starting — tunnel not ready_
+https://fields-drainage-biodiversity-oriented.trycloudflare.com/a/py-security-audit/
