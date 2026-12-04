@@ -8,5 +8,5 @@ https://packing-acts-gba-begins.trycloudflare.com/a/codeclip/
 
 - Local: http://127.0.0.1:8788/
 - Source: https://github.com/dipak5501/codeclip-app
-- Last feature: Enhance CodeClip with HTTPS Support
+- Last feature: Enhance CodeClip with Trend Signals
 - Link updated: 2026-12-04T08:40:12.852Z
