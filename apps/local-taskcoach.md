@@ -8,5 +8,5 @@ https://packing-acts-gba-begins.trycloudflare.com/a/local-taskcoach/
 
 - Local: http://127.0.0.1:8809/
 - Source: —
-- Last feature: Enhancing Local Task Management
+- Last feature: Enhance Local Task Management Tool
 - Link updated: 2026-12-04T08:40:13.172Z
