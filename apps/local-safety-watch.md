@@ -8,5 +8,5 @@ https://fields-drainage-biodiversity-oriented.trycloudflare.com/a/local-safety-w
 
 - Local: http://127.0.0.1:8797/
 - Source: https://github.com/dipak5501/safety-watch
-- Last feature: Enhance Local Safety Watch with Public Trend Signals
+- Last feature: Enhancing Local Safety Watch with Public Trend Signals
 - Link updated: 2026-12-03T22:22:33.016Z
