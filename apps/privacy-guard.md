@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://fields-drainage-biodiversity-oriented.trycloudflare.com/a/privacy-guard/
+https://packing-acts-gba-begins.trycloudflare.com/a/privacy-guard/
 
-[Click here to open](https://fields-drainage-biodiversity-oriented.trycloudflare.com/a/privacy-guard/)
+[Click here to open](https://packing-acts-gba-begins.trycloudflare.com/a/privacy-guard/)
 
 - Local: http://127.0.0.1:8795/
 - Source: https://github.com/dipak5501/privacy-guard
 - Last feature: Enhance Privacy Guard
-- Link updated: 2026-12-03T22:22:32.943Z
+- Link updated: 2026-12-04T08:40:12.945Z

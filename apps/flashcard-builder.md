@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://fields-drainage-biodiversity-oriented.trycloudflare.com/a/flashcard-builder/
+https://packing-acts-gba-begins.trycloudflare.com/a/flashcard-builder/
 
-[Click here to open](https://fields-drainage-biodiversity-oriented.trycloudflare.com/a/flashcard-builder/)
+[Click here to open](https://packing-acts-gba-begins.trycloudflare.com/a/flashcard-builder/)
 
 - Local: http://127.0.0.1:8798/
 - Source: https://github.com/dipak5501/lang-flashcards
 - Last feature: Enhance Flashcard Builder with Modern Features
-- Link updated: 2026-12-03T22:22:33.037Z
+- Link updated: 2026-12-04T08:40:12.986Z
