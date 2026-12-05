@@ -8,5 +8,5 @@ https://packing-acts-gba-begins.trycloudflare.com/a/cleanmydevice/
 
 - Local: http://127.0.0.1:8794/
 - Source: https://github.com/dipak5501/cleanmydevice-local
-- Last feature: Enhance CleanMyDevice
+- Last feature: Optimize CleanMyDevice with Trend Signals
 - Link updated: 2026-12-04T08:40:12.928Z
