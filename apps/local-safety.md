@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://packing-acts-gba-begins.trycloudflare.com/a/local-safety/
+https://photos-circus-fat-lawrence.trycloudflare.com/a/local-safety/
 
-[Click here to open](https://packing-acts-gba-begins.trycloudflare.com/a/local-safety/)
+[Click here to open](https://photos-circus-fat-lawrence.trycloudflare.com/a/local-safety/)
 
 - Local: http://127.0.0.1:8796/
 - Source: https://github.com/dipak5501/safety-hub
 - Last feature: Enhance Local Safety Hub with Trend Signals
-- Link updated: 2026-12-04T08:40:12.959Z
+- Link updated: 2026-12-05T17:50:44.611Z

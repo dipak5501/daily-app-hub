@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://packing-acts-gba-begins.trycloudflare.com/a/cleanmydevice/
+https://photos-circus-fat-lawrence.trycloudflare.com/a/cleanmydevice/
 
-[Click here to open](https://packing-acts-gba-begins.trycloudflare.com/a/cleanmydevice/)
+[Click here to open](https://photos-circus-fat-lawrence.trycloudflare.com/a/cleanmydevice/)
 
 - Local: http://127.0.0.1:8794/
 - Source: https://github.com/dipak5501/cleanmydevice-local
 - Last feature: Enhance CleanMyDevice
-- Link updated: 2026-12-04T08:40:12.928Z
+- Link updated: 2026-12-05T17:50:44.530Z

@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://packing-acts-gba-begins.trycloudflare.com/a/clearinstall/
+https://photos-circus-fat-lawrence.trycloudflare.com/a/clearinstall/
 
-[Click here to open](https://packing-acts-gba-begins.trycloudflare.com/a/clearinstall/)
+[Click here to open](https://photos-circus-fat-lawrence.trycloudflare.com/a/clearinstall/)
 
 - Local: http://127.0.0.1:8787/
 - Source: https://github.com/dipak5501/clearinstall
 - Last feature: Enhance ClearInstall with Public Trend Signals
-- Link updated: 2026-12-04T08:40:12.840Z
+- Link updated: 2026-12-05T17:50:44.461Z

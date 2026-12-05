@@ -1,221 +1,221 @@
 {
-  "updatedAt": "2026-12-04T08:40:13.201Z",
+  "updatedAt": "2026-12-05T17:50:44.843Z",
   "apps": [
     {
       "slug": "clearinstall",
       "title": "ClearInstall",
       "repo": "dipak5501/clearinstall",
-      "url": "https://packing-acts-gba-begins.trycloudflare.com/a/clearinstall/",
+      "url": "https://photos-circus-fat-lawrence.trycloudflare.com/a/clearinstall/",
       "port": 8787,
       "lastFeature": "Enhance ClearInstall with Public Trend Signals",
-      "updatedAt": "2026-12-04T08:40:12.840Z"
+      "updatedAt": "2026-12-05T17:50:44.461Z"
     },
     {
       "slug": "codeclip",
       "title": "Code Snippet Clipper and Organizer",
       "repo": "dipak5501/codeclip-app",
-      "url": "https://packing-acts-gba-begins.trycloudflare.com/a/codeclip/",
+      "url": "https://photos-circus-fat-lawrence.trycloudflare.com/a/codeclip/",
       "port": 8788,
       "lastFeature": "Enhance CodeClip with Trend Insights",
-      "updatedAt": "2026-12-04T08:40:12.852Z"
+      "updatedAt": "2026-12-05T17:50:44.471Z"
     },
     {
       "slug": "local-wiki",
       "title": "Local Wiki Explorer",
       "repo": "dipak5501/localwiki-explorer",
-      "url": "https://packing-acts-gba-begins.trycloudflare.com/a/local-wiki/",
+      "url": "https://photos-circus-fat-lawrence.trycloudflare.com/a/local-wiki/",
       "port": 8789,
       "lastFeature": "Enhance Local Wiki Explorer with Public Trend Signals",
-      "updatedAt": "2026-12-04T08:40:12.864Z"
+      "updatedAt": "2026-12-05T17:50:44.481Z"
     },
     {
       "slug": "local-music",
       "title": "Local Music Explorer",
       "repo": "dipak5501/local-music-explorer",
-      "url": "https://packing-acts-gba-begins.trycloudflare.com/a/local-music/",
+      "url": "https://photos-circus-fat-lawrence.trycloudflare.com/a/local-music/",
       "port": 8790,
       "lastFeature": "Enhance Local Music Explorer",
-      "updatedAt": "2026-12-04T08:40:12.875Z"
+      "updatedAt": "2026-12-05T17:50:44.490Z"
     },
     {
       "slug": "local-crypto",
       "title": "Local Crypto Tracker",
       "repo": "dipak5501/crypto-tracker-local",
-      "url": "https://packing-acts-gba-begins.trycloudflare.com/a/local-crypto/",
+      "url": "https://photos-circus-fat-lawrence.trycloudflare.com/a/local-crypto/",
       "port": 8791,
       "lastFeature": "Enhance Local Crypto Tracker with Public Trend Signals",
-      "updatedAt": "2026-12-04T08:40:12.886Z"
+      "updatedAt": "2026-12-05T17:50:44.499Z"
     },
     {
       "slug": "local-artists",
       "title": "Local Artists Directory",
       "repo": "dipak5501/local-artists-directory",
-      "url": "https://packing-acts-gba-begins.trycloudflare.com/a/local-artists/",
+      "url": "https://photos-circus-fat-lawrence.trycloudflare.com/a/local-artists/",
       "port": 8792,
       "lastFeature": "Enhance Local Artists Directory",
-      "updatedAt": "2026-12-04T08:40:12.897Z"
+      "updatedAt": "2026-12-05T17:50:44.509Z"
     },
     {
       "slug": "codecleaner",
       "title": "Code Cleaner",
       "repo": "dipak5501/code-cleaner-app",
-      "url": "https://packing-acts-gba-begins.trycloudflare.com/a/codecleaner/",
+      "url": "https://photos-circus-fat-lawrence.trycloudflare.com/a/codecleaner/",
       "port": 8793,
       "lastFeature": "Enhance Code Cleaner",
-      "updatedAt": "2026-12-04T08:40:12.912Z"
+      "updatedAt": "2026-12-05T17:50:44.519Z"
     },
     {
       "slug": "cleanmydevice",
       "title": "CleanMyDevice",
       "repo": "dipak5501/cleanmydevice-local",
-      "url": "https://packing-acts-gba-begins.trycloudflare.com/a/cleanmydevice/",
+      "url": "https://photos-circus-fat-lawrence.trycloudflare.com/a/cleanmydevice/",
       "port": 8794,
       "lastFeature": "Enhance CleanMyDevice",
-      "updatedAt": "2026-12-04T08:40:12.928Z"
+      "updatedAt": "2026-12-05T17:50:44.530Z"
     },
     {
       "slug": "privacy-guard",
       "title": "Privacy Guard",
       "repo": "dipak5501/privacy-guard",
-      "url": "https://packing-acts-gba-begins.trycloudflare.com/a/privacy-guard/",
+      "url": "https://photos-circus-fat-lawrence.trycloudflare.com/a/privacy-guard/",
       "port": 8795,
       "lastFeature": "Enhance Privacy Guard with Trend Signals",
-      "updatedAt": "2026-12-04T08:40:12.945Z"
+      "updatedAt": "2026-12-05T17:50:44.580Z"
     },
     {
       "slug": "local-safety",
       "title": "Local Safety Hub",
       "repo": "dipak5501/safety-hub",
-      "url": "https://packing-acts-gba-begins.trycloudflare.com/a/local-safety/",
+      "url": "https://photos-circus-fat-lawrence.trycloudflare.com/a/local-safety/",
       "port": 8796,
       "lastFeature": "Enhance Local Safety Hub with Trend Signals",
-      "updatedAt": "2026-12-04T08:40:12.959Z"
+      "updatedAt": "2026-12-05T17:50:44.611Z"
     },
     {
       "slug": "local-safety-watch",
       "title": "Local Safety Watch",
       "repo": "dipak5501/safety-watch",
-      "url": "https://packing-acts-gba-begins.trycloudflare.com/a/local-safety-watch/",
+      "url": "https://photos-circus-fat-lawrence.trycloudflare.com/a/local-safety-watch/",
       "port": 8797,
       "lastFeature": "Enhance Local Safety Watch with Trend Signals",
-      "updatedAt": "2026-12-04T08:40:12.973Z"
+      "updatedAt": "2026-12-05T17:50:44.625Z"
     },
     {
       "slug": "flashcard-builder",
       "title": "Flashcard Builder for Language Learning",
       "repo": "dipak5501/lang-flashcards",
-      "url": "https://packing-acts-gba-begins.trycloudflare.com/a/flashcard-builder/",
+      "url": "https://photos-circus-fat-lawrence.trycloudflare.com/a/flashcard-builder/",
       "port": 8798,
       "lastFeature": "Enhance Flashcard Builder for Language Learning",
-      "updatedAt": "2026-12-04T08:40:12.986Z"
+      "updatedAt": "2026-12-05T17:50:44.639Z"
     },
     {
       "slug": "local-eventfinder",
       "title": "Local Event Finder",
       "repo": "dipak5501/event-finder-local",
-      "url": "https://packing-acts-gba-begins.trycloudflare.com/a/local-eventfinder/",
+      "url": "https://photos-circus-fat-lawrence.trycloudflare.com/a/local-eventfinder/",
       "port": 8799,
       "lastFeature": "Enhance Local Event Finder",
-      "updatedAt": "2026-12-04T08:40:12.998Z"
+      "updatedAt": "2026-12-05T17:50:44.653Z"
     },
     {
       "slug": "py-taskbench",
       "title": "PyTaskBench",
       "repo": null,
-      "url": "https://packing-acts-gba-begins.trycloudflare.com/a/py-taskbench/",
+      "url": "https://photos-circus-fat-lawrence.trycloudflare.com/a/py-taskbench/",
       "port": 8800,
       "lastFeature": null,
-      "updatedAt": "2026-12-04T08:40:13.013Z"
+      "updatedAt": "2026-12-05T17:50:44.685Z"
     },
     {
       "slug": "java-desklist",
       "title": "Java DeskList",
       "repo": "dipak5501/java-desklist",
-      "url": "https://packing-acts-gba-begins.trycloudflare.com/a/java-desklist/",
+      "url": "https://photos-circus-fat-lawrence.trycloudflare.com/a/java-desklist/",
       "port": 8801,
       "lastFeature": "Improvements for Java DeskList",
-      "updatedAt": "2026-12-04T08:40:13.041Z"
+      "updatedAt": "2026-12-05T17:50:44.700Z"
     },
     {
       "slug": "local-security-audit",
       "title": "Local Security Audit Tool",
       "repo": "dipak5501/sec-audit-tool",
-      "url": "https://packing-acts-gba-begins.trycloudflare.com/a/local-security-audit/",
+      "url": "https://photos-circus-fat-lawrence.trycloudflare.com/a/local-security-audit/",
       "port": 8802,
       "lastFeature": null,
-      "updatedAt": "2026-12-04T08:40:13.073Z"
+      "updatedAt": "2026-12-05T17:50:44.719Z"
     },
     {
       "slug": "local-security-check",
       "title": "Local Security Check Utility",
       "repo": "dipak5501/java-desksec",
-      "url": "https://packing-acts-gba-begins.trycloudflare.com/a/local-security-check/",
+      "url": "https://photos-circus-fat-lawrence.trycloudflare.com/a/local-security-check/",
       "port": 8803,
       "lastFeature": "Enhance Local Security Check Utility",
-      "updatedAt": "2026-12-04T08:40:13.087Z"
+      "updatedAt": "2026-12-05T17:50:44.735Z"
     },
     {
       "slug": "local-task-manager",
       "title": "Local Task Manager",
       "repo": "dipak5501/local-task-manager",
-      "url": "https://packing-acts-gba-begins.trycloudflare.com/a/local-task-manager/",
+      "url": "https://photos-circus-fat-lawrence.trycloudflare.com/a/local-task-manager/",
       "port": 8804,
       "lastFeature": null,
-      "updatedAt": "2026-12-04T08:40:13.102Z"
+      "updatedAt": "2026-12-05T17:50:44.756Z"
     },
     {
       "slug": "local-storyboard",
       "title": "Local Storyboard Creator",
       "repo": "dipak5501/local-storyboard-java",
-      "url": "https://packing-acts-gba-begins.trycloudflare.com/a/local-storyboard/",
+      "url": "https://photos-circus-fat-lawrence.trycloudflare.com/a/local-storyboard/",
       "port": 8805,
       "lastFeature": "Enhance Local Storyboard Creator",
-      "updatedAt": "2026-12-04T08:40:13.113Z"
+      "updatedAt": "2026-12-05T17:50:44.768Z"
     },
     {
       "slug": "local-storyteller",
       "title": "Local Storyteller",
       "repo": "dipak5501/local-storyteller",
-      "url": "https://packing-acts-gba-begins.trycloudflare.com/a/local-storyteller/",
+      "url": "https://photos-circus-fat-lawrence.trycloudflare.com/a/local-storyteller/",
       "port": 8806,
       "lastFeature": null,
-      "updatedAt": "2026-12-04T08:40:13.127Z"
+      "updatedAt": "2026-12-05T17:50:44.782Z"
     },
     {
       "slug": "local-agent",
       "title": "Local Agent Management Utility",
       "repo": "dipak5501/local-agent-manager",
-      "url": "https://packing-acts-gba-begins.trycloudflare.com/a/local-agent/",
+      "url": "https://photos-circus-fat-lawrence.trycloudflare.com/a/local-agent/",
       "port": 8807,
       "lastFeature": "Enhance Local-Agent with Public Trend Signals",
-      "updatedAt": "2026-12-04T08:40:13.142Z"
+      "updatedAt": "2026-12-05T17:50:44.794Z"
     },
     {
       "slug": "py-taskcoach",
       "title": "Task Coach for Local Task Management",
       "repo": "dipak5501/task-coach-py",
-      "url": "https://packing-acts-gba-begins.trycloudflare.com/a/py-taskcoach/",
+      "url": "https://photos-circus-fat-lawrence.trycloudflare.com/a/py-taskcoach/",
       "port": 8808,
       "lastFeature": null,
-      "updatedAt": "2026-12-04T08:40:13.159Z"
+      "updatedAt": "2026-12-05T17:50:44.807Z"
     },
     {
       "slug": "local-taskcoach",
       "title": "Local Task Management and Checklist Tool",
       "repo": null,
-      "url": "https://packing-acts-gba-begins.trycloudflare.com/a/local-taskcoach/",
+      "url": "https://photos-circus-fat-lawrence.trycloudflare.com/a/local-taskcoach/",
       "port": 8809,
       "lastFeature": "Enhance Local Task Management",
-      "updatedAt": "2026-12-04T08:40:13.172Z"
+      "updatedAt": "2026-12-05T17:50:44.818Z"
     },
     {
       "slug": "py-security-audit",
       "title": "Py-Security-Audit",
       "repo": "dipak5501/py-security-audit",
-      "url": "https://packing-acts-gba-begins.trycloudflare.com/a/py-security-audit/",
+      "url": "https://photos-circus-fat-lawrence.trycloudflare.com/a/py-security-audit/",
       "port": 8810,
       "lastFeature": null,
-      "updatedAt": "2026-12-04T08:40:13.188Z"
+      "updatedAt": "2026-12-05T17:50:44.830Z"
     }
   ]
 }

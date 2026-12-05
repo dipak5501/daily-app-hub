@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://packing-acts-gba-begins.trycloudflare.com/a/codecleaner/
+https://photos-circus-fat-lawrence.trycloudflare.com/a/codecleaner/
 
-[Click here to open](https://packing-acts-gba-begins.trycloudflare.com/a/codecleaner/)
+[Click here to open](https://photos-circus-fat-lawrence.trycloudflare.com/a/codecleaner/)
 
 - Local: http://127.0.0.1:8793/
 - Source: https://github.com/dipak5501/code-cleaner-app
 - Last feature: Enhance Code Cleaner
-- Link updated: 2026-12-04T08:40:12.912Z
+- Link updated: 2026-12-05T17:50:44.519Z

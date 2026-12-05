@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://packing-acts-gba-begins.trycloudflare.com/a/local-security-check/
+https://photos-circus-fat-lawrence.trycloudflare.com/a/local-security-check/
 
-[Click here to open](https://packing-acts-gba-begins.trycloudflare.com/a/local-security-check/)
+[Click here to open](https://photos-circus-fat-lawrence.trycloudflare.com/a/local-security-check/)
 
 - Local: http://127.0.0.1:8803/
 - Source: https://github.com/dipak5501/java-desksec
 - Last feature: Enhance Local Security Check Utility
-- Link updated: 2026-12-04T08:40:13.087Z
+- Link updated: 2026-12-05T17:50:44.735Z
