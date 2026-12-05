@@ -8,5 +8,5 @@ https://packing-acts-gba-begins.trycloudflare.com/a/local-crypto/
 
 - Local: http://127.0.0.1:8791/
 - Source: https://github.com/dipak5501/crypto-tracker-local
-- Last feature: Local Crypto Tracker Enhancements
+- Last feature: Local Crypto Tracker Improvements
 - Link updated: 2026-12-04T08:40:12.886Z
