@@ -8,5 +8,5 @@ https://photos-circus-fat-lawrence.trycloudflare.com/a/local-security-check/
 
 - Local: http://127.0.0.1:8803/
 - Source: https://github.com/dipak5501/java-desksec
-- Last feature: Enhancements for Local Security Check Utility
+- Last feature: Enhance Local Security Check Utility
 - Link updated: 2026-12-05T17:50:44.735Z
