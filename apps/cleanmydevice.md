@@ -8,5 +8,5 @@ https://photos-circus-fat-lawrence.trycloudflare.com/a/cleanmydevice/
 
 - Local: http://127.0.0.1:8794/
 - Source: https://github.com/dipak5501/cleanmydevice-local
-- Last feature: Enhance CleanMyDevice with Trend Signals
+- Last feature: Optimize Device Performance with CleanMyDevice
 - Link updated: 2026-12-05T17:50:44.530Z
