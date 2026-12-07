@@ -7,7 +7,7 @@
       "repo": "dipak5501/clearinstall",
       "url": "https://photos-circus-fat-lawrence.trycloudflare.com/a/clearinstall/",
       "port": 8787,
-      "lastFeature": "Enhance ClearInstall with Public Trend Signals",
+      "lastFeature": "Enhance ClearInstall with Risk Detection",
       "updatedAt": "2026-12-05T17:50:44.461Z"
     },
     {
@@ -16,7 +16,7 @@
       "repo": "dipak5501/codeclip-app",
       "url": "https://photos-circus-fat-lawrence.trycloudflare.com/a/codeclip/",
       "port": 8788,
-      "lastFeature": "Enhance Codeclip with Trending Features",
+      "lastFeature": "Enhance CodeClip with Modern Features",
       "updatedAt": "2026-12-05T17:50:44.471Z"
     },
     {
@@ -61,7 +61,7 @@
       "repo": "dipak5501/code-cleaner-app",
       "url": "https://photos-circus-fat-lawrence.trycloudflare.com/a/codecleaner/",
       "port": 8793,
-      "lastFeature": "Enhance Code Cleaner",
+      "lastFeature": "Enhance Code Cleaner with Trend Signals",
       "updatedAt": "2026-12-05T17:50:44.519Z"
     },
     {
@@ -88,7 +88,7 @@
       "repo": "dipak5501/safety-hub",
       "url": "https://photos-circus-fat-lawrence.trycloudflare.com/a/local-safety/",
       "port": 8796,
-      "lastFeature": "Enhancing Local Safety Hub with Public Trend Signals",
+      "lastFeature": "Enhancing Local Safety Hub with Trend Signals",
       "updatedAt": "2026-12-05T17:50:44.611Z"
     },
     {
@@ -97,7 +97,7 @@
       "repo": "dipak5501/safety-watch",
       "url": "https://photos-circus-fat-lawrence.trycloudflare.com/a/local-safety-watch/",
       "port": 8797,
-      "lastFeature": "Enhance Local Safety Watch with Public Trend Signals",
+      "lastFeature": "Enhancing Local Safety Watch with Public Trend Signals",
       "updatedAt": "2026-12-05T17:50:44.625Z"
     },
     {
@@ -115,7 +115,7 @@
       "repo": "dipak5501/event-finder-local",
       "url": "https://photos-circus-fat-lawrence.trycloudflare.com/a/local-eventfinder/",
       "port": 8799,
-      "lastFeature": "Enhance Local Event Finder",
+      "lastFeature": "Enhancing Local Event Finder",
       "updatedAt": "2026-12-05T17:50:44.653Z"
     },
     {
@@ -133,7 +133,7 @@
       "repo": "dipak5501/java-desklist",
       "url": "https://photos-circus-fat-lawrence.trycloudflare.com/a/java-desklist/",
       "port": 8801,
-      "lastFeature": "Improvements for Java DeskList",
+      "lastFeature": "Enhancements for Java DeskList",
       "updatedAt": "2026-12-05T17:50:44.700Z"
     },
     {
@@ -205,7 +205,7 @@
       "repo": null,
       "url": "https://photos-circus-fat-lawrence.trycloudflare.com/a/local-taskcoach/",
       "port": 8809,
-      "lastFeature": "Local Task Management Enhancements",
+      "lastFeature": "Enhancements for Local Task Management",
       "updatedAt": "2026-12-05T17:50:44.818Z"
     },
     {
