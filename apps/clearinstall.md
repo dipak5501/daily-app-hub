@@ -8,5 +8,5 @@ https://photos-circus-fat-lawrence.trycloudflare.com/a/clearinstall/
 
 - Local: http://127.0.0.1:8787/
 - Source: https://github.com/dipak5501/clearinstall
-- Last feature: Enhance ClearInstall with Risk Detection
+- Last feature: Enhancing ClearInstall's Security and Usability
 - Link updated: 2026-12-05T17:50:44.461Z
