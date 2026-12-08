@@ -7,7 +7,7 @@
       "repo": "dipak5501/clearinstall",
       "url": "https://photos-circus-fat-lawrence.trycloudflare.com/a/clearinstall/",
       "port": 8787,
-      "lastFeature": "Enhance ClearInstall with Trend Signals",
+      "lastFeature": "Enhance ClearInstall with Public Trend Signals",
       "updatedAt": "2026-12-05T17:50:44.461Z"
     },
     {
@@ -16,7 +16,7 @@
       "repo": "dipak5501/codeclip-app",
       "url": "https://photos-circus-fat-lawrence.trycloudflare.com/a/codeclip/",
       "port": 8788,
-      "lastFeature": "Enhance CodeClip with Trend Signals",
+      "lastFeature": "Enhance CodeClip with Trend Insights",
       "updatedAt": "2026-12-05T17:50:44.471Z"
     },
     {
@@ -25,7 +25,7 @@
       "repo": "dipak5501/localwiki-explorer",
       "url": "https://photos-circus-fat-lawrence.trycloudflare.com/a/local-wiki/",
       "port": 8789,
-      "lastFeature": "Enhance Local Wiki Explorer with Trend Insights",
+      "lastFeature": "Enhance Local Wiki Explorer with Public Trend Signals",
       "updatedAt": "2026-12-05T17:50:44.481Z"
     },
     {
@@ -61,7 +61,7 @@
       "repo": "dipak5501/code-cleaner-app",
       "url": "https://photos-circus-fat-lawrence.trycloudflare.com/a/codecleaner/",
       "port": 8793,
-      "lastFeature": "Enhance Code Cleaner with Public Trend Signals",
+      "lastFeature": "Enhance Code Cleaner",
       "updatedAt": "2026-12-05T17:50:44.519Z"
     },
     {
@@ -79,7 +79,7 @@
       "repo": "dipak5501/privacy-guard",
       "url": "https://photos-circus-fat-lawrence.trycloudflare.com/a/privacy-guard/",
       "port": 8795,
-      "lastFeature": "Enhance Privacy Guard with Real-Time Monitoring Features",
+      "lastFeature": "Enhance Privacy Guard with Trend Signals",
       "updatedAt": "2026-12-05T17:50:44.580Z"
     },
     {
@@ -97,7 +97,7 @@
       "repo": "dipak5501/safety-watch",
       "url": "https://photos-circus-fat-lawrence.trycloudflare.com/a/local-safety-watch/",
       "port": 8797,
-      "lastFeature": "Enhancing Local Safety Watch with Public Trend Signals",
+      "lastFeature": "Enhance Local Safety Watch with Trend Signals",
       "updatedAt": "2026-12-05T17:50:44.625Z"
     },
     {
@@ -151,7 +151,7 @@
       "repo": "dipak5501/java-desksec",
       "url": "https://photos-circus-fat-lawrence.trycloudflare.com/a/local-security-check/",
       "port": 8803,
-      "lastFeature": "Enhance Local Security Check Utility",
+      "lastFeature": "Enhancing Local Security Check Utility",
       "updatedAt": "2026-12-05T17:50:44.735Z"
     },
     {
@@ -205,7 +205,7 @@
       "repo": null,
       "url": "https://photos-circus-fat-lawrence.trycloudflare.com/a/local-taskcoach/",
       "port": 8809,
-      "lastFeature": "Enhance Local Task Management",
+      "lastFeature": "Enhancements for Local Task Management",
       "updatedAt": "2026-12-05T17:50:44.818Z"
     },
     {
