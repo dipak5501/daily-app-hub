@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://photos-circus-fat-lawrence.trycloudflare.com/a/cleanmydevice/
+https://firmware-measured-wild-firefox.trycloudflare.com/a/cleanmydevice/
 
-[Click here to open](https://photos-circus-fat-lawrence.trycloudflare.com/a/cleanmydevice/)
+[Click here to open](https://firmware-measured-wild-firefox.trycloudflare.com/a/cleanmydevice/)
 
 - Local: http://127.0.0.1:8794/
 - Source: https://github.com/dipak5501/cleanmydevice-local
 - Last feature: Optimize Device Performance with CleanMyDevice
-- Link updated: 2026-12-05T17:50:44.530Z
+- Link updated: 2026-12-10T10:35:45.238Z

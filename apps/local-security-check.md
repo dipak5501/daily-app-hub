@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://photos-circus-fat-lawrence.trycloudflare.com/a/local-security-check/
+https://firmware-measured-wild-firefox.trycloudflare.com/a/local-security-check/
 
-[Click here to open](https://photos-circus-fat-lawrence.trycloudflare.com/a/local-security-check/)
+[Click here to open](https://firmware-measured-wild-firefox.trycloudflare.com/a/local-security-check/)
 
 - Local: http://127.0.0.1:8803/
 - Source: https://github.com/dipak5501/java-desksec
 - Last feature: Enhance Local Security Check Utility
-- Link updated: 2026-12-05T17:50:44.735Z
+- Link updated: 2026-12-10T10:35:45.488Z
