@@ -7,7 +7,7 @@
       "repo": "dipak5501/clearinstall",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/clearinstall/",
       "port": 8787,
-      "lastFeature": "Enhance ClearInstall with Trend Signals",
+      "lastFeature": "Enhance ClearInstall with Real-Time Dependency Risk Analysis",
       "updatedAt": "2026-12-10T10:35:45.164Z"
     },
     {
@@ -25,7 +25,7 @@
       "repo": "dipak5501/localwiki-explorer",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/local-wiki/",
       "port": 8789,
-      "lastFeature": "Enhance Local Wiki Explorer",
+      "lastFeature": "Enhance Local Wiki Explorer with Public Trend Signals",
       "updatedAt": "2026-12-10T10:35:45.185Z"
     },
     {
@@ -43,7 +43,7 @@
       "repo": "dipak5501/crypto-tracker-local",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/local-crypto/",
       "port": 8791,
-      "lastFeature": "Local Crypto Tracker Improvements",
+      "lastFeature": "Update Local Crypto Tracker with Trend Analysis",
       "updatedAt": "2026-12-10T10:35:45.203Z"
     },
     {
@@ -61,7 +61,7 @@
       "repo": "dipak5501/code-cleaner-app",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/codecleaner/",
       "port": 8793,
-      "lastFeature": "Enhance Code Cleaner with Public Trend Signals",
+      "lastFeature": "Optimize Code Snippets with Advanced Tools",
       "updatedAt": "2026-12-10T10:35:45.222Z"
     },
     {
@@ -70,7 +70,7 @@
       "repo": "dipak5501/cleanmydevice-local",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/cleanmydevice/",
       "port": 8794,
-      "lastFeature": "Optimize Device Performance with CleanMyDevice",
+      "lastFeature": "Enhance CleanMyDevice",
       "updatedAt": "2026-12-10T10:35:45.238Z"
     },
     {
@@ -97,7 +97,7 @@
       "repo": "dipak5501/safety-watch",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/local-safety-watch/",
       "port": 8797,
-      "lastFeature": "Enhance Local Safety Watch with Community Feedback",
+      "lastFeature": "Enhancing Local Safety Watch with Trend Signals",
       "updatedAt": "2026-12-10T10:35:45.352Z"
     },
     {
@@ -133,7 +133,7 @@
       "repo": "dipak5501/java-desklist",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/java-desklist/",
       "port": 8801,
-      "lastFeature": "Java DeskList Improvements",
+      "lastFeature": "Improvements for Java DeskList",
       "updatedAt": "2026-12-10T10:35:45.459Z"
     },
     {
@@ -187,7 +187,7 @@
       "repo": "dipak5501/local-agent-manager",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/local-agent/",
       "port": 8807,
-      "lastFeature": "Enhance Local-Agent with Public Trend Signals",
+      "lastFeature": "Enhance Local Agent Management Utility",
       "updatedAt": "2026-12-10T10:35:45.539Z"
     },
     {
@@ -205,7 +205,7 @@
       "repo": null,
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/local-taskcoach/",
       "port": 8809,
-      "lastFeature": "Enhance Local Task Management",
+      "lastFeature": "Enhancements for Local Task Management",
       "updatedAt": "2026-12-10T10:35:45.585Z"
     },
     {
