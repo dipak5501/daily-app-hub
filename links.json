@@ -7,7 +7,7 @@
       "repo": "dipak5501/clearinstall",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/clearinstall/",
       "port": 8787,
-      "lastFeature": "Enhance ClearInstall with Trend Signals",
+      "lastFeature": "Enhancing ClearInstall with Public Trend Signals",
       "updatedAt": "2026-12-10T10:35:45.164Z"
     },
     {
@@ -25,7 +25,7 @@
       "repo": "dipak5501/localwiki-explorer",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/local-wiki/",
       "port": 8789,
-      "lastFeature": "Enhance Local Wiki Explorer with Public Trend Signals",
+      "lastFeature": "Enhancing Local Wiki Explorer with Public Trend Signals",
       "updatedAt": "2026-12-10T10:35:45.185Z"
     },
     {
@@ -43,7 +43,7 @@
       "repo": "dipak5501/crypto-tracker-local",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/local-crypto/",
       "port": 8791,
-      "lastFeature": "Local Crypto Tracker Enhancements",
+      "lastFeature": "Improve Local Crypto Tracker with Public Trend Signals",
       "updatedAt": "2026-12-10T10:35:45.203Z"
     },
     {
@@ -52,7 +52,7 @@
       "repo": "dipak5501/local-artists-directory",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/local-artists/",
       "port": 8792,
-      "lastFeature": "Enhance Local Artists Directory",
+      "lastFeature": "Enhance Local Artists Directory with Public Trend Signals",
       "updatedAt": "2026-12-10T10:35:45.212Z"
     },
     {
@@ -61,7 +61,7 @@
       "repo": "dipak5501/code-cleaner-app",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/codecleaner/",
       "port": 8793,
-      "lastFeature": "Enhance Code Cleaner",
+      "lastFeature": "Enhance Code Cleaner with Trend Signals",
       "updatedAt": "2026-12-10T10:35:45.222Z"
     },
     {
@@ -79,7 +79,7 @@
       "repo": "dipak5501/privacy-guard",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/privacy-guard/",
       "port": 8795,
-      "lastFeature": "Enhance Privacy Guard with Public Trend Signals",
+      "lastFeature": "Enhance Privacy Guard with Trend Signals",
       "updatedAt": "2026-12-10T10:35:45.294Z"
     },
     {
@@ -97,7 +97,7 @@
       "repo": "dipak5501/safety-watch",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/local-safety-watch/",
       "port": 8797,
-      "lastFeature": "Enhance Local Safety Watch with Trend Signals",
+      "lastFeature": "Enhance Local Safety Watch with Public Trend Signals",
       "updatedAt": "2026-12-10T10:35:45.352Z"
     },
     {
@@ -115,7 +115,7 @@
       "repo": "dipak5501/event-finder-local",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/local-eventfinder/",
       "port": 8799,
-      "lastFeature": "Enhance Local Event Finder with Public Trend Signals",
+      "lastFeature": "Enhance Local Event Finder",
       "updatedAt": "2026-12-10T10:35:45.402Z"
     },
     {
@@ -133,7 +133,7 @@
       "repo": "dipak5501/java-desklist",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/java-desklist/",
       "port": 8801,
-      "lastFeature": "Improvements for Java DeskList",
+      "lastFeature": "Improving Java DeskList",
       "updatedAt": "2026-12-10T10:35:45.459Z"
     },
     {
@@ -205,7 +205,7 @@
       "repo": null,
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/local-taskcoach/",
       "port": 8809,
-      "lastFeature": "Enhancements for Local Task Management",
+      "lastFeature": "Enhancements for Local Task Management Tool",
       "updatedAt": "2026-12-10T10:35:45.585Z"
     },
     {
