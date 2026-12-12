@@ -1,6 +1,6 @@
 # Direct links
 
-Updated: 2026-12-12T19:14:05.700Z
+Updated: 2026-12-12T22:21:29.080Z
 
 ## ClearInstall
 
