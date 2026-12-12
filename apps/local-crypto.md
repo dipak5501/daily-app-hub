@@ -8,5 +8,5 @@ https://firmware-measured-wild-firefox.trycloudflare.com/a/local-crypto/
 
 - Local: http://127.0.0.1:8791/
 - Source: https://github.com/dipak5501/crypto-tracker-local
-- Last feature: Improve Local Crypto Tracker with Public Trend Signals
+- Last feature: Enhance Local Crypto Tracker with Public Trend Signals
 - Link updated: 2026-12-10T10:35:45.203Z

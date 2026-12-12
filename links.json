@@ -16,7 +16,7 @@
       "repo": "dipak5501/codeclip-app",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/codeclip/",
       "port": 8788,
-      "lastFeature": "Enhance CodeClip with Trend Signals",
+      "lastFeature": "Enhance CodeClip with Public Trend Signals",
       "updatedAt": "2026-12-10T10:35:45.175Z"
     },
     {
@@ -25,7 +25,7 @@
       "repo": "dipak5501/localwiki-explorer",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/local-wiki/",
       "port": 8789,
-      "lastFeature": "Enhance Local Wiki Explorer",
+      "lastFeature": "Enhance Local Wiki Explorer with Public Trend Signals",
       "updatedAt": "2026-12-10T10:35:45.185Z"
     },
     {
@@ -43,7 +43,7 @@
       "repo": "dipak5501/crypto-tracker-local",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/local-crypto/",
       "port": 8791,
-      "lastFeature": "Improve Local Crypto Tracker with Public Trend Signals",
+      "lastFeature": "Enhance Local Crypto Tracker with Public Trend Signals",
       "updatedAt": "2026-12-10T10:35:45.203Z"
     },
     {
@@ -61,7 +61,7 @@
       "repo": "dipak5501/code-cleaner-app",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/codecleaner/",
       "port": 8793,
-      "lastFeature": "Enhance Code Cleaner",
+      "lastFeature": "Enhance Code Cleaner with Public Trend Signals",
       "updatedAt": "2026-12-10T10:35:45.222Z"
     },
     {
@@ -70,7 +70,7 @@
       "repo": "dipak5501/cleanmydevice-local",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/cleanmydevice/",
       "port": 8794,
-      "lastFeature": "Enhance CleanMyDevice",
+      "lastFeature": "Optimize Device Performance with CleanMyDevice",
       "updatedAt": "2026-12-10T10:35:45.238Z"
     },
     {
@@ -88,7 +88,7 @@
       "repo": "dipak5501/safety-hub",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/local-safety/",
       "port": 8796,
-      "lastFeature": "Enhance Local Safety Hub with Public Trend Signals",
+      "lastFeature": "Enhance Local Safety Hub with AI and Community Features",
       "updatedAt": "2026-12-10T10:35:45.337Z"
     },
     {
@@ -97,7 +97,7 @@
       "repo": "dipak5501/safety-watch",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/local-safety-watch/",
       "port": 8797,
-      "lastFeature": "Enhance Local Safety Watch with Public Trend Signals",
+      "lastFeature": "Enhance Local Safety Watch with Trend Signals",
       "updatedAt": "2026-12-10T10:35:45.352Z"
     },
     {
@@ -187,7 +187,7 @@
       "repo": "dipak5501/local-agent-manager",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/local-agent/",
       "port": 8807,
-      "lastFeature": "Enhance Local-Agent with Public Trend Signals",
+      "lastFeature": "Enhance Local Agent Management Utility",
       "updatedAt": "2026-12-10T10:35:45.539Z"
     },
     {
@@ -205,7 +205,7 @@
       "repo": null,
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/local-taskcoach/",
       "port": 8809,
-      "lastFeature": "Enhancements for Local Task Management",
+      "lastFeature": "Enhancements for Local Task Management Tool",
       "updatedAt": "2026-12-10T10:35:45.585Z"
     },
     {
