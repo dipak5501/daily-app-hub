@@ -1,6 +1,6 @@
 # Direct links
 
-Updated: 2026-12-12T16:30:12.506Z
+Updated: 2026-12-12T19:14:05.700Z
 
 ## ClearInstall
 
@@ -97,3 +97,7 @@ https://firmware-measured-wild-firefox.trycloudflare.com/a/local-taskcoach/
 ## Py-Security-Audit
 
 https://firmware-measured-wild-firefox.trycloudflare.com/a/py-security-audit/
+
+## Local Marketplace for Handmade Goods and Services
+
+_starting — tunnel not ready_

@@ -268,6 +268,15 @@ Local port: `127.0.0.1:8810`
 
 ---
 
+### Local Marketplace for Handmade Goods and Services
+
+_Link refreshing on the Mac Studio — reload this page in a minute._
+
+Source: https://github.com/dipak5501/java-local-marketplace
+Local port: `127.0.0.1:8811`
+
+---
+
 ## Also see
 
 - [LINKS.md](./LINKS.md) — plain URL list
