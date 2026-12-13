@@ -61,7 +61,7 @@
       "repo": "dipak5501/code-cleaner-app",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/codecleaner/",
       "port": 8793,
-      "lastFeature": "Enhance Code Cleaner",
+      "lastFeature": "Enhance Code Cleaner with Public Trend Signals",
       "updatedAt": "2026-12-10T10:35:45.222Z"
     },
     {
@@ -79,7 +79,7 @@
       "repo": "dipak5501/privacy-guard",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/privacy-guard/",
       "port": 8795,
-      "lastFeature": "Enhance Privacy Guard with Real-Time Monitoring",
+      "lastFeature": "Enhance Privacy Guard with Public Trend Signals",
       "updatedAt": "2026-12-10T10:35:45.294Z"
     },
     {
@@ -88,7 +88,7 @@
       "repo": "dipak5501/safety-hub",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/local-safety/",
       "port": 8796,
-      "lastFeature": "Enhance Local Safety Hub with Public Trend Signals",
+      "lastFeature": "Enhancing Local Safety Hub with Public Trend Signals",
       "updatedAt": "2026-12-10T10:35:45.337Z"
     },
     {
@@ -97,7 +97,7 @@
       "repo": "dipak5501/safety-watch",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/local-safety-watch/",
       "port": 8797,
-      "lastFeature": "Enhance Local Safety Watch with Trend Signals",
+      "lastFeature": "Enhance Local Safety Watch with Public Trend Signals",
       "updatedAt": "2026-12-10T10:35:45.352Z"
     },
     {
@@ -106,7 +106,7 @@
       "repo": "dipak5501/lang-flashcards",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/flashcard-builder/",
       "port": 8798,
-      "lastFeature": "Enhance Flashcard Builder with AI-Powered Features",
+      "lastFeature": "Enhance Flashcard Builder with Modern Features",
       "updatedAt": "2026-12-10T10:35:45.370Z"
     },
     {
@@ -133,7 +133,7 @@
       "repo": "dipak5501/java-desklist",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/java-desklist/",
       "port": 8801,
-      "lastFeature": "Enhancements for Java DeskList",
+      "lastFeature": "Java DeskList Improvements",
       "updatedAt": "2026-12-10T10:35:45.459Z"
     },
     {
@@ -169,7 +169,7 @@
       "repo": "dipak5501/local-storyboard-java",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/local-storyboard/",
       "port": 8805,
-      "lastFeature": "Enhance Local Storyboard Creator",
+      "lastFeature": "Enhancements for Local Storyboard Creator",
       "updatedAt": "2026-12-10T10:35:45.517Z"
     },
     {
@@ -187,7 +187,7 @@
       "repo": "dipak5501/local-agent-manager",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/local-agent/",
       "port": 8807,
-      "lastFeature": "Enhance Local-Agent with Public Trend Signals",
+      "lastFeature": "Enhance Local Agent Management Utility",
       "updatedAt": "2026-12-10T10:35:45.539Z"
     },
     {
@@ -223,8 +223,8 @@
       "repo": "dipak5501/java-local-marketplace",
       "url": null,
       "port": 8811,
-      "lastFeature": "Enhance Local-Marketplace with Trend Signals",
-      "updatedAt": "2026-12-13T07:37:20.423Z"
+      "lastFeature": "Enhance Local Marketplace for Handmade Goods",
+      "updatedAt": "2026-12-13T10:44:31.394Z"
     }
   ]
 }
