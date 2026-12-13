@@ -9,4 +9,4 @@ _Tunnel not ready yet — check back in a minute._
 - Local: http://127.0.0.1:8811/
 - Source: https://github.com/dipak5501/java-local-marketplace
 - Last feature: Enhance Local-Marketplace with Trend Signals
-- Link updated: 2026-12-13T13:51:35.940Z
+- Link updated: 2026-12-13T16:59:19.464Z

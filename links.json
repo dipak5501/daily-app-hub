@@ -7,7 +7,7 @@
       "repo": "dipak5501/clearinstall",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/clearinstall/",
       "port": 8787,
-      "lastFeature": "Enhance ClearInstall with Real-Time Dependency Risk Analysis",
+      "lastFeature": "Enhance ClearInstall with Public Trend Signals",
       "updatedAt": "2026-12-10T10:35:45.164Z"
     },
     {
@@ -25,7 +25,7 @@
       "repo": "dipak5501/localwiki-explorer",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/local-wiki/",
       "port": 8789,
-      "lastFeature": "Enhance Local Wiki Explorer with Public Trend Signals",
+      "lastFeature": "Enhance Local Wiki Explorer with Trend Signals",
       "updatedAt": "2026-12-10T10:35:45.185Z"
     },
     {
@@ -43,7 +43,7 @@
       "repo": "dipak5501/crypto-tracker-local",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/local-crypto/",
       "port": 8791,
-      "lastFeature": "Improvements for Local Crypto Tracker",
+      "lastFeature": "Local Crypto Tracker Improvements",
       "updatedAt": "2026-12-10T10:35:45.203Z"
     },
     {
@@ -61,7 +61,7 @@
       "repo": "dipak5501/code-cleaner-app",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/codecleaner/",
       "port": 8793,
-      "lastFeature": "Enhance Code Cleaner with Public Trend Signals",
+      "lastFeature": "Optimize Code Cleaner with Public Trend Signals",
       "updatedAt": "2026-12-10T10:35:45.222Z"
     },
     {
@@ -79,7 +79,7 @@
       "repo": "dipak5501/privacy-guard",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/privacy-guard/",
       "port": 8795,
-      "lastFeature": "Enhance Privacy Guard with Trend Signals",
+      "lastFeature": "Enhance Privacy Guard with Public Trend Signals",
       "updatedAt": "2026-12-10T10:35:45.294Z"
     },
     {
@@ -106,7 +106,7 @@
       "repo": "dipak5501/lang-flashcards",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/flashcard-builder/",
       "port": 8798,
-      "lastFeature": "Enhance Flashcard Builder with Public Trend Signals",
+      "lastFeature": "Enhance Flashcard Builder for Language Learning",
       "updatedAt": "2026-12-10T10:35:45.370Z"
     },
     {
@@ -133,7 +133,7 @@
       "repo": "dipak5501/java-desklist",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/java-desklist/",
       "port": 8801,
-      "lastFeature": "Java DeskList Improvements",
+      "lastFeature": "Improvements for Java DeskList",
       "updatedAt": "2026-12-10T10:35:45.459Z"
     },
     {
@@ -224,7 +224,7 @@
       "url": null,
       "port": 8811,
       "lastFeature": "Enhance Local-Marketplace with Trend Signals",
-      "updatedAt": "2026-12-13T13:51:35.940Z"
+      "updatedAt": "2026-12-13T16:59:19.464Z"
     }
   ]
 }
