@@ -25,7 +25,7 @@
       "repo": "dipak5501/localwiki-explorer",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/local-wiki/",
       "port": 8789,
-      "lastFeature": "Enhancing Local Wiki Explorer",
+      "lastFeature": "Enhance Local Wiki Explorer with Public Trend Signals",
       "updatedAt": "2026-12-10T10:35:45.185Z"
     },
     {
@@ -43,7 +43,7 @@
       "repo": "dipak5501/crypto-tracker-local",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/local-crypto/",
       "port": 8791,
-      "lastFeature": "Enhance Local Crypto Tracker with Public Trend Signals",
+      "lastFeature": "Local Crypto Tracker Enhancements",
       "updatedAt": "2026-12-10T10:35:45.203Z"
     },
     {
@@ -70,7 +70,7 @@
       "repo": "dipak5501/cleanmydevice-local",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/cleanmydevice/",
       "port": 8794,
-      "lastFeature": "Optimize Device Performance with CleanMyDevice",
+      "lastFeature": "Optimize CleanMyDevice with Public Trend Signals",
       "updatedAt": "2026-12-10T10:35:45.238Z"
     },
     {
@@ -79,7 +79,7 @@
       "repo": "dipak5501/privacy-guard",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/privacy-guard/",
       "port": 8795,
-      "lastFeature": "Enhance Privacy Guard with Public Trend Signals",
+      "lastFeature": "Enhance Privacy Guard with Trend Signals",
       "updatedAt": "2026-12-10T10:35:45.294Z"
     },
     {
@@ -88,7 +88,7 @@
       "repo": "dipak5501/safety-hub",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/local-safety/",
       "port": 8796,
-      "lastFeature": "Enhancing Local Safety Hub with Public Trend Signals",
+      "lastFeature": "Enhance Local Safety Hub with Public Trend Signals",
       "updatedAt": "2026-12-10T10:35:45.337Z"
     },
     {
@@ -97,7 +97,7 @@
       "repo": "dipak5501/safety-watch",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/local-safety-watch/",
       "port": 8797,
-      "lastFeature": "Enhance Local Safety Watch with Community Feedback",
+      "lastFeature": "Enhance Local Safety Watch with Trend Signals",
       "updatedAt": "2026-12-10T10:35:45.352Z"
     },
     {
@@ -106,7 +106,7 @@
       "repo": "dipak5501/lang-flashcards",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/flashcard-builder/",
       "port": 8798,
-      "lastFeature": "Enhance Flashcard Builder with Public Trend Signals",
+      "lastFeature": "Enhance Flashcard Builder with Modern Features",
       "updatedAt": "2026-12-10T10:35:45.370Z"
     },
     {
@@ -169,7 +169,7 @@
       "repo": "dipak5501/local-storyboard-java",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/local-storyboard/",
       "port": 8805,
-      "lastFeature": "Enhance Local Storyboard Creator",
+      "lastFeature": "Enhancements for Local Storyboard Creator",
       "updatedAt": "2026-12-10T10:35:45.517Z"
     },
     {
@@ -187,7 +187,7 @@
       "repo": "dipak5501/local-agent-manager",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/local-agent/",
       "port": 8807,
-      "lastFeature": "Enhancements for Local Agent Management Utility",
+      "lastFeature": "Enhance Local Agent Management Utility",
       "updatedAt": "2026-12-10T10:35:45.539Z"
     },
     {
@@ -205,7 +205,7 @@
       "repo": null,
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/local-taskcoach/",
       "port": 8809,
-      "lastFeature": "Enhance Local Task Management",
+      "lastFeature": "Enhancing Local Task Management",
       "updatedAt": "2026-12-10T10:35:45.585Z"
     },
     {
@@ -223,8 +223,8 @@
       "repo": "dipak5501/java-local-marketplace",
       "url": null,
       "port": 8811,
-      "lastFeature": "Enhance Local-Marketplace with Public Trend Signals",
-      "updatedAt": "2026-12-14T17:57:34.388Z"
+      "lastFeature": "Enhance Local Marketplace for Handmade Goods",
+      "updatedAt": "2026-12-14T21:03:46.470Z"
     }
   ]
 }
