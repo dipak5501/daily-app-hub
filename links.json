@@ -7,7 +7,7 @@
       "repo": "dipak5501/clearinstall",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/clearinstall/",
       "port": 8787,
-      "lastFeature": "Enhance ClearInstall with Public Trend Signals",
+      "lastFeature": "Enhance ClearInstall for Secure and Transparent Dependency Management",
       "updatedAt": "2026-12-10T10:35:45.164Z"
     },
     {
@@ -25,7 +25,7 @@
       "repo": "dipak5501/localwiki-explorer",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/local-wiki/",
       "port": 8789,
-      "lastFeature": "Enhance Local Wiki Explorer with Trend Signals",
+      "lastFeature": "Enhance Local Wiki Explorer with Public Trend Signals",
       "updatedAt": "2026-12-10T10:35:45.185Z"
     },
     {
@@ -97,7 +97,7 @@
       "repo": "dipak5501/safety-watch",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/local-safety-watch/",
       "port": 8797,
-      "lastFeature": "Enhance Local Safety Watch with Community Feedback",
+      "lastFeature": "Enhance Local Safety Watch with Public Trend Signals",
       "updatedAt": "2026-12-10T10:35:45.352Z"
     },
     {
@@ -133,7 +133,7 @@
       "repo": "dipak5501/java-desklist",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/java-desklist/",
       "port": 8801,
-      "lastFeature": "Improvements for Java DeskList",
+      "lastFeature": "Java DeskList Improvements",
       "updatedAt": "2026-12-10T10:35:45.459Z"
     },
     {
@@ -187,7 +187,7 @@
       "repo": "dipak5501/local-agent-manager",
       "url": "https://firmware-measured-wild-firefox.trycloudflare.com/a/local-agent/",
       "port": 8807,
-      "lastFeature": "Enhancements for Local Agent Management Utility",
+      "lastFeature": "Enhance Local Agent Management Utility",
       "updatedAt": "2026-12-10T10:35:45.539Z"
     },
     {
@@ -223,8 +223,8 @@
       "repo": "dipak5501/java-local-marketplace",
       "url": null,
       "port": 8811,
-      "lastFeature": "Enhance Local-Marketplace with Public Trend Signals",
-      "updatedAt": "2026-12-15T18:54:31.957Z"
+      "lastFeature": "Enhance Local Marketplace for Handmade Goods",
+      "updatedAt": "2026-12-15T22:01:58.657Z"
     }
   ]
 }
