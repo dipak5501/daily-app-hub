@@ -277,6 +277,15 @@ Local port: `127.0.0.1:8811`
 
 ---
 
+### Local Code Review Utility
+
+_Link refreshing on the Mac Studio — reload this page in a minute._
+
+Source: https://github.com/dipak5501/local-code-review-util
+Local port: `127.0.0.1:8812`
+
+---
+
 ## Also see
 
 - [LINKS.md](./LINKS.md) — plain URL list
