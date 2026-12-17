@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://firmware-measured-wild-firefox.trycloudflare.com/a/codeclip/
+https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/codeclip/
 
-[Click here to open](https://firmware-measured-wild-firefox.trycloudflare.com/a/codeclip/)
+[Click here to open](https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/codeclip/)
 
 - Local: http://127.0.0.1:8788/
 - Source: https://github.com/dipak5501/codeclip-app
 - Last feature: Enhance CodeClip with Modern Features
-- Link updated: 2026-12-10T10:35:45.175Z
+- Link updated: 2026-12-17T10:35:59.056Z

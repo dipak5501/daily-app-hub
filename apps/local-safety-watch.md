@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://firmware-measured-wild-firefox.trycloudflare.com/a/local-safety-watch/
+https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/local-safety-watch/
 
-[Click here to open](https://firmware-measured-wild-firefox.trycloudflare.com/a/local-safety-watch/)
+[Click here to open](https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/local-safety-watch/)
 
 - Local: http://127.0.0.1:8797/
 - Source: https://github.com/dipak5501/safety-watch
 - Last feature: Enhance Local Safety Watch with Public Trend Signals
-- Link updated: 2026-12-10T10:35:45.352Z
+- Link updated: 2026-12-17T10:35:59.217Z

@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://firmware-measured-wild-firefox.trycloudflare.com/a/local-taskcoach/
+https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/local-taskcoach/
 
-[Click here to open](https://firmware-measured-wild-firefox.trycloudflare.com/a/local-taskcoach/)
+[Click here to open](https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/local-taskcoach/)
 
 - Local: http://127.0.0.1:8809/
 - Source: —
 - Last feature: Enhance Local Task Management
-- Link updated: 2026-12-10T10:35:45.585Z
+- Link updated: 2026-12-17T10:35:59.383Z
