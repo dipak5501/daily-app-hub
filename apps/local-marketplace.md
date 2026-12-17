@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/local-marketplace/
+https://latina-count-actions-tmp.trycloudflare.com/a/local-marketplace/
 
-[Click here to open](https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/local-marketplace/)
+[Click here to open](https://latina-count-actions-tmp.trycloudflare.com/a/local-marketplace/)
 
 - Local: http://127.0.0.1:8811/
 - Source: https://github.com/dipak5501/java-local-marketplace
 - Last feature: Enhance Local Marketplace for Handmade Goods and Services
-- Link updated: 2026-12-17T10:35:59.464Z
+- Link updated: 2026-12-17T10:43:44.743Z

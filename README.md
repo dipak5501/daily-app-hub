@@ -2,15 +2,15 @@
 
 Tap any URL below on your **phone or laptop**. No VPN.
 
-**Last refreshed:** 2026-12-17T10:35:59.482Z
+**Last refreshed:** 2026-12-17T10:43:44.755Z
 
 ## Live apps
 
 ### ClearInstall
 
-**https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/clearinstall/**
+**https://latina-count-actions-tmp.trycloudflare.com/a/clearinstall/**
 
-[Open ClearInstall](https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/clearinstall/)
+[Open ClearInstall](https://latina-count-actions-tmp.trycloudflare.com/a/clearinstall/)
 
 Source: https://github.com/dipak5501/clearinstall
 Local port: `127.0.0.1:8787`
@@ -19,9 +19,9 @@ Local port: `127.0.0.1:8787`
 
 ### Code Snippet Clipper and Organizer
 
-**https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/codeclip/**
+**https://latina-count-actions-tmp.trycloudflare.com/a/codeclip/**
 
-[Open Code Snippet Clipper and Organizer](https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/codeclip/)
+[Open Code Snippet Clipper and Organizer](https://latina-count-actions-tmp.trycloudflare.com/a/codeclip/)
 
 Source: https://github.com/dipak5501/codeclip-app
 Local port: `127.0.0.1:8788`
@@ -30,9 +30,9 @@ Local port: `127.0.0.1:8788`
 
 ### Local Wiki Explorer
 
-**https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/local-wiki/**
+**https://latina-count-actions-tmp.trycloudflare.com/a/local-wiki/**
 
-[Open Local Wiki Explorer](https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/local-wiki/)
+[Open Local Wiki Explorer](https://latina-count-actions-tmp.trycloudflare.com/a/local-wiki/)
 
 Source: https://github.com/dipak5501/localwiki-explorer
 Local port: `127.0.0.1:8789`
@@ -41,9 +41,9 @@ Local port: `127.0.0.1:8789`
 
 ### Local Music Explorer
 
-**https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/local-music/**
+**https://latina-count-actions-tmp.trycloudflare.com/a/local-music/**
 
-[Open Local Music Explorer](https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/local-music/)
+[Open Local Music Explorer](https://latina-count-actions-tmp.trycloudflare.com/a/local-music/)
 
 Source: https://github.com/dipak5501/local-music-explorer
 Local port: `127.0.0.1:8790`
@@ -52,9 +52,9 @@ Local port: `127.0.0.1:8790`
 
 ### Local Crypto Tracker
 
-**https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/local-crypto/**
+**https://latina-count-actions-tmp.trycloudflare.com/a/local-crypto/**
 
-[Open Local Crypto Tracker](https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/local-crypto/)
+[Open Local Crypto Tracker](https://latina-count-actions-tmp.trycloudflare.com/a/local-crypto/)
 
 Source: https://github.com/dipak5501/crypto-tracker-local
 Local port: `127.0.0.1:8791`
@@ -63,9 +63,9 @@ Local port: `127.0.0.1:8791`
 
 ### Local Artists Directory
 
-**https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/local-artists/**
+**https://latina-count-actions-tmp.trycloudflare.com/a/local-artists/**
 
-[Open Local Artists Directory](https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/local-artists/)
+[Open Local Artists Directory](https://latina-count-actions-tmp.trycloudflare.com/a/local-artists/)
 
 Source: https://github.com/dipak5501/local-artists-directory
 Local port: `127.0.0.1:8792`
@@ -74,9 +74,9 @@ Local port: `127.0.0.1:8792`
 
 ### Code Cleaner
 
-**https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/codecleaner/**
+**https://latina-count-actions-tmp.trycloudflare.com/a/codecleaner/**
 
-[Open Code Cleaner](https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/codecleaner/)
+[Open Code Cleaner](https://latina-count-actions-tmp.trycloudflare.com/a/codecleaner/)
 
 Source: https://github.com/dipak5501/code-cleaner-app
 Local port: `127.0.0.1:8793`
@@ -85,9 +85,9 @@ Local port: `127.0.0.1:8793`
 
 ### CleanMyDevice
 
-**https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/cleanmydevice/**
+**https://latina-count-actions-tmp.trycloudflare.com/a/cleanmydevice/**
 
-[Open CleanMyDevice](https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/cleanmydevice/)
+[Open CleanMyDevice](https://latina-count-actions-tmp.trycloudflare.com/a/cleanmydevice/)
 
 Source: https://github.com/dipak5501/cleanmydevice-local
 Local port: `127.0.0.1:8794`
@@ -96,9 +96,9 @@ Local port: `127.0.0.1:8794`
 
 ### Privacy Guard
 
-**https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/privacy-guard/**
+**https://latina-count-actions-tmp.trycloudflare.com/a/privacy-guard/**
 
-[Open Privacy Guard](https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/privacy-guard/)
+[Open Privacy Guard](https://latina-count-actions-tmp.trycloudflare.com/a/privacy-guard/)
 
 Source: https://github.com/dipak5501/privacy-guard
 Local port: `127.0.0.1:8795`
@@ -107,9 +107,9 @@ Local port: `127.0.0.1:8795`
 
 ### Local Safety Hub
 
-**https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/local-safety/**
+**https://latina-count-actions-tmp.trycloudflare.com/a/local-safety/**
 
-[Open Local Safety Hub](https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/local-safety/)
+[Open Local Safety Hub](https://latina-count-actions-tmp.trycloudflare.com/a/local-safety/)
 
 Source: https://github.com/dipak5501/safety-hub
 Local port: `127.0.0.1:8796`
@@ -118,9 +118,9 @@ Local port: `127.0.0.1:8796`
 
 ### Local Safety Watch
 
-**https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/local-safety-watch/**
+**https://latina-count-actions-tmp.trycloudflare.com/a/local-safety-watch/**
 
-[Open Local Safety Watch](https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/local-safety-watch/)
+[Open Local Safety Watch](https://latina-count-actions-tmp.trycloudflare.com/a/local-safety-watch/)
 
 Source: https://github.com/dipak5501/safety-watch
 Local port: `127.0.0.1:8797`
@@ -129,9 +129,9 @@ Local port: `127.0.0.1:8797`
 
 ### Flashcard Builder for Language Learning
 
-**https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/flashcard-builder/**
+**https://latina-count-actions-tmp.trycloudflare.com/a/flashcard-builder/**
 
-[Open Flashcard Builder for Language Learning](https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/flashcard-builder/)
+[Open Flashcard Builder for Language Learning](https://latina-count-actions-tmp.trycloudflare.com/a/flashcard-builder/)
 
 Source: https://github.com/dipak5501/lang-flashcards
 Local port: `127.0.0.1:8798`
@@ -140,9 +140,9 @@ Local port: `127.0.0.1:8798`
 
 ### Local Event Finder
 
-**https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/local-eventfinder/**
+**https://latina-count-actions-tmp.trycloudflare.com/a/local-eventfinder/**
 
-[Open Local Event Finder](https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/local-eventfinder/)
+[Open Local Event Finder](https://latina-count-actions-tmp.trycloudflare.com/a/local-eventfinder/)
 
 Source: https://github.com/dipak5501/event-finder-local
 Local port: `127.0.0.1:8799`
@@ -151,9 +151,9 @@ Local port: `127.0.0.1:8799`
 
 ### PyTaskBench
 
-**https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/py-taskbench/**
+**https://latina-count-actions-tmp.trycloudflare.com/a/py-taskbench/**
 
-[Open PyTaskBench](https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/py-taskbench/)
+[Open PyTaskBench](https://latina-count-actions-tmp.trycloudflare.com/a/py-taskbench/)
 
 Local port: `127.0.0.1:8800`
 
@@ -161,9 +161,9 @@ Local port: `127.0.0.1:8800`
 
 ### Java DeskList
 
-**https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/java-desklist/**
+**https://latina-count-actions-tmp.trycloudflare.com/a/java-desklist/**
 
-[Open Java DeskList](https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/java-desklist/)
+[Open Java DeskList](https://latina-count-actions-tmp.trycloudflare.com/a/java-desklist/)
 
 Source: https://github.com/dipak5501/java-desklist
 Local port: `127.0.0.1:8801`
@@ -172,9 +172,9 @@ Local port: `127.0.0.1:8801`
 
 ### Local Security Audit Tool
 
-**https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/local-security-audit/**
+**https://latina-count-actions-tmp.trycloudflare.com/a/local-security-audit/**
 
-[Open Local Security Audit Tool](https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/local-security-audit/)
+[Open Local Security Audit Tool](https://latina-count-actions-tmp.trycloudflare.com/a/local-security-audit/)
 
 Source: https://github.com/dipak5501/sec-audit-tool
 Local port: `127.0.0.1:8802`
@@ -183,9 +183,9 @@ Local port: `127.0.0.1:8802`
 
 ### Local Security Check Utility
 
-**https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/local-security-check/**
+**https://latina-count-actions-tmp.trycloudflare.com/a/local-security-check/**
 
-[Open Local Security Check Utility](https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/local-security-check/)
+[Open Local Security Check Utility](https://latina-count-actions-tmp.trycloudflare.com/a/local-security-check/)
 
 Source: https://github.com/dipak5501/java-desksec
 Local port: `127.0.0.1:8803`
@@ -194,9 +194,9 @@ Local port: `127.0.0.1:8803`
 
 ### Local Task Manager
 
-**https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/local-task-manager/**
+**https://latina-count-actions-tmp.trycloudflare.com/a/local-task-manager/**
 
-[Open Local Task Manager](https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/local-task-manager/)
+[Open Local Task Manager](https://latina-count-actions-tmp.trycloudflare.com/a/local-task-manager/)
 
 Source: https://github.com/dipak5501/local-task-manager
 Local port: `127.0.0.1:8804`
@@ -205,9 +205,9 @@ Local port: `127.0.0.1:8804`
 
 ### Local Storyboard Creator
 
-**https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/local-storyboard/**
+**https://latina-count-actions-tmp.trycloudflare.com/a/local-storyboard/**
 
-[Open Local Storyboard Creator](https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/local-storyboard/)
+[Open Local Storyboard Creator](https://latina-count-actions-tmp.trycloudflare.com/a/local-storyboard/)
 
 Source: https://github.com/dipak5501/local-storyboard-java
 Local port: `127.0.0.1:8805`
@@ -216,9 +216,9 @@ Local port: `127.0.0.1:8805`
 
 ### Local Storyteller
 
-**https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/local-storyteller/**
+**https://latina-count-actions-tmp.trycloudflare.com/a/local-storyteller/**
 
-[Open Local Storyteller](https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/local-storyteller/)
+[Open Local Storyteller](https://latina-count-actions-tmp.trycloudflare.com/a/local-storyteller/)
 
 Source: https://github.com/dipak5501/local-storyteller
 Local port: `127.0.0.1:8806`
@@ -227,9 +227,9 @@ Local port: `127.0.0.1:8806`
 
 ### Local Agent Management Utility
 
-**https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/local-agent/**
+**https://latina-count-actions-tmp.trycloudflare.com/a/local-agent/**
 
-[Open Local Agent Management Utility](https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/local-agent/)
+[Open Local Agent Management Utility](https://latina-count-actions-tmp.trycloudflare.com/a/local-agent/)
 
 Source: https://github.com/dipak5501/local-agent-manager
 Local port: `127.0.0.1:8807`
@@ -238,9 +238,9 @@ Local port: `127.0.0.1:8807`
 
 ### Task Coach for Local Task Management
 
-**https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/py-taskcoach/**
+**https://latina-count-actions-tmp.trycloudflare.com/a/py-taskcoach/**
 
-[Open Task Coach for Local Task Management](https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/py-taskcoach/)
+[Open Task Coach for Local Task Management](https://latina-count-actions-tmp.trycloudflare.com/a/py-taskcoach/)
 
 Source: https://github.com/dipak5501/task-coach-py
 Local port: `127.0.0.1:8808`
@@ -249,9 +249,9 @@ Local port: `127.0.0.1:8808`
 
 ### Local Task Management and Checklist Tool
 
-**https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/local-taskcoach/**
+**https://latina-count-actions-tmp.trycloudflare.com/a/local-taskcoach/**
 
-[Open Local Task Management and Checklist Tool](https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/local-taskcoach/)
+[Open Local Task Management and Checklist Tool](https://latina-count-actions-tmp.trycloudflare.com/a/local-taskcoach/)
 
 Local port: `127.0.0.1:8809`
 
@@ -259,9 +259,9 @@ Local port: `127.0.0.1:8809`
 
 ### Py-Security-Audit
 
-**https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/py-security-audit/**
+**https://latina-count-actions-tmp.trycloudflare.com/a/py-security-audit/**
 
-[Open Py-Security-Audit](https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/py-security-audit/)
+[Open Py-Security-Audit](https://latina-count-actions-tmp.trycloudflare.com/a/py-security-audit/)
 
 Source: https://github.com/dipak5501/py-security-audit
 Local port: `127.0.0.1:8810`
@@ -270,9 +270,9 @@ Local port: `127.0.0.1:8810`
 
 ### Local Marketplace for Handmade Goods and Services
 
-**https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/local-marketplace/**
+**https://latina-count-actions-tmp.trycloudflare.com/a/local-marketplace/**
 
-[Open Local Marketplace for Handmade Goods and Services](https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/local-marketplace/)
+[Open Local Marketplace for Handmade Goods and Services](https://latina-count-actions-tmp.trycloudflare.com/a/local-marketplace/)
 
 Source: https://github.com/dipak5501/java-local-marketplace
 Local port: `127.0.0.1:8811`
@@ -281,9 +281,9 @@ Local port: `127.0.0.1:8811`
 
 ### Local Code Review Utility
 
-**https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/local-code-review/**
+**https://latina-count-actions-tmp.trycloudflare.com/a/local-code-review/**
 
-[Open Local Code Review Utility](https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/local-code-review/)
+[Open Local Code Review Utility](https://latina-count-actions-tmp.trycloudflare.com/a/local-code-review/)
 
 Source: https://github.com/dipak5501/local-code-review-util
 Local port: `127.0.0.1:8812`

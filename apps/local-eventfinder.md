@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/local-eventfinder/
+https://latina-count-actions-tmp.trycloudflare.com/a/local-eventfinder/
 
-[Click here to open](https://pipe-teams-pharmacology-allergy.trycloudflare.com/a/local-eventfinder/)
+[Click here to open](https://latina-count-actions-tmp.trycloudflare.com/a/local-eventfinder/)
 
 - Local: http://127.0.0.1:8799/
 - Source: https://github.com/dipak5501/event-finder-local
 - Last feature: Enhance Local Event Finder
-- Link updated: 2026-12-17T10:35:59.247Z
+- Link updated: 2026-12-17T10:43:44.549Z
