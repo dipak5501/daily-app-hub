@@ -8,5 +8,5 @@ https://latina-count-actions-tmp.trycloudflare.com/a/local-artists/
 
 - Local: http://127.0.0.1:8792/
 - Source: https://github.com/dipak5501/local-artists-directory
-- Last feature: Enhance Local Artists Directory with Public Trend Signals
+- Last feature: Enhance Local Artists Directory with Trending Features
 - Link updated: 2026-12-17T10:43:44.445Z
