@@ -290,6 +290,15 @@ Local port: `127.0.0.1:8812`
 
 ---
 
+### Local Task Coach Manager
+
+_Link refreshing on the Mac Studio — reload this page in a minute._
+
+Source: https://github.com/dipak5501/taskcoach-manager-java
+Local port: `127.0.0.1:8813`
+
+---
+
 ## Also see
 
 - [LINKS.md](./LINKS.md) — plain URL list

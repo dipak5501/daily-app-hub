@@ -16,7 +16,7 @@
       "repo": "dipak5501/codeclip-app",
       "url": "https://provision-stud-generous-fleece.trycloudflare.com/a/codeclip/",
       "port": 8788,
-      "lastFeature": "Enhance CodeClip with Trending Features",
+      "lastFeature": "Enhance CodeClip with Public Trend Signals",
       "updatedAt": "2026-12-18T10:44:04.660Z"
     },
     {
@@ -34,7 +34,7 @@
       "repo": "dipak5501/local-music-explorer",
       "url": "https://provision-stud-generous-fleece.trycloudflare.com/a/local-music/",
       "port": 8790,
-      "lastFeature": "Enhance Local Music Explorer with Public Trend Signals",
+      "lastFeature": "Enhance Local Music Explorer",
       "updatedAt": "2026-12-18T10:44:04.677Z"
     },
     {
@@ -52,7 +52,7 @@
       "repo": "dipak5501/local-artists-directory",
       "url": "https://provision-stud-generous-fleece.trycloudflare.com/a/local-artists/",
       "port": 8792,
-      "lastFeature": "Enhance Local Artists Directory with Trending Features",
+      "lastFeature": "Enhance Local Artists Directory with Public Trend Signals",
       "updatedAt": "2026-12-18T10:44:04.697Z"
     },
     {
@@ -70,7 +70,7 @@
       "repo": "dipak5501/cleanmydevice-local",
       "url": "https://provision-stud-generous-fleece.trycloudflare.com/a/cleanmydevice/",
       "port": 8794,
-      "lastFeature": "Enhance CleanMyDevice with Trending Features",
+      "lastFeature": "Enhance CleanMyDevice with Public Trend Signals",
       "updatedAt": "2026-12-18T10:44:04.719Z"
     },
     {
@@ -79,7 +79,7 @@
       "repo": "dipak5501/privacy-guard",
       "url": "https://provision-stud-generous-fleece.trycloudflare.com/a/privacy-guard/",
       "port": 8795,
-      "lastFeature": "Enhance Privacy Guard with Trend Signals",
+      "lastFeature": "Enhance Privacy Guard with Public Trend Signals",
       "updatedAt": "2026-12-18T10:44:04.742Z"
     },
     {
@@ -97,7 +97,7 @@
       "repo": "dipak5501/safety-watch",
       "url": "https://provision-stud-generous-fleece.trycloudflare.com/a/local-safety-watch/",
       "port": 8797,
-      "lastFeature": "Enhance Local Safety Watch with Public Trend Signals",
+      "lastFeature": "Enhance Local Safety Watch with Trend Signals",
       "updatedAt": "2026-12-18T10:44:04.809Z"
     },
     {
@@ -115,7 +115,7 @@
       "repo": "dipak5501/event-finder-local",
       "url": "https://provision-stud-generous-fleece.trycloudflare.com/a/local-eventfinder/",
       "port": 8799,
-      "lastFeature": "Enhance Local Event Finder",
+      "lastFeature": "Enhance Local Event Finder with Public Trend Signals",
       "updatedAt": "2026-12-18T10:44:04.839Z"
     },
     {
@@ -169,7 +169,7 @@
       "repo": "dipak5501/local-storyboard-java",
       "url": "https://provision-stud-generous-fleece.trycloudflare.com/a/local-storyboard/",
       "port": 8805,
-      "lastFeature": "Enhance Local Storyboard Creator",
+      "lastFeature": "Enhancements for Local Storyboard Creator",
       "updatedAt": "2026-12-18T10:44:04.913Z"
     },
     {
@@ -187,7 +187,7 @@
       "repo": "dipak5501/local-agent-manager",
       "url": "https://provision-stud-generous-fleece.trycloudflare.com/a/local-agent/",
       "port": 8807,
-      "lastFeature": "Enhance Local Agent Management Utility",
+      "lastFeature": "Enhancing Local Agent Management Utility",
       "updatedAt": "2026-12-18T10:44:04.972Z"
     },
     {
@@ -205,7 +205,7 @@
       "repo": null,
       "url": "https://provision-stud-generous-fleece.trycloudflare.com/a/local-taskcoach/",
       "port": 8809,
-      "lastFeature": "Enhancements for Local Task Management Tool",
+      "lastFeature": "Enhance Local Task Management",
       "updatedAt": "2026-12-18T10:44:05.027Z"
     },
     {
@@ -234,6 +234,15 @@
       "port": 8812,
       "lastFeature": null,
       "updatedAt": "2026-12-18T10:44:05.066Z"
+    },
+    {
+      "slug": "local-taskcoach-java",
+      "title": "Local Task Coach Manager",
+      "repo": "dipak5501/taskcoach-manager-java",
+      "url": null,
+      "port": 8813,
+      "lastFeature": "Enhancements for Local Task Coach Manager",
+      "updatedAt": "2026-12-18T18:50:42.312Z"
     }
   ]
 }
