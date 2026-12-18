@@ -8,5 +8,5 @@ https://latina-count-actions-tmp.trycloudflare.com/a/local-safety-watch/
 
 - Local: http://127.0.0.1:8797/
 - Source: https://github.com/dipak5501/safety-watch
-- Last feature: Enhance Local Safety Watch with Community Engagement Tools
+- Last feature: Enhance Local Safety Watch with Public Trend Signals
 - Link updated: 2026-12-17T10:43:44.490Z
