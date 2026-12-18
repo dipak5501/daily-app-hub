@@ -1,107 +1,107 @@
 # Direct links
 
-Updated: 2026-12-18T09:32:58.743Z
+Updated: 2026-12-18T10:44:05.102Z
 
 ## ClearInstall
 
-https://latina-count-actions-tmp.trycloudflare.com/a/clearinstall/
+https://provision-stud-generous-fleece.trycloudflare.com/a/clearinstall/
 
 ## Code Snippet Clipper and Organizer
 
-https://latina-count-actions-tmp.trycloudflare.com/a/codeclip/
+https://provision-stud-generous-fleece.trycloudflare.com/a/codeclip/
 
 ## Local Wiki Explorer
 
-https://latina-count-actions-tmp.trycloudflare.com/a/local-wiki/
+https://provision-stud-generous-fleece.trycloudflare.com/a/local-wiki/
 
 ## Local Music Explorer
 
-https://latina-count-actions-tmp.trycloudflare.com/a/local-music/
+https://provision-stud-generous-fleece.trycloudflare.com/a/local-music/
 
 ## Local Crypto Tracker
 
-https://latina-count-actions-tmp.trycloudflare.com/a/local-crypto/
+https://provision-stud-generous-fleece.trycloudflare.com/a/local-crypto/
 
 ## Local Artists Directory
 
-https://latina-count-actions-tmp.trycloudflare.com/a/local-artists/
+https://provision-stud-generous-fleece.trycloudflare.com/a/local-artists/
 
 ## Code Cleaner
 
-https://latina-count-actions-tmp.trycloudflare.com/a/codecleaner/
+https://provision-stud-generous-fleece.trycloudflare.com/a/codecleaner/
 
 ## CleanMyDevice
 
-https://latina-count-actions-tmp.trycloudflare.com/a/cleanmydevice/
+https://provision-stud-generous-fleece.trycloudflare.com/a/cleanmydevice/
 
 ## Privacy Guard
 
-https://latina-count-actions-tmp.trycloudflare.com/a/privacy-guard/
+https://provision-stud-generous-fleece.trycloudflare.com/a/privacy-guard/
 
 ## Local Safety Hub
 
-https://latina-count-actions-tmp.trycloudflare.com/a/local-safety/
+https://provision-stud-generous-fleece.trycloudflare.com/a/local-safety/
 
 ## Local Safety Watch
 
-https://latina-count-actions-tmp.trycloudflare.com/a/local-safety-watch/
+https://provision-stud-generous-fleece.trycloudflare.com/a/local-safety-watch/
 
 ## Flashcard Builder for Language Learning
 
-https://latina-count-actions-tmp.trycloudflare.com/a/flashcard-builder/
+https://provision-stud-generous-fleece.trycloudflare.com/a/flashcard-builder/
 
 ## Local Event Finder
 
-https://latina-count-actions-tmp.trycloudflare.com/a/local-eventfinder/
+https://provision-stud-generous-fleece.trycloudflare.com/a/local-eventfinder/
 
 ## PyTaskBench
 
-https://latina-count-actions-tmp.trycloudflare.com/a/py-taskbench/
+https://provision-stud-generous-fleece.trycloudflare.com/a/py-taskbench/
 
 ## Java DeskList
 
-https://latina-count-actions-tmp.trycloudflare.com/a/java-desklist/
+https://provision-stud-generous-fleece.trycloudflare.com/a/java-desklist/
 
 ## Local Security Audit Tool
 
-https://latina-count-actions-tmp.trycloudflare.com/a/local-security-audit/
+https://provision-stud-generous-fleece.trycloudflare.com/a/local-security-audit/
 
 ## Local Security Check Utility
 
-https://latina-count-actions-tmp.trycloudflare.com/a/local-security-check/
+https://provision-stud-generous-fleece.trycloudflare.com/a/local-security-check/
 
 ## Local Task Manager
 
-https://latina-count-actions-tmp.trycloudflare.com/a/local-task-manager/
+https://provision-stud-generous-fleece.trycloudflare.com/a/local-task-manager/
 
 ## Local Storyboard Creator
 
-https://latina-count-actions-tmp.trycloudflare.com/a/local-storyboard/
+https://provision-stud-generous-fleece.trycloudflare.com/a/local-storyboard/
 
 ## Local Storyteller
 
-https://latina-count-actions-tmp.trycloudflare.com/a/local-storyteller/
+https://provision-stud-generous-fleece.trycloudflare.com/a/local-storyteller/
 
 ## Local Agent Management Utility
 
-https://latina-count-actions-tmp.trycloudflare.com/a/local-agent/
+https://provision-stud-generous-fleece.trycloudflare.com/a/local-agent/
 
 ## Task Coach for Local Task Management
 
-https://latina-count-actions-tmp.trycloudflare.com/a/py-taskcoach/
+https://provision-stud-generous-fleece.trycloudflare.com/a/py-taskcoach/
 
 ## Local Task Management and Checklist Tool
 
-https://latina-count-actions-tmp.trycloudflare.com/a/local-taskcoach/
+https://provision-stud-generous-fleece.trycloudflare.com/a/local-taskcoach/
 
 ## Py-Security-Audit
 
-https://latina-count-actions-tmp.trycloudflare.com/a/py-security-audit/
+https://provision-stud-generous-fleece.trycloudflare.com/a/py-security-audit/
 
 ## Local Marketplace for Handmade Goods and Services
 
-https://latina-count-actions-tmp.trycloudflare.com/a/local-marketplace/
+https://provision-stud-generous-fleece.trycloudflare.com/a/local-marketplace/
 
 ## Local Code Review Utility
 
-https://latina-count-actions-tmp.trycloudflare.com/a/local-code-review/
+https://provision-stud-generous-fleece.trycloudflare.com/a/local-code-review/

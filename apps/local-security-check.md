@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://latina-count-actions-tmp.trycloudflare.com/a/local-security-check/
+https://provision-stud-generous-fleece.trycloudflare.com/a/local-security-check/
 
-[Click here to open](https://latina-count-actions-tmp.trycloudflare.com/a/local-security-check/)
+[Click here to open](https://provision-stud-generous-fleece.trycloudflare.com/a/local-security-check/)
 
 - Local: http://127.0.0.1:8803/
 - Source: https://github.com/dipak5501/java-desksec
 - Last feature: Enhance Local Security Check Utility
-- Link updated: 2026-12-17T10:43:44.654Z
+- Link updated: 2026-12-18T10:44:04.888Z
