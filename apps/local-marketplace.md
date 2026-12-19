@@ -8,5 +8,5 @@ https://provision-stud-generous-fleece.trycloudflare.com/a/local-marketplace/
 
 - Local: http://127.0.0.1:8811/
 - Source: https://github.com/dipak5501/java-local-marketplace
-- Last feature: Enhance Local-Marketplace with Cutting-Edge Features
+- Last feature: Enhance Local-Marketplace with Trend Signals
 - Link updated: 2026-12-18T10:44:05.053Z
