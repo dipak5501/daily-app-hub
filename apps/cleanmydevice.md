@@ -8,5 +8,5 @@ https://provision-stud-generous-fleece.trycloudflare.com/a/cleanmydevice/
 
 - Local: http://127.0.0.1:8794/
 - Source: https://github.com/dipak5501/cleanmydevice-local
-- Last feature: Optimize Device Performance with Advanced AI
+- Last feature: Enhance CleanMyDevice with AI-Powered Features
 - Link updated: 2026-12-18T10:44:04.719Z
