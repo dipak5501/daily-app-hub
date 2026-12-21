@@ -8,5 +8,5 @@ https://provision-stud-generous-fleece.trycloudflare.com/a/codecleaner/
 
 - Local: http://127.0.0.1:8793/
 - Source: https://github.com/dipak5501/code-cleaner-app
-- Last feature: Enhance Code Cleaner with AI Trends
+- Last feature: Enhancing Code Cleaner with AI Trends
 - Link updated: 2026-12-18T10:44:04.706Z
