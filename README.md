@@ -299,6 +299,15 @@ Local port: `127.0.0.1:8813`
 
 ---
 
+### Local AI Assistant
+
+_Link refreshing on the Mac Studio — reload this page in a minute._
+
+Source: https://github.com/dipak5501/local-assistant
+Local port: `127.0.0.1:8814`
+
+---
+
 ## Also see
 
 - [LINKS.md](./LINKS.md) — plain URL list

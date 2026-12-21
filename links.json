@@ -7,7 +7,7 @@
       "repo": "dipak5501/clearinstall",
       "url": "https://provision-stud-generous-fleece.trycloudflare.com/a/clearinstall/",
       "port": 8787,
-      "lastFeature": "Enhance ClearInstall with Modern Security Features",
+      "lastFeature": "Enhance ClearInstall with Cutting-Edge Features",
       "updatedAt": "2026-12-18T10:44:04.650Z"
     },
     {
@@ -16,7 +16,7 @@
       "repo": "dipak5501/codeclip-app",
       "url": "https://provision-stud-generous-fleece.trycloudflare.com/a/codeclip/",
       "port": 8788,
-      "lastFeature": "Enhance CodeClip with AI-Powered Snippet Analysis",
+      "lastFeature": "Enhance CodeClip with AI-Powered Features",
       "updatedAt": "2026-12-18T10:44:04.660Z"
     },
     {
@@ -34,7 +34,7 @@
       "repo": "dipak5501/local-music-explorer",
       "url": "https://provision-stud-generous-fleece.trycloudflare.com/a/local-music/",
       "port": 8790,
-      "lastFeature": "Enhance Local Music Explorer",
+      "lastFeature": "Enhance Local Music Explorer with Public Trend Signals",
       "updatedAt": "2026-12-18T10:44:04.677Z"
     },
     {
@@ -43,7 +43,7 @@
       "repo": "dipak5501/crypto-tracker-local",
       "url": "https://provision-stud-generous-fleece.trycloudflare.com/a/local-crypto/",
       "port": 8791,
-      "lastFeature": "Enhance Local Crypto Tracker with Trend Analysis Features",
+      "lastFeature": "Enhance Local Crypto Tracker with AI Trends",
       "updatedAt": "2026-12-18T10:44:04.686Z"
     },
     {
@@ -61,7 +61,7 @@
       "repo": "dipak5501/code-cleaner-app",
       "url": "https://provision-stud-generous-fleece.trycloudflare.com/a/codecleaner/",
       "port": 8793,
-      "lastFeature": "Enhance Code Cleaner with AI-Powered Insights",
+      "lastFeature": "Enhance Code Cleaner with AI-Powered Features",
       "updatedAt": "2026-12-18T10:44:04.706Z"
     },
     {
@@ -70,7 +70,7 @@
       "repo": "dipak5501/cleanmydevice-local",
       "url": "https://provision-stud-generous-fleece.trycloudflare.com/a/cleanmydevice/",
       "port": 8794,
-      "lastFeature": "Enhance CleanMyDevice with AI-Powered Features",
+      "lastFeature": "Enhance CleanMyDevice with AI-Powered Insights",
       "updatedAt": "2026-12-18T10:44:04.719Z"
     },
     {
@@ -88,7 +88,7 @@
       "repo": "dipak5501/safety-hub",
       "url": "https://provision-stud-generous-fleece.trycloudflare.com/a/local-safety/",
       "port": 8796,
-      "lastFeature": "Enhancing Local Safety Hub with Public Trend Signals",
+      "lastFeature": "Enhance Local Safety Hub with AI Trends",
       "updatedAt": "2026-12-18T10:44:04.796Z"
     },
     {
@@ -115,7 +115,7 @@
       "repo": "dipak5501/event-finder-local",
       "url": "https://provision-stud-generous-fleece.trycloudflare.com/a/local-eventfinder/",
       "port": 8799,
-      "lastFeature": "Enhance Local Event Finder",
+      "lastFeature": "Enhance Local Event Finder with Public Trend Signals",
       "updatedAt": "2026-12-18T10:44:04.839Z"
     },
     {
@@ -151,7 +151,7 @@
       "repo": "dipak5501/java-desksec",
       "url": "https://provision-stud-generous-fleece.trycloudflare.com/a/local-security-check/",
       "port": 8803,
-      "lastFeature": "Enhance Local Security Check Utility with Cutting-Edge Trends",
+      "lastFeature": "Enhance Local Security Check Utility with AI Trends",
       "updatedAt": "2026-12-18T10:44:04.888Z"
     },
     {
@@ -169,7 +169,7 @@
       "repo": "dipak5501/local-storyboard-java",
       "url": "https://provision-stud-generous-fleece.trycloudflare.com/a/local-storyboard/",
       "port": 8805,
-      "lastFeature": "Enhance Local Storyboard Creator with Public Trend Signals",
+      "lastFeature": "Enhance Local Storyboard Creator",
       "updatedAt": "2026-12-18T10:44:04.913Z"
     },
     {
@@ -187,7 +187,7 @@
       "repo": "dipak5501/local-agent-manager",
       "url": "https://provision-stud-generous-fleece.trycloudflare.com/a/local-agent/",
       "port": 8807,
-      "lastFeature": "Enhancements for Local Agent Management Utility",
+      "lastFeature": "Enhance Local Agent Management Utility",
       "updatedAt": "2026-12-18T10:44:04.972Z"
     },
     {
@@ -223,7 +223,7 @@
       "repo": "dipak5501/java-local-marketplace",
       "url": "https://provision-stud-generous-fleece.trycloudflare.com/a/local-marketplace/",
       "port": 8811,
-      "lastFeature": "Enhance Local Marketplace for Handmade Goods",
+      "lastFeature": "Enhance Local Marketplace for Handmade Goods and Services",
       "updatedAt": "2026-12-18T10:44:05.053Z"
     },
     {
@@ -241,8 +241,17 @@
       "repo": "dipak5501/taskcoach-manager-java",
       "url": null,
       "port": 8813,
-      "lastFeature": "Enhance Local Task Coach Manager",
-      "updatedAt": "2026-12-21T15:44:47.526Z"
+      "lastFeature": "Enhance Local Task Coach Manager with AI-Powered Features",
+      "updatedAt": "2026-12-21T18:53:07.544Z"
+    },
+    {
+      "slug": "local-assistant",
+      "title": "Local AI Assistant",
+      "repo": "dipak5501/local-assistant",
+      "url": null,
+      "port": 8814,
+      "lastFeature": null,
+      "updatedAt": "2026-12-21"
     }
   ]
 }

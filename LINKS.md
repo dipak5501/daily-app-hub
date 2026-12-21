@@ -1,6 +1,6 @@
 # Direct links
 
-Updated: 2026-12-21T16:30:13.990Z
+Updated: 2026-12-21T18:59:20.789Z
 
 ## ClearInstall
 
@@ -107,5 +107,9 @@ https://provision-stud-generous-fleece.trycloudflare.com/a/local-marketplace/
 https://provision-stud-generous-fleece.trycloudflare.com/a/local-code-review/
 
 ## Local Task Coach Manager
+
+_starting — tunnel not ready_
+
+## Local AI Assistant
 
 _starting — tunnel not ready_
