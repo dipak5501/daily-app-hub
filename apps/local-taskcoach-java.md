@@ -8,5 +8,5 @@ _Tunnel not ready yet — check back in a minute._
 
 - Local: http://127.0.0.1:8813/
 - Source: https://github.com/dipak5501/taskcoach-manager-java
-- Last feature: Enhance Local Task Coach Manager with AI-Powered Features
-- Link updated: 2026-12-22T13:44:15.257Z
+- Last feature: Enhance Local Task Coach Manager with Public Trend Signals
+- Link updated: 2026-12-22T16:52:56.279Z
