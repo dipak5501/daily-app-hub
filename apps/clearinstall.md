@@ -8,5 +8,5 @@ https://provision-stud-generous-fleece.trycloudflare.com/a/clearinstall/
 
 - Local: http://127.0.0.1:8787/
 - Source: https://github.com/dipak5501/clearinstall
-- Last feature: Enhance ClearInstall with Modern Security Features
+- Last feature: Enhance ClearInstall with Cutting-Edge Features
 - Link updated: 2026-12-18T10:44:04.650Z
