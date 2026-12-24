@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://provision-stud-generous-fleece.trycloudflare.com/a/flashcard-builder/
+https://recipients-guided-economy-chain.trycloudflare.com/a/flashcard-builder/
 
-[Click here to open](https://provision-stud-generous-fleece.trycloudflare.com/a/flashcard-builder/)
+[Click here to open](https://recipients-guided-economy-chain.trycloudflare.com/a/flashcard-builder/)
 
 - Local: http://127.0.0.1:8798/
 - Source: https://github.com/dipak5501/lang-flashcards
 - Last feature: Enhance Flashcard Builder with AI Integration
-- Link updated: 2026-12-18T10:44:04.827Z
+- Link updated: 2026-12-24T12:08:22.760Z

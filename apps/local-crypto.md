@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://provision-stud-generous-fleece.trycloudflare.com/a/local-crypto/
+https://recipients-guided-economy-chain.trycloudflare.com/a/local-crypto/
 
-[Click here to open](https://provision-stud-generous-fleece.trycloudflare.com/a/local-crypto/)
+[Click here to open](https://recipients-guided-economy-chain.trycloudflare.com/a/local-crypto/)
 
 - Local: http://127.0.0.1:8791/
 - Source: https://github.com/dipak5501/crypto-tracker-local
 - Last feature: Enhance Local Crypto Tracker with Public Trend Signals
-- Link updated: 2026-12-18T10:44:04.686Z
+- Link updated: 2026-12-24T12:08:22.689Z

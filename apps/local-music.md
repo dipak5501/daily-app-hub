@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://provision-stud-generous-fleece.trycloudflare.com/a/local-music/
+https://recipients-guided-economy-chain.trycloudflare.com/a/local-music/
 
-[Click here to open](https://provision-stud-generous-fleece.trycloudflare.com/a/local-music/)
+[Click here to open](https://recipients-guided-economy-chain.trycloudflare.com/a/local-music/)
 
 - Local: http://127.0.0.1:8790/
 - Source: https://github.com/dipak5501/local-music-explorer
 - Last feature: Enhance Local Music Explorer
-- Link updated: 2026-12-18T10:44:04.677Z
+- Link updated: 2026-12-24T12:08:22.679Z
