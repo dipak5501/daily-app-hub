@@ -8,5 +8,5 @@ https://recipients-guided-economy-chain.trycloudflare.com/a/privacy-guard/
 
 - Local: http://127.0.0.1:8795/
 - Source: https://github.com/dipak5501/privacy-guard
-- Last feature: Enhance Privacy Guard with Cutting-Edge Monitoring Tools
+- Last feature: Enhance Privacy Guard with Public Trend Signals
 - Link updated: 2026-12-24T12:08:22.730Z
