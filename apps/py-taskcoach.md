@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://disabilities-stanley-endless-setup.trycloudflare.com/a/py-taskcoach/
+https://warrior-scanning-samuel-entrepreneur.trycloudflare.com/a/py-taskcoach/
 
-[Click here to open](https://disabilities-stanley-endless-setup.trycloudflare.com/a/py-taskcoach/)
+[Click here to open](https://warrior-scanning-samuel-entrepreneur.trycloudflare.com/a/py-taskcoach/)
 
 - Local: http://127.0.0.1:8808/
 - Source: https://github.com/dipak5501/task-coach-py
 - Last feature: —
-- Link updated: 2026-12-28T19:01:58.460Z
+- Link updated: 2026-12-28T19:02:39.043Z
