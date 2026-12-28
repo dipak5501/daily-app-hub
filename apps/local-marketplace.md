@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://his-disable-motorcycles-recovery.trycloudflare.com/a/local-marketplace/
+https://holidays-reproduction-committee-blackberry.trycloudflare.com/a/local-marketplace/
 
-[Click here to open](https://his-disable-motorcycles-recovery.trycloudflare.com/a/local-marketplace/)
+[Click here to open](https://holidays-reproduction-committee-blackberry.trycloudflare.com/a/local-marketplace/)
 
 - Local: http://127.0.0.1:8811/
 - Source: https://github.com/dipak5501/java-local-marketplace
 - Last feature: Enhance Local Marketplace with Modern UI and User Engagement
-- Link updated: 2026-12-28T21:30:45.345Z
+- Link updated: 2026-12-28T21:31:24.442Z
