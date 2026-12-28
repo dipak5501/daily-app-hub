@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://bases-spin-lens-equally.trycloudflare.com/a/local-safety/
+https://wrap-expansys-critical-unwrap.trycloudflare.com/a/local-safety/
 
-[Click here to open](https://bases-spin-lens-equally.trycloudflare.com/a/local-safety/)
+[Click here to open](https://wrap-expansys-critical-unwrap.trycloudflare.com/a/local-safety/)
 
 - Local: http://127.0.0.1:8796/
 - Source: https://github.com/dipak5501/safety-hub
 - Last feature: Enhance Local Safety Hub with Public Trend Signals
-- Link updated: 2026-12-28T21:33:19.970Z
+- Link updated: 2026-12-28T21:33:58.435Z

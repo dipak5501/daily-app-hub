@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://bases-spin-lens-equally.trycloudflare.com/a/java-desklist/
+https://wrap-expansys-critical-unwrap.trycloudflare.com/a/java-desklist/
 
-[Click here to open](https://bases-spin-lens-equally.trycloudflare.com/a/java-desklist/)
+[Click here to open](https://wrap-expansys-critical-unwrap.trycloudflare.com/a/java-desklist/)
 
 - Local: http://127.0.0.1:8801/
 - Source: https://github.com/dipak5501/java-desklist
 - Last feature: Improving Java DeskList with Public Trend Signals
-- Link updated: 2026-12-28T21:33:19.977Z
+- Link updated: 2026-12-28T21:33:58.443Z
