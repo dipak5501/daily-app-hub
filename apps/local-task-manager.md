@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://exciting-smoking-engine-laden.trycloudflare.com/a/local-task-manager/
+https://turner-prisoner-mass-pub.trycloudflare.com/a/local-task-manager/
 
-[Click here to open](https://exciting-smoking-engine-laden.trycloudflare.com/a/local-task-manager/)
+[Click here to open](https://turner-prisoner-mass-pub.trycloudflare.com/a/local-task-manager/)
 
 - Local: http://127.0.0.1:8804/
 - Source: https://github.com/dipak5501/local-task-manager
 - Last feature: —
-- Link updated: 2026-12-28T19:05:54.605Z
+- Link updated: 2026-12-28T19:06:35.102Z

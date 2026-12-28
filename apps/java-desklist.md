@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://exciting-smoking-engine-laden.trycloudflare.com/a/java-desklist/
+https://turner-prisoner-mass-pub.trycloudflare.com/a/java-desklist/
 
-[Click here to open](https://exciting-smoking-engine-laden.trycloudflare.com/a/java-desklist/)
+[Click here to open](https://turner-prisoner-mass-pub.trycloudflare.com/a/java-desklist/)
 
 - Local: http://127.0.0.1:8801/
 - Source: https://github.com/dipak5501/java-desklist
 - Last feature: Enhancements for Java DeskList
-- Link updated: 2026-12-28T19:05:54.600Z
+- Link updated: 2026-12-28T19:06:35.098Z

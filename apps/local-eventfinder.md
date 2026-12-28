@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://exciting-smoking-engine-laden.trycloudflare.com/a/local-eventfinder/
+https://turner-prisoner-mass-pub.trycloudflare.com/a/local-eventfinder/
 
-[Click here to open](https://exciting-smoking-engine-laden.trycloudflare.com/a/local-eventfinder/)
+[Click here to open](https://turner-prisoner-mass-pub.trycloudflare.com/a/local-eventfinder/)
 
 - Local: http://127.0.0.1:8799/
 - Source: https://github.com/dipak5501/event-finder-local
 - Last feature: Enhance Local Event Finder
-- Link updated: 2026-12-28T19:05:54.597Z
+- Link updated: 2026-12-28T19:06:35.094Z
