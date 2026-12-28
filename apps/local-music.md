@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://resident-place-maritime-crowd.trycloudflare.com/a/local-music/
+https://tell-panels-por-married.trycloudflare.com/a/local-music/
 
-[Click here to open](https://resident-place-maritime-crowd.trycloudflare.com/a/local-music/)
+[Click here to open](https://tell-panels-por-married.trycloudflare.com/a/local-music/)
 
 - Local: http://127.0.0.1:8790/
 - Source: https://github.com/dipak5501/local-music-explorer
 - Last feature: Enhance Local Music Explorer
-- Link updated: 2026-12-28T19:03:57.369Z
+- Link updated: 2026-12-28T19:04:35.807Z

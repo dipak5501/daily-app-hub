@@ -1,115 +1,115 @@
 # Direct links
 
-Updated: 2026-12-28T19:03:57.417Z
+Updated: 2026-12-28T19:04:35.853Z
 
 ## ClearInstall
 
-https://resident-place-maritime-crowd.trycloudflare.com/a/clearinstall/
+https://tell-panels-por-married.trycloudflare.com/a/clearinstall/
 
 ## Code Snippet Clipper and Organizer
 
-https://resident-place-maritime-crowd.trycloudflare.com/a/codeclip/
+https://tell-panels-por-married.trycloudflare.com/a/codeclip/
 
 ## Local Wiki Explorer
 
-https://resident-place-maritime-crowd.trycloudflare.com/a/local-wiki/
+https://tell-panels-por-married.trycloudflare.com/a/local-wiki/
 
 ## Local Music Explorer
 
-https://resident-place-maritime-crowd.trycloudflare.com/a/local-music/
+https://tell-panels-por-married.trycloudflare.com/a/local-music/
 
 ## Local Crypto Tracker
 
-https://resident-place-maritime-crowd.trycloudflare.com/a/local-crypto/
+https://tell-panels-por-married.trycloudflare.com/a/local-crypto/
 
 ## Local Artists Directory
 
-https://resident-place-maritime-crowd.trycloudflare.com/a/local-artists/
+https://tell-panels-por-married.trycloudflare.com/a/local-artists/
 
 ## Code Cleaner
 
-https://resident-place-maritime-crowd.trycloudflare.com/a/codecleaner/
+https://tell-panels-por-married.trycloudflare.com/a/codecleaner/
 
 ## CleanMyDevice
 
-https://resident-place-maritime-crowd.trycloudflare.com/a/cleanmydevice/
+https://tell-panels-por-married.trycloudflare.com/a/cleanmydevice/
 
 ## Privacy Guard
 
-https://resident-place-maritime-crowd.trycloudflare.com/a/privacy-guard/
+https://tell-panels-por-married.trycloudflare.com/a/privacy-guard/
 
 ## Local Safety Hub
 
-https://resident-place-maritime-crowd.trycloudflare.com/a/local-safety/
+https://tell-panels-por-married.trycloudflare.com/a/local-safety/
 
 ## Local Safety Watch
 
-https://resident-place-maritime-crowd.trycloudflare.com/a/local-safety-watch/
+https://tell-panels-por-married.trycloudflare.com/a/local-safety-watch/
 
 ## Flashcard Builder for Language Learning
 
-https://resident-place-maritime-crowd.trycloudflare.com/a/flashcard-builder/
+https://tell-panels-por-married.trycloudflare.com/a/flashcard-builder/
 
 ## Local Event Finder
 
-https://resident-place-maritime-crowd.trycloudflare.com/a/local-eventfinder/
+https://tell-panels-por-married.trycloudflare.com/a/local-eventfinder/
 
 ## PyTaskBench
 
-https://resident-place-maritime-crowd.trycloudflare.com/a/py-taskbench/
+https://tell-panels-por-married.trycloudflare.com/a/py-taskbench/
 
 ## Java DeskList
 
-https://resident-place-maritime-crowd.trycloudflare.com/a/java-desklist/
+https://tell-panels-por-married.trycloudflare.com/a/java-desklist/
 
 ## Local Security Audit Tool
 
-https://resident-place-maritime-crowd.trycloudflare.com/a/local-security-audit/
+https://tell-panels-por-married.trycloudflare.com/a/local-security-audit/
 
 ## Local Security Check Utility
 
-https://resident-place-maritime-crowd.trycloudflare.com/a/local-security-check/
+https://tell-panels-por-married.trycloudflare.com/a/local-security-check/
 
 ## Local Task Manager
 
-https://resident-place-maritime-crowd.trycloudflare.com/a/local-task-manager/
+https://tell-panels-por-married.trycloudflare.com/a/local-task-manager/
 
 ## Local Storyboard Creator
 
-https://resident-place-maritime-crowd.trycloudflare.com/a/local-storyboard/
+https://tell-panels-por-married.trycloudflare.com/a/local-storyboard/
 
 ## Local Storyteller
 
-https://resident-place-maritime-crowd.trycloudflare.com/a/local-storyteller/
+https://tell-panels-por-married.trycloudflare.com/a/local-storyteller/
 
 ## Local Agent Management Utility
 
-https://resident-place-maritime-crowd.trycloudflare.com/a/local-agent/
+https://tell-panels-por-married.trycloudflare.com/a/local-agent/
 
 ## Task Coach for Local Task Management
 
-https://resident-place-maritime-crowd.trycloudflare.com/a/py-taskcoach/
+https://tell-panels-por-married.trycloudflare.com/a/py-taskcoach/
 
 ## Local Task Management and Checklist Tool
 
-https://resident-place-maritime-crowd.trycloudflare.com/a/local-taskcoach/
+https://tell-panels-por-married.trycloudflare.com/a/local-taskcoach/
 
 ## Py-Security-Audit
 
-https://resident-place-maritime-crowd.trycloudflare.com/a/py-security-audit/
+https://tell-panels-por-married.trycloudflare.com/a/py-security-audit/
 
 ## Local Marketplace for Handmade Goods and Services
 
-https://resident-place-maritime-crowd.trycloudflare.com/a/local-marketplace/
+https://tell-panels-por-married.trycloudflare.com/a/local-marketplace/
 
 ## Local Code Review Utility
 
-https://resident-place-maritime-crowd.trycloudflare.com/a/local-code-review/
+https://tell-panels-por-married.trycloudflare.com/a/local-code-review/
 
 ## Local Task Coach Manager
 
-https://resident-place-maritime-crowd.trycloudflare.com/a/local-taskcoach-java/
+https://tell-panels-por-married.trycloudflare.com/a/local-taskcoach-java/
 
 ## Local AI Assistant
 
-https://resident-place-maritime-crowd.trycloudflare.com/a/local-assistant/
+https://tell-panels-por-married.trycloudflare.com/a/local-assistant/
