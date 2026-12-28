@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://kirk-vector-customs-thrown.trycloudflare.com/a/py-security-audit/
+https://peter-through-charts-specification.trycloudflare.com/a/py-security-audit/
 
-[Click here to open](https://kirk-vector-customs-thrown.trycloudflare.com/a/py-security-audit/)
+[Click here to open](https://peter-through-charts-specification.trycloudflare.com/a/py-security-audit/)
 
 - Local: http://127.0.0.1:8810/
 - Source: https://github.com/dipak5501/py-security-audit
 - Last feature: —
-- Link updated: 2026-12-28T19:07:51.842Z
+- Link updated: 2026-12-28T19:08:31.099Z

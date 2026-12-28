@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://kirk-vector-customs-thrown.trycloudflare.com/a/local-assistant/
+https://peter-through-charts-specification.trycloudflare.com/a/local-assistant/
 
-[Click here to open](https://kirk-vector-customs-thrown.trycloudflare.com/a/local-assistant/)
+[Click here to open](https://peter-through-charts-specification.trycloudflare.com/a/local-assistant/)
 
 - Local: http://127.0.0.1:8814/
 - Source: https://github.com/dipak5501/local-assistant
 - Last feature: —
-- Link updated: 2026-12-28T19:07:51.847Z
+- Link updated: 2026-12-28T19:08:31.105Z
