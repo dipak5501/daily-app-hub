@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://opposed-partners-inches-suppliers.trycloudflare.com/a/local-security-check/
+https://giant-cancellation-isolation-collectibles.trycloudflare.com/a/local-security-check/
 
-[Click here to open](https://opposed-partners-inches-suppliers.trycloudflare.com/a/local-security-check/)
+[Click here to open](https://giant-cancellation-isolation-collectibles.trycloudflare.com/a/local-security-check/)
 
 - Local: http://127.0.0.1:8803/
 - Source: https://github.com/dipak5501/java-desksec
 - Last feature: Enhance Local Security Check Utility with Modern Trends
-- Link updated: 2026-12-28T20:19:16.811Z
+- Link updated: 2026-12-28T20:19:54.994Z

@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://opposed-partners-inches-suppliers.trycloudflare.com/a/local-task-manager/
+https://giant-cancellation-isolation-collectibles.trycloudflare.com/a/local-task-manager/
 
-[Click here to open](https://opposed-partners-inches-suppliers.trycloudflare.com/a/local-task-manager/)
+[Click here to open](https://giant-cancellation-isolation-collectibles.trycloudflare.com/a/local-task-manager/)
 
 - Local: http://127.0.0.1:8804/
 - Source: https://github.com/dipak5501/local-task-manager
 - Last feature: —
-- Link updated: 2026-12-28T20:19:16.813Z
+- Link updated: 2026-12-28T20:19:54.996Z
