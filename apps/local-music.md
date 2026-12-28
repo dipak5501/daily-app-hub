@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://alter-mere-wit-bring.trycloudflare.com/a/local-music/
+https://his-disable-motorcycles-recovery.trycloudflare.com/a/local-music/
 
-[Click here to open](https://alter-mere-wit-bring.trycloudflare.com/a/local-music/)
+[Click here to open](https://his-disable-motorcycles-recovery.trycloudflare.com/a/local-music/)
 
 - Local: http://127.0.0.1:8790/
 - Source: https://github.com/dipak5501/local-music-explorer
 - Last feature: Enhance Local Music Explorer
-- Link updated: 2026-12-28T21:30:07.175Z
+- Link updated: 2026-12-28T21:30:45.313Z

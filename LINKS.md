@@ -1,115 +1,115 @@
 # Direct links
 
-Updated: 2026-12-28T21:30:07.226Z
+Updated: 2026-12-28T21:30:45.360Z
 
 ## ClearInstall
 
-https://alter-mere-wit-bring.trycloudflare.com/a/clearinstall/
+https://his-disable-motorcycles-recovery.trycloudflare.com/a/clearinstall/
 
 ## Code Snippet Clipper and Organizer
 
-https://alter-mere-wit-bring.trycloudflare.com/a/codeclip/
+https://his-disable-motorcycles-recovery.trycloudflare.com/a/codeclip/
 
 ## Local Wiki Explorer
 
-https://alter-mere-wit-bring.trycloudflare.com/a/local-wiki/
+https://his-disable-motorcycles-recovery.trycloudflare.com/a/local-wiki/
 
 ## Local Music Explorer
 
-https://alter-mere-wit-bring.trycloudflare.com/a/local-music/
+https://his-disable-motorcycles-recovery.trycloudflare.com/a/local-music/
 
 ## Local Crypto Tracker
 
-https://alter-mere-wit-bring.trycloudflare.com/a/local-crypto/
+https://his-disable-motorcycles-recovery.trycloudflare.com/a/local-crypto/
 
 ## Local Artists Directory
 
-https://alter-mere-wit-bring.trycloudflare.com/a/local-artists/
+https://his-disable-motorcycles-recovery.trycloudflare.com/a/local-artists/
 
 ## Code Cleaner
 
-https://alter-mere-wit-bring.trycloudflare.com/a/codecleaner/
+https://his-disable-motorcycles-recovery.trycloudflare.com/a/codecleaner/
 
 ## CleanMyDevice
 
-https://alter-mere-wit-bring.trycloudflare.com/a/cleanmydevice/
+https://his-disable-motorcycles-recovery.trycloudflare.com/a/cleanmydevice/
 
 ## Privacy Guard
 
-https://alter-mere-wit-bring.trycloudflare.com/a/privacy-guard/
+https://his-disable-motorcycles-recovery.trycloudflare.com/a/privacy-guard/
 
 ## Local Safety Hub
 
-https://alter-mere-wit-bring.trycloudflare.com/a/local-safety/
+https://his-disable-motorcycles-recovery.trycloudflare.com/a/local-safety/
 
 ## Local Safety Watch
 
-https://alter-mere-wit-bring.trycloudflare.com/a/local-safety-watch/
+https://his-disable-motorcycles-recovery.trycloudflare.com/a/local-safety-watch/
 
 ## Flashcard Builder for Language Learning
 
-https://alter-mere-wit-bring.trycloudflare.com/a/flashcard-builder/
+https://his-disable-motorcycles-recovery.trycloudflare.com/a/flashcard-builder/
 
 ## Local Event Finder
 
-https://alter-mere-wit-bring.trycloudflare.com/a/local-eventfinder/
+https://his-disable-motorcycles-recovery.trycloudflare.com/a/local-eventfinder/
 
 ## PyTaskBench
 
-https://alter-mere-wit-bring.trycloudflare.com/a/py-taskbench/
+https://his-disable-motorcycles-recovery.trycloudflare.com/a/py-taskbench/
 
 ## Java DeskList
 
-https://alter-mere-wit-bring.trycloudflare.com/a/java-desklist/
+https://his-disable-motorcycles-recovery.trycloudflare.com/a/java-desklist/
 
 ## Local Security Audit Tool
 
-https://alter-mere-wit-bring.trycloudflare.com/a/local-security-audit/
+https://his-disable-motorcycles-recovery.trycloudflare.com/a/local-security-audit/
 
 ## Local Security Check Utility
 
-https://alter-mere-wit-bring.trycloudflare.com/a/local-security-check/
+https://his-disable-motorcycles-recovery.trycloudflare.com/a/local-security-check/
 
 ## Local Task Manager
 
-https://alter-mere-wit-bring.trycloudflare.com/a/local-task-manager/
+https://his-disable-motorcycles-recovery.trycloudflare.com/a/local-task-manager/
 
 ## Local Storyboard Creator
 
-https://alter-mere-wit-bring.trycloudflare.com/a/local-storyboard/
+https://his-disable-motorcycles-recovery.trycloudflare.com/a/local-storyboard/
 
 ## Local Storyteller
 
-https://alter-mere-wit-bring.trycloudflare.com/a/local-storyteller/
+https://his-disable-motorcycles-recovery.trycloudflare.com/a/local-storyteller/
 
 ## Local Agent Management Utility
 
-https://alter-mere-wit-bring.trycloudflare.com/a/local-agent/
+https://his-disable-motorcycles-recovery.trycloudflare.com/a/local-agent/
 
 ## Task Coach for Local Task Management
 
-https://alter-mere-wit-bring.trycloudflare.com/a/py-taskcoach/
+https://his-disable-motorcycles-recovery.trycloudflare.com/a/py-taskcoach/
 
 ## Local Task Management and Checklist Tool
 
-https://alter-mere-wit-bring.trycloudflare.com/a/local-taskcoach/
+https://his-disable-motorcycles-recovery.trycloudflare.com/a/local-taskcoach/
 
 ## Py-Security-Audit
 
-https://alter-mere-wit-bring.trycloudflare.com/a/py-security-audit/
+https://his-disable-motorcycles-recovery.trycloudflare.com/a/py-security-audit/
 
 ## Local Marketplace for Handmade Goods and Services
 
-https://alter-mere-wit-bring.trycloudflare.com/a/local-marketplace/
+https://his-disable-motorcycles-recovery.trycloudflare.com/a/local-marketplace/
 
 ## Local Code Review Utility
 
-https://alter-mere-wit-bring.trycloudflare.com/a/local-code-review/
+https://his-disable-motorcycles-recovery.trycloudflare.com/a/local-code-review/
 
 ## Local Task Coach Manager
 
-https://alter-mere-wit-bring.trycloudflare.com/a/local-taskcoach-java/
+https://his-disable-motorcycles-recovery.trycloudflare.com/a/local-taskcoach-java/
 
 ## Local AI Assistant
 
-https://alter-mere-wit-bring.trycloudflare.com/a/local-assistant/
+https://his-disable-motorcycles-recovery.trycloudflare.com/a/local-assistant/

@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://alter-mere-wit-bring.trycloudflare.com/a/codecleaner/
+https://his-disable-motorcycles-recovery.trycloudflare.com/a/codecleaner/
 
-[Click here to open](https://alter-mere-wit-bring.trycloudflare.com/a/codecleaner/)
+[Click here to open](https://his-disable-motorcycles-recovery.trycloudflare.com/a/codecleaner/)
 
 - Local: http://127.0.0.1:8793/
 - Source: https://github.com/dipak5501/code-cleaner-app
 - Last feature: Enhance Code Cleaner with Modern Tools
-- Link updated: 2026-12-28T21:30:07.180Z
+- Link updated: 2026-12-28T21:30:45.318Z
