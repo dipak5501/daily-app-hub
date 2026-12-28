@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://calgary-fly-guarantee-paris.trycloudflare.com/a/local-task-manager/
+https://clause-privilege-matters-nobody.trycloudflare.com/a/local-task-manager/
 
-[Click here to open](https://calgary-fly-guarantee-paris.trycloudflare.com/a/local-task-manager/)
+[Click here to open](https://clause-privilege-matters-nobody.trycloudflare.com/a/local-task-manager/)
 
 - Local: http://127.0.0.1:8804/
 - Source: https://github.com/dipak5501/local-task-manager
 - Last feature: —
-- Link updated: 2026-12-28T20:20:33.994Z
+- Link updated: 2026-12-28T21:28:07.434Z

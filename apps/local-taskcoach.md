@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://calgary-fly-guarantee-paris.trycloudflare.com/a/local-taskcoach/
+https://clause-privilege-matters-nobody.trycloudflare.com/a/local-taskcoach/
 
-[Click here to open](https://calgary-fly-guarantee-paris.trycloudflare.com/a/local-taskcoach/)
+[Click here to open](https://clause-privilege-matters-nobody.trycloudflare.com/a/local-taskcoach/)
 
 - Local: http://127.0.0.1:8809/
 - Source: —
 - Last feature: Enhance Local Task Management
-- Link updated: 2026-12-28T20:20:34.003Z
+- Link updated: 2026-12-28T21:28:07.502Z
