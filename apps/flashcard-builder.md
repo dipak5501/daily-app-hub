@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://postcard-alias-multimedia-class.trycloudflare.com/a/flashcard-builder/
+https://disabilities-stanley-endless-setup.trycloudflare.com/a/flashcard-builder/
 
-[Click here to open](https://postcard-alias-multimedia-class.trycloudflare.com/a/flashcard-builder/)
+[Click here to open](https://disabilities-stanley-endless-setup.trycloudflare.com/a/flashcard-builder/)
 
 - Local: http://127.0.0.1:8798/
 - Source: https://github.com/dipak5501/lang-flashcards
 - Last feature: Enhance Flashcard Builder with AI and User Feedback
-- Link updated: 2026-12-28T19:01:20.198Z
+- Link updated: 2026-12-28T19:01:58.444Z

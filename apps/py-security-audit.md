@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://postcard-alias-multimedia-class.trycloudflare.com/a/py-security-audit/
+https://disabilities-stanley-endless-setup.trycloudflare.com/a/py-security-audit/
 
-[Click here to open](https://postcard-alias-multimedia-class.trycloudflare.com/a/py-security-audit/)
+[Click here to open](https://disabilities-stanley-endless-setup.trycloudflare.com/a/py-security-audit/)
 
 - Local: http://127.0.0.1:8810/
 - Source: https://github.com/dipak5501/py-security-audit
 - Last feature: —
-- Link updated: 2026-12-28T19:01:20.218Z
+- Link updated: 2026-12-28T19:01:58.462Z

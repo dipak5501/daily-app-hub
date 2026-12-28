@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://postcard-alias-multimedia-class.trycloudflare.com/a/local-eventfinder/
+https://disabilities-stanley-endless-setup.trycloudflare.com/a/local-eventfinder/
 
-[Click here to open](https://postcard-alias-multimedia-class.trycloudflare.com/a/local-eventfinder/)
+[Click here to open](https://disabilities-stanley-endless-setup.trycloudflare.com/a/local-eventfinder/)
 
 - Local: http://127.0.0.1:8799/
 - Source: https://github.com/dipak5501/event-finder-local
 - Last feature: Enhance Local Event Finder
-- Link updated: 2026-12-28T19:01:20.199Z
+- Link updated: 2026-12-28T19:01:58.446Z
