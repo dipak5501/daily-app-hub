@@ -1,115 +1,115 @@
 # Direct links
 
-Updated: 2026-12-28T21:33:58.476Z
+Updated: 2026-12-28T21:34:36.063Z
 
 ## ClearInstall
 
-https://wrap-expansys-critical-unwrap.trycloudflare.com/a/clearinstall/
+https://passengers-soundtrack-income-hugh.trycloudflare.com/a/clearinstall/
 
 ## Code Snippet Clipper and Organizer
 
-https://wrap-expansys-critical-unwrap.trycloudflare.com/a/codeclip/
+https://passengers-soundtrack-income-hugh.trycloudflare.com/a/codeclip/
 
 ## Local Wiki Explorer
 
-https://wrap-expansys-critical-unwrap.trycloudflare.com/a/local-wiki/
+https://passengers-soundtrack-income-hugh.trycloudflare.com/a/local-wiki/
 
 ## Local Music Explorer
 
-https://wrap-expansys-critical-unwrap.trycloudflare.com/a/local-music/
+https://passengers-soundtrack-income-hugh.trycloudflare.com/a/local-music/
 
 ## Local Crypto Tracker
 
-https://wrap-expansys-critical-unwrap.trycloudflare.com/a/local-crypto/
+https://passengers-soundtrack-income-hugh.trycloudflare.com/a/local-crypto/
 
 ## Local Artists Directory
 
-https://wrap-expansys-critical-unwrap.trycloudflare.com/a/local-artists/
+https://passengers-soundtrack-income-hugh.trycloudflare.com/a/local-artists/
 
 ## Code Cleaner
 
-https://wrap-expansys-critical-unwrap.trycloudflare.com/a/codecleaner/
+https://passengers-soundtrack-income-hugh.trycloudflare.com/a/codecleaner/
 
 ## CleanMyDevice
 
-https://wrap-expansys-critical-unwrap.trycloudflare.com/a/cleanmydevice/
+https://passengers-soundtrack-income-hugh.trycloudflare.com/a/cleanmydevice/
 
 ## Privacy Guard
 
-https://wrap-expansys-critical-unwrap.trycloudflare.com/a/privacy-guard/
+https://passengers-soundtrack-income-hugh.trycloudflare.com/a/privacy-guard/
 
 ## Local Safety Hub
 
-https://wrap-expansys-critical-unwrap.trycloudflare.com/a/local-safety/
+https://passengers-soundtrack-income-hugh.trycloudflare.com/a/local-safety/
 
 ## Local Safety Watch
 
-https://wrap-expansys-critical-unwrap.trycloudflare.com/a/local-safety-watch/
+https://passengers-soundtrack-income-hugh.trycloudflare.com/a/local-safety-watch/
 
 ## Flashcard Builder for Language Learning
 
-https://wrap-expansys-critical-unwrap.trycloudflare.com/a/flashcard-builder/
+https://passengers-soundtrack-income-hugh.trycloudflare.com/a/flashcard-builder/
 
 ## Local Event Finder
 
-https://wrap-expansys-critical-unwrap.trycloudflare.com/a/local-eventfinder/
+https://passengers-soundtrack-income-hugh.trycloudflare.com/a/local-eventfinder/
 
 ## PyTaskBench
 
-https://wrap-expansys-critical-unwrap.trycloudflare.com/a/py-taskbench/
+https://passengers-soundtrack-income-hugh.trycloudflare.com/a/py-taskbench/
 
 ## Java DeskList
 
-https://wrap-expansys-critical-unwrap.trycloudflare.com/a/java-desklist/
+https://passengers-soundtrack-income-hugh.trycloudflare.com/a/java-desklist/
 
 ## Local Security Audit Tool
 
-https://wrap-expansys-critical-unwrap.trycloudflare.com/a/local-security-audit/
+https://passengers-soundtrack-income-hugh.trycloudflare.com/a/local-security-audit/
 
 ## Local Security Check Utility
 
-https://wrap-expansys-critical-unwrap.trycloudflare.com/a/local-security-check/
+https://passengers-soundtrack-income-hugh.trycloudflare.com/a/local-security-check/
 
 ## Local Task Manager
 
-https://wrap-expansys-critical-unwrap.trycloudflare.com/a/local-task-manager/
+https://passengers-soundtrack-income-hugh.trycloudflare.com/a/local-task-manager/
 
 ## Local Storyboard Creator
 
-https://wrap-expansys-critical-unwrap.trycloudflare.com/a/local-storyboard/
+https://passengers-soundtrack-income-hugh.trycloudflare.com/a/local-storyboard/
 
 ## Local Storyteller
 
-https://wrap-expansys-critical-unwrap.trycloudflare.com/a/local-storyteller/
+https://passengers-soundtrack-income-hugh.trycloudflare.com/a/local-storyteller/
 
 ## Local Agent Management Utility
 
-https://wrap-expansys-critical-unwrap.trycloudflare.com/a/local-agent/
+https://passengers-soundtrack-income-hugh.trycloudflare.com/a/local-agent/
 
 ## Task Coach for Local Task Management
 
-https://wrap-expansys-critical-unwrap.trycloudflare.com/a/py-taskcoach/
+https://passengers-soundtrack-income-hugh.trycloudflare.com/a/py-taskcoach/
 
 ## Local Task Management and Checklist Tool
 
-https://wrap-expansys-critical-unwrap.trycloudflare.com/a/local-taskcoach/
+https://passengers-soundtrack-income-hugh.trycloudflare.com/a/local-taskcoach/
 
 ## Py-Security-Audit
 
-https://wrap-expansys-critical-unwrap.trycloudflare.com/a/py-security-audit/
+https://passengers-soundtrack-income-hugh.trycloudflare.com/a/py-security-audit/
 
 ## Local Marketplace for Handmade Goods and Services
 
-https://wrap-expansys-critical-unwrap.trycloudflare.com/a/local-marketplace/
+https://passengers-soundtrack-income-hugh.trycloudflare.com/a/local-marketplace/
 
 ## Local Code Review Utility
 
-https://wrap-expansys-critical-unwrap.trycloudflare.com/a/local-code-review/
+https://passengers-soundtrack-income-hugh.trycloudflare.com/a/local-code-review/
 
 ## Local Task Coach Manager
 
-https://wrap-expansys-critical-unwrap.trycloudflare.com/a/local-taskcoach-java/
+https://passengers-soundtrack-income-hugh.trycloudflare.com/a/local-taskcoach-java/
 
 ## Local AI Assistant
 
-https://wrap-expansys-critical-unwrap.trycloudflare.com/a/local-assistant/
+https://passengers-soundtrack-income-hugh.trycloudflare.com/a/local-assistant/

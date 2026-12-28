@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://wrap-expansys-critical-unwrap.trycloudflare.com/a/privacy-guard/
+https://passengers-soundtrack-income-hugh.trycloudflare.com/a/privacy-guard/
 
-[Click here to open](https://wrap-expansys-critical-unwrap.trycloudflare.com/a/privacy-guard/)
+[Click here to open](https://passengers-soundtrack-income-hugh.trycloudflare.com/a/privacy-guard/)
 
 - Local: http://127.0.0.1:8795/
 - Source: https://github.com/dipak5501/privacy-guard
 - Last feature: Enhance Privacy Guard with Cutting-Edge Technologies
-- Link updated: 2026-12-28T21:33:58.434Z
+- Link updated: 2026-12-28T21:34:36.022Z
