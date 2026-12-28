@@ -8,5 +8,5 @@ https://calgary-fly-guarantee-paris.trycloudflare.com/a/local-crypto/
 
 - Local: http://127.0.0.1:8791/
 - Source: https://github.com/dipak5501/crypto-tracker-local
-- Last feature: Enhance Local Crypto Tracker with Real-Time Data and User Feedback
+- Last feature: Update Local Crypto Tracker with Real-Time Data and User Interface Enhancements
 - Link updated: 2026-12-28T20:20:33.975Z
