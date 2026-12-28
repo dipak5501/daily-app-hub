@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://blue-sterling-poet-bird.trycloudflare.com/a/local-marketplace/
+https://bases-spin-lens-equally.trycloudflare.com/a/local-marketplace/
 
-[Click here to open](https://blue-sterling-poet-bird.trycloudflare.com/a/local-marketplace/)
+[Click here to open](https://bases-spin-lens-equally.trycloudflare.com/a/local-marketplace/)
 
 - Local: http://127.0.0.1:8811/
 - Source: https://github.com/dipak5501/java-local-marketplace
 - Last feature: Enhance Local Marketplace with Modern UI and User Engagement
-- Link updated: 2026-12-28T21:32:41.611Z
+- Link updated: 2026-12-28T21:33:19.993Z

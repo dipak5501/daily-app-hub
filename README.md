@@ -2,15 +2,15 @@
 
 Tap any URL below on your **phone or laptop**. No VPN.
 
-**Last refreshed:** 2026-12-28T21:32:41.616Z
+**Last refreshed:** 2026-12-28T21:33:19.999Z
 
 ## Live apps
 
 ### ClearInstall
 
-**https://blue-sterling-poet-bird.trycloudflare.com/a/clearinstall/**
+**https://bases-spin-lens-equally.trycloudflare.com/a/clearinstall/**
 
-[Open ClearInstall](https://blue-sterling-poet-bird.trycloudflare.com/a/clearinstall/)
+[Open ClearInstall](https://bases-spin-lens-equally.trycloudflare.com/a/clearinstall/)
 
 Source: https://github.com/dipak5501/clearinstall
 Local port: `127.0.0.1:8787`
@@ -19,9 +19,9 @@ Local port: `127.0.0.1:8787`
 
 ### Code Snippet Clipper and Organizer
 
-**https://blue-sterling-poet-bird.trycloudflare.com/a/codeclip/**
+**https://bases-spin-lens-equally.trycloudflare.com/a/codeclip/**
 
-[Open Code Snippet Clipper and Organizer](https://blue-sterling-poet-bird.trycloudflare.com/a/codeclip/)
+[Open Code Snippet Clipper and Organizer](https://bases-spin-lens-equally.trycloudflare.com/a/codeclip/)
 
 Source: https://github.com/dipak5501/codeclip-app
 Local port: `127.0.0.1:8788`
@@ -30,9 +30,9 @@ Local port: `127.0.0.1:8788`
 
 ### Local Wiki Explorer
 
-**https://blue-sterling-poet-bird.trycloudflare.com/a/local-wiki/**
+**https://bases-spin-lens-equally.trycloudflare.com/a/local-wiki/**
 
-[Open Local Wiki Explorer](https://blue-sterling-poet-bird.trycloudflare.com/a/local-wiki/)
+[Open Local Wiki Explorer](https://bases-spin-lens-equally.trycloudflare.com/a/local-wiki/)
 
 Source: https://github.com/dipak5501/localwiki-explorer
 Local port: `127.0.0.1:8789`
@@ -41,9 +41,9 @@ Local port: `127.0.0.1:8789`
 
 ### Local Music Explorer
 
-**https://blue-sterling-poet-bird.trycloudflare.com/a/local-music/**
+**https://bases-spin-lens-equally.trycloudflare.com/a/local-music/**
 
-[Open Local Music Explorer](https://blue-sterling-poet-bird.trycloudflare.com/a/local-music/)
+[Open Local Music Explorer](https://bases-spin-lens-equally.trycloudflare.com/a/local-music/)
 
 Source: https://github.com/dipak5501/local-music-explorer
 Local port: `127.0.0.1:8790`
@@ -52,9 +52,9 @@ Local port: `127.0.0.1:8790`
 
 ### Local Crypto Tracker
 
-**https://blue-sterling-poet-bird.trycloudflare.com/a/local-crypto/**
+**https://bases-spin-lens-equally.trycloudflare.com/a/local-crypto/**
 
-[Open Local Crypto Tracker](https://blue-sterling-poet-bird.trycloudflare.com/a/local-crypto/)
+[Open Local Crypto Tracker](https://bases-spin-lens-equally.trycloudflare.com/a/local-crypto/)
 
 Source: https://github.com/dipak5501/crypto-tracker-local
 Local port: `127.0.0.1:8791`
@@ -63,9 +63,9 @@ Local port: `127.0.0.1:8791`
 
 ### Local Artists Directory
 
-**https://blue-sterling-poet-bird.trycloudflare.com/a/local-artists/**
+**https://bases-spin-lens-equally.trycloudflare.com/a/local-artists/**
 
-[Open Local Artists Directory](https://blue-sterling-poet-bird.trycloudflare.com/a/local-artists/)
+[Open Local Artists Directory](https://bases-spin-lens-equally.trycloudflare.com/a/local-artists/)
 
 Source: https://github.com/dipak5501/local-artists-directory
 Local port: `127.0.0.1:8792`
@@ -74,9 +74,9 @@ Local port: `127.0.0.1:8792`
 
 ### Code Cleaner
 
-**https://blue-sterling-poet-bird.trycloudflare.com/a/codecleaner/**
+**https://bases-spin-lens-equally.trycloudflare.com/a/codecleaner/**
 
-[Open Code Cleaner](https://blue-sterling-poet-bird.trycloudflare.com/a/codecleaner/)
+[Open Code Cleaner](https://bases-spin-lens-equally.trycloudflare.com/a/codecleaner/)
 
 Source: https://github.com/dipak5501/code-cleaner-app
 Local port: `127.0.0.1:8793`
@@ -85,9 +85,9 @@ Local port: `127.0.0.1:8793`
 
 ### CleanMyDevice
 
-**https://blue-sterling-poet-bird.trycloudflare.com/a/cleanmydevice/**
+**https://bases-spin-lens-equally.trycloudflare.com/a/cleanmydevice/**
 
-[Open CleanMyDevice](https://blue-sterling-poet-bird.trycloudflare.com/a/cleanmydevice/)
+[Open CleanMyDevice](https://bases-spin-lens-equally.trycloudflare.com/a/cleanmydevice/)
 
 Source: https://github.com/dipak5501/cleanmydevice-local
 Local port: `127.0.0.1:8794`
@@ -96,9 +96,9 @@ Local port: `127.0.0.1:8794`
 
 ### Privacy Guard
 
-**https://blue-sterling-poet-bird.trycloudflare.com/a/privacy-guard/**
+**https://bases-spin-lens-equally.trycloudflare.com/a/privacy-guard/**
 
-[Open Privacy Guard](https://blue-sterling-poet-bird.trycloudflare.com/a/privacy-guard/)
+[Open Privacy Guard](https://bases-spin-lens-equally.trycloudflare.com/a/privacy-guard/)
 
 Source: https://github.com/dipak5501/privacy-guard
 Local port: `127.0.0.1:8795`
@@ -107,9 +107,9 @@ Local port: `127.0.0.1:8795`
 
 ### Local Safety Hub
 
-**https://blue-sterling-poet-bird.trycloudflare.com/a/local-safety/**
+**https://bases-spin-lens-equally.trycloudflare.com/a/local-safety/**
 
-[Open Local Safety Hub](https://blue-sterling-poet-bird.trycloudflare.com/a/local-safety/)
+[Open Local Safety Hub](https://bases-spin-lens-equally.trycloudflare.com/a/local-safety/)
 
 Source: https://github.com/dipak5501/safety-hub
 Local port: `127.0.0.1:8796`
@@ -118,9 +118,9 @@ Local port: `127.0.0.1:8796`
 
 ### Local Safety Watch
 
-**https://blue-sterling-poet-bird.trycloudflare.com/a/local-safety-watch/**
+**https://bases-spin-lens-equally.trycloudflare.com/a/local-safety-watch/**
 
-[Open Local Safety Watch](https://blue-sterling-poet-bird.trycloudflare.com/a/local-safety-watch/)
+[Open Local Safety Watch](https://bases-spin-lens-equally.trycloudflare.com/a/local-safety-watch/)
 
 Source: https://github.com/dipak5501/safety-watch
 Local port: `127.0.0.1:8797`
@@ -129,9 +129,9 @@ Local port: `127.0.0.1:8797`
 
 ### Flashcard Builder for Language Learning
 
-**https://blue-sterling-poet-bird.trycloudflare.com/a/flashcard-builder/**
+**https://bases-spin-lens-equally.trycloudflare.com/a/flashcard-builder/**
 
-[Open Flashcard Builder for Language Learning](https://blue-sterling-poet-bird.trycloudflare.com/a/flashcard-builder/)
+[Open Flashcard Builder for Language Learning](https://bases-spin-lens-equally.trycloudflare.com/a/flashcard-builder/)
 
 Source: https://github.com/dipak5501/lang-flashcards
 Local port: `127.0.0.1:8798`
@@ -140,9 +140,9 @@ Local port: `127.0.0.1:8798`
 
 ### Local Event Finder
 
-**https://blue-sterling-poet-bird.trycloudflare.com/a/local-eventfinder/**
+**https://bases-spin-lens-equally.trycloudflare.com/a/local-eventfinder/**
 
-[Open Local Event Finder](https://blue-sterling-poet-bird.trycloudflare.com/a/local-eventfinder/)
+[Open Local Event Finder](https://bases-spin-lens-equally.trycloudflare.com/a/local-eventfinder/)
 
 Source: https://github.com/dipak5501/event-finder-local
 Local port: `127.0.0.1:8799`
@@ -151,9 +151,9 @@ Local port: `127.0.0.1:8799`
 
 ### PyTaskBench
 
-**https://blue-sterling-poet-bird.trycloudflare.com/a/py-taskbench/**
+**https://bases-spin-lens-equally.trycloudflare.com/a/py-taskbench/**
 
-[Open PyTaskBench](https://blue-sterling-poet-bird.trycloudflare.com/a/py-taskbench/)
+[Open PyTaskBench](https://bases-spin-lens-equally.trycloudflare.com/a/py-taskbench/)
 
 Local port: `127.0.0.1:8800`
 
@@ -161,9 +161,9 @@ Local port: `127.0.0.1:8800`
 
 ### Java DeskList
 
-**https://blue-sterling-poet-bird.trycloudflare.com/a/java-desklist/**
+**https://bases-spin-lens-equally.trycloudflare.com/a/java-desklist/**
 
-[Open Java DeskList](https://blue-sterling-poet-bird.trycloudflare.com/a/java-desklist/)
+[Open Java DeskList](https://bases-spin-lens-equally.trycloudflare.com/a/java-desklist/)
 
 Source: https://github.com/dipak5501/java-desklist
 Local port: `127.0.0.1:8801`
@@ -172,9 +172,9 @@ Local port: `127.0.0.1:8801`
 
 ### Local Security Audit Tool
 
-**https://blue-sterling-poet-bird.trycloudflare.com/a/local-security-audit/**
+**https://bases-spin-lens-equally.trycloudflare.com/a/local-security-audit/**
 
-[Open Local Security Audit Tool](https://blue-sterling-poet-bird.trycloudflare.com/a/local-security-audit/)
+[Open Local Security Audit Tool](https://bases-spin-lens-equally.trycloudflare.com/a/local-security-audit/)
 
 Source: https://github.com/dipak5501/sec-audit-tool
 Local port: `127.0.0.1:8802`
@@ -183,9 +183,9 @@ Local port: `127.0.0.1:8802`
 
 ### Local Security Check Utility
 
-**https://blue-sterling-poet-bird.trycloudflare.com/a/local-security-check/**
+**https://bases-spin-lens-equally.trycloudflare.com/a/local-security-check/**
 
-[Open Local Security Check Utility](https://blue-sterling-poet-bird.trycloudflare.com/a/local-security-check/)
+[Open Local Security Check Utility](https://bases-spin-lens-equally.trycloudflare.com/a/local-security-check/)
 
 Source: https://github.com/dipak5501/java-desksec
 Local port: `127.0.0.1:8803`
@@ -194,9 +194,9 @@ Local port: `127.0.0.1:8803`
 
 ### Local Task Manager
 
-**https://blue-sterling-poet-bird.trycloudflare.com/a/local-task-manager/**
+**https://bases-spin-lens-equally.trycloudflare.com/a/local-task-manager/**
 
-[Open Local Task Manager](https://blue-sterling-poet-bird.trycloudflare.com/a/local-task-manager/)
+[Open Local Task Manager](https://bases-spin-lens-equally.trycloudflare.com/a/local-task-manager/)
 
 Source: https://github.com/dipak5501/local-task-manager
 Local port: `127.0.0.1:8804`
@@ -205,9 +205,9 @@ Local port: `127.0.0.1:8804`
 
 ### Local Storyboard Creator
 
-**https://blue-sterling-poet-bird.trycloudflare.com/a/local-storyboard/**
+**https://bases-spin-lens-equally.trycloudflare.com/a/local-storyboard/**
 
-[Open Local Storyboard Creator](https://blue-sterling-poet-bird.trycloudflare.com/a/local-storyboard/)
+[Open Local Storyboard Creator](https://bases-spin-lens-equally.trycloudflare.com/a/local-storyboard/)
 
 Source: https://github.com/dipak5501/local-storyboard-java
 Local port: `127.0.0.1:8805`
@@ -216,9 +216,9 @@ Local port: `127.0.0.1:8805`
 
 ### Local Storyteller
 
-**https://blue-sterling-poet-bird.trycloudflare.com/a/local-storyteller/**
+**https://bases-spin-lens-equally.trycloudflare.com/a/local-storyteller/**
 
-[Open Local Storyteller](https://blue-sterling-poet-bird.trycloudflare.com/a/local-storyteller/)
+[Open Local Storyteller](https://bases-spin-lens-equally.trycloudflare.com/a/local-storyteller/)
 
 Source: https://github.com/dipak5501/local-storyteller
 Local port: `127.0.0.1:8806`
@@ -227,9 +227,9 @@ Local port: `127.0.0.1:8806`
 
 ### Local Agent Management Utility
 
-**https://blue-sterling-poet-bird.trycloudflare.com/a/local-agent/**
+**https://bases-spin-lens-equally.trycloudflare.com/a/local-agent/**
 
-[Open Local Agent Management Utility](https://blue-sterling-poet-bird.trycloudflare.com/a/local-agent/)
+[Open Local Agent Management Utility](https://bases-spin-lens-equally.trycloudflare.com/a/local-agent/)
 
 Source: https://github.com/dipak5501/local-agent-manager
 Local port: `127.0.0.1:8807`
@@ -238,9 +238,9 @@ Local port: `127.0.0.1:8807`
 
 ### Task Coach for Local Task Management
 
-**https://blue-sterling-poet-bird.trycloudflare.com/a/py-taskcoach/**
+**https://bases-spin-lens-equally.trycloudflare.com/a/py-taskcoach/**
 
-[Open Task Coach for Local Task Management](https://blue-sterling-poet-bird.trycloudflare.com/a/py-taskcoach/)
+[Open Task Coach for Local Task Management](https://bases-spin-lens-equally.trycloudflare.com/a/py-taskcoach/)
 
 Source: https://github.com/dipak5501/task-coach-py
 Local port: `127.0.0.1:8808`
@@ -249,9 +249,9 @@ Local port: `127.0.0.1:8808`
 
 ### Local Task Management and Checklist Tool
 
-**https://blue-sterling-poet-bird.trycloudflare.com/a/local-taskcoach/**
+**https://bases-spin-lens-equally.trycloudflare.com/a/local-taskcoach/**
 
-[Open Local Task Management and Checklist Tool](https://blue-sterling-poet-bird.trycloudflare.com/a/local-taskcoach/)
+[Open Local Task Management and Checklist Tool](https://bases-spin-lens-equally.trycloudflare.com/a/local-taskcoach/)
 
 Local port: `127.0.0.1:8809`
 
@@ -259,9 +259,9 @@ Local port: `127.0.0.1:8809`
 
 ### Py-Security-Audit
 
-**https://blue-sterling-poet-bird.trycloudflare.com/a/py-security-audit/**
+**https://bases-spin-lens-equally.trycloudflare.com/a/py-security-audit/**
 
-[Open Py-Security-Audit](https://blue-sterling-poet-bird.trycloudflare.com/a/py-security-audit/)
+[Open Py-Security-Audit](https://bases-spin-lens-equally.trycloudflare.com/a/py-security-audit/)
 
 Source: https://github.com/dipak5501/py-security-audit
 Local port: `127.0.0.1:8810`
@@ -270,9 +270,9 @@ Local port: `127.0.0.1:8810`
 
 ### Local Marketplace for Handmade Goods and Services
 
-**https://blue-sterling-poet-bird.trycloudflare.com/a/local-marketplace/**
+**https://bases-spin-lens-equally.trycloudflare.com/a/local-marketplace/**
 
-[Open Local Marketplace for Handmade Goods and Services](https://blue-sterling-poet-bird.trycloudflare.com/a/local-marketplace/)
+[Open Local Marketplace for Handmade Goods and Services](https://bases-spin-lens-equally.trycloudflare.com/a/local-marketplace/)
 
 Source: https://github.com/dipak5501/java-local-marketplace
 Local port: `127.0.0.1:8811`
@@ -281,9 +281,9 @@ Local port: `127.0.0.1:8811`
 
 ### Local Code Review Utility
 
-**https://blue-sterling-poet-bird.trycloudflare.com/a/local-code-review/**
+**https://bases-spin-lens-equally.trycloudflare.com/a/local-code-review/**
 
-[Open Local Code Review Utility](https://blue-sterling-poet-bird.trycloudflare.com/a/local-code-review/)
+[Open Local Code Review Utility](https://bases-spin-lens-equally.trycloudflare.com/a/local-code-review/)
 
 Source: https://github.com/dipak5501/local-code-review-util
 Local port: `127.0.0.1:8812`
@@ -292,9 +292,9 @@ Local port: `127.0.0.1:8812`
 
 ### Local Task Coach Manager
 
-**https://blue-sterling-poet-bird.trycloudflare.com/a/local-taskcoach-java/**
+**https://bases-spin-lens-equally.trycloudflare.com/a/local-taskcoach-java/**
 
-[Open Local Task Coach Manager](https://blue-sterling-poet-bird.trycloudflare.com/a/local-taskcoach-java/)
+[Open Local Task Coach Manager](https://bases-spin-lens-equally.trycloudflare.com/a/local-taskcoach-java/)
 
 Source: https://github.com/dipak5501/taskcoach-manager-java
 Local port: `127.0.0.1:8813`
@@ -303,9 +303,9 @@ Local port: `127.0.0.1:8813`
 
 ### Local AI Assistant
 
-**https://blue-sterling-poet-bird.trycloudflare.com/a/local-assistant/**
+**https://bases-spin-lens-equally.trycloudflare.com/a/local-assistant/**
 
-[Open Local AI Assistant](https://blue-sterling-poet-bird.trycloudflare.com/a/local-assistant/)
+[Open Local AI Assistant](https://bases-spin-lens-equally.trycloudflare.com/a/local-assistant/)
 
 Source: https://github.com/dipak5501/local-assistant
 Local port: `127.0.0.1:8814`
