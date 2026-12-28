@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://peter-through-charts-specification.trycloudflare.com/a/local-marketplace/
+https://geek-twist-descending-european.trycloudflare.com/a/local-marketplace/
 
-[Click here to open](https://peter-through-charts-specification.trycloudflare.com/a/local-marketplace/)
+[Click here to open](https://geek-twist-descending-european.trycloudflare.com/a/local-marketplace/)
 
 - Local: http://127.0.0.1:8811/
 - Source: https://github.com/dipak5501/java-local-marketplace
 - Last feature: Enhance Local Marketplace with Modern UI
-- Link updated: 2026-12-28T19:08:31.101Z
+- Link updated: 2026-12-28T19:09:09.578Z
