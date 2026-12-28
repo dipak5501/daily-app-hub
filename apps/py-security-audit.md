@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://only-denied-managing-accurately.trycloudflare.com/a/py-security-audit/
+https://mechanisms-corner-nec-joint.trycloudflare.com/a/py-security-audit/
 
-[Click here to open](https://only-denied-managing-accurately.trycloudflare.com/a/py-security-audit/)
+[Click here to open](https://mechanisms-corner-nec-joint.trycloudflare.com/a/py-security-audit/)
 
 - Local: http://127.0.0.1:8810/
 - Source: https://github.com/dipak5501/py-security-audit
 - Last feature: —
-- Link updated: 2026-12-28T20:18:00.399Z
+- Link updated: 2026-12-28T20:18:38.659Z

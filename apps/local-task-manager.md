@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://only-denied-managing-accurately.trycloudflare.com/a/local-task-manager/
+https://mechanisms-corner-nec-joint.trycloudflare.com/a/local-task-manager/
 
-[Click here to open](https://only-denied-managing-accurately.trycloudflare.com/a/local-task-manager/)
+[Click here to open](https://mechanisms-corner-nec-joint.trycloudflare.com/a/local-task-manager/)
 
 - Local: http://127.0.0.1:8804/
 - Source: https://github.com/dipak5501/local-task-manager
 - Last feature: —
-- Link updated: 2026-12-28T20:18:00.388Z
+- Link updated: 2026-12-28T20:18:38.651Z
