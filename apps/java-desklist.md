@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://recipients-guided-economy-chain.trycloudflare.com/a/java-desklist/
+https://bulletin-portfolio-licensing-killing.trycloudflare.com/a/java-desklist/
 
-[Click here to open](https://recipients-guided-economy-chain.trycloudflare.com/a/java-desklist/)
+[Click here to open](https://bulletin-portfolio-licensing-killing.trycloudflare.com/a/java-desklist/)
 
 - Local: http://127.0.0.1:8801/
 - Source: https://github.com/dipak5501/java-desklist
 - Last feature: Enhancements for Java DeskList
-- Link updated: 2026-12-24T12:08:22.843Z
+- Link updated: 2026-12-28T19:00:40.380Z
