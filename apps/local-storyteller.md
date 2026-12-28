@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://var-wars-babies-limitations.trycloudflare.com/a/local-storyteller/
+https://kirk-vector-customs-thrown.trycloudflare.com/a/local-storyteller/
 
-[Click here to open](https://var-wars-babies-limitations.trycloudflare.com/a/local-storyteller/)
+[Click here to open](https://kirk-vector-customs-thrown.trycloudflare.com/a/local-storyteller/)
 
 - Local: http://127.0.0.1:8806/
 - Source: https://github.com/dipak5501/local-storyteller
 - Last feature: —
-- Link updated: 2026-12-28T19:07:13.313Z
+- Link updated: 2026-12-28T19:07:51.837Z

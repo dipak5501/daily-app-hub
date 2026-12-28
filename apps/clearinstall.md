@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://var-wars-babies-limitations.trycloudflare.com/a/clearinstall/
+https://kirk-vector-customs-thrown.trycloudflare.com/a/clearinstall/
 
-[Click here to open](https://var-wars-babies-limitations.trycloudflare.com/a/clearinstall/)
+[Click here to open](https://kirk-vector-customs-thrown.trycloudflare.com/a/clearinstall/)
 
 - Local: http://127.0.0.1:8787/
 - Source: https://github.com/dipak5501/clearinstall
 - Last feature: Enhance ClearInstall with Modern Security Features
-- Link updated: 2026-12-28T19:07:13.283Z
+- Link updated: 2026-12-28T19:07:51.803Z

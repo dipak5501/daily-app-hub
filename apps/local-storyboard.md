@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://var-wars-babies-limitations.trycloudflare.com/a/local-storyboard/
+https://kirk-vector-customs-thrown.trycloudflare.com/a/local-storyboard/
 
-[Click here to open](https://var-wars-babies-limitations.trycloudflare.com/a/local-storyboard/)
+[Click here to open](https://kirk-vector-customs-thrown.trycloudflare.com/a/local-storyboard/)
 
 - Local: http://127.0.0.1:8805/
 - Source: https://github.com/dipak5501/local-storyboard-java
 - Last feature: Enhance Local Storyboard Creator
-- Link updated: 2026-12-28T19:07:13.312Z
+- Link updated: 2026-12-28T19:07:51.835Z

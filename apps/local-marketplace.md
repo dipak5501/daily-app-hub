@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://var-wars-babies-limitations.trycloudflare.com/a/local-marketplace/
+https://kirk-vector-customs-thrown.trycloudflare.com/a/local-marketplace/
 
-[Click here to open](https://var-wars-babies-limitations.trycloudflare.com/a/local-marketplace/)
+[Click here to open](https://kirk-vector-customs-thrown.trycloudflare.com/a/local-marketplace/)
 
 - Local: http://127.0.0.1:8811/
 - Source: https://github.com/dipak5501/java-local-marketplace
 - Last feature: Enhance Local Marketplace with Modern UI
-- Link updated: 2026-12-28T19:07:13.320Z
+- Link updated: 2026-12-28T19:07:51.843Z

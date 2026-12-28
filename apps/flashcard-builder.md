@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://var-wars-babies-limitations.trycloudflare.com/a/flashcard-builder/
+https://kirk-vector-customs-thrown.trycloudflare.com/a/flashcard-builder/
 
-[Click here to open](https://var-wars-babies-limitations.trycloudflare.com/a/flashcard-builder/)
+[Click here to open](https://kirk-vector-customs-thrown.trycloudflare.com/a/flashcard-builder/)
 
 - Local: http://127.0.0.1:8798/
 - Source: https://github.com/dipak5501/lang-flashcards
 - Last feature: Enhance Flashcard Builder with AI and User Feedback
-- Link updated: 2026-12-28T19:07:13.302Z
+- Link updated: 2026-12-28T19:07:51.821Z

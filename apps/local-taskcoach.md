@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://var-wars-babies-limitations.trycloudflare.com/a/local-taskcoach/
+https://kirk-vector-customs-thrown.trycloudflare.com/a/local-taskcoach/
 
-[Click here to open](https://var-wars-babies-limitations.trycloudflare.com/a/local-taskcoach/)
+[Click here to open](https://kirk-vector-customs-thrown.trycloudflare.com/a/local-taskcoach/)
 
 - Local: http://127.0.0.1:8809/
 - Source: —
 - Last feature: Enhance Local Task Management Tool
-- Link updated: 2026-12-28T19:07:13.316Z
+- Link updated: 2026-12-28T19:07:51.841Z

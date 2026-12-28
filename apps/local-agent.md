@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://var-wars-babies-limitations.trycloudflare.com/a/local-agent/
+https://kirk-vector-customs-thrown.trycloudflare.com/a/local-agent/
 
-[Click here to open](https://var-wars-babies-limitations.trycloudflare.com/a/local-agent/)
+[Click here to open](https://kirk-vector-customs-thrown.trycloudflare.com/a/local-agent/)
 
 - Local: http://127.0.0.1:8807/
 - Source: https://github.com/dipak5501/local-agent-manager
 - Last feature: Enhance Local Agent Management Utility
-- Link updated: 2026-12-28T19:07:13.314Z
+- Link updated: 2026-12-28T19:07:51.839Z

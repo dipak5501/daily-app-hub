@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://var-wars-babies-limitations.trycloudflare.com/a/local-safety/
+https://kirk-vector-customs-thrown.trycloudflare.com/a/local-safety/
 
-[Click here to open](https://var-wars-babies-limitations.trycloudflare.com/a/local-safety/)
+[Click here to open](https://kirk-vector-customs-thrown.trycloudflare.com/a/local-safety/)
 
 - Local: http://127.0.0.1:8796/
 - Source: https://github.com/dipak5501/safety-hub
 - Last feature: Enhance Local Safety Hub with Cutting-Edge Technologies
-- Link updated: 2026-12-28T19:07:13.298Z
+- Link updated: 2026-12-28T19:07:51.818Z
