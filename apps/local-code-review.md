@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://geek-twist-descending-european.trycloudflare.com/a/local-code-review/
+https://preview-hour-supporting-pipes.trycloudflare.com/a/local-code-review/
 
-[Click here to open](https://geek-twist-descending-european.trycloudflare.com/a/local-code-review/)
+[Click here to open](https://preview-hour-supporting-pipes.trycloudflare.com/a/local-code-review/)
 
 - Local: http://127.0.0.1:8812/
 - Source: https://github.com/dipak5501/local-code-review-util
 - Last feature: —
-- Link updated: 2026-12-28T19:09:09.579Z
+- Link updated: 2026-12-28T19:09:48.926Z

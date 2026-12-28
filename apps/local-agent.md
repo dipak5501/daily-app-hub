@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://geek-twist-descending-european.trycloudflare.com/a/local-agent/
+https://preview-hour-supporting-pipes.trycloudflare.com/a/local-agent/
 
-[Click here to open](https://geek-twist-descending-european.trycloudflare.com/a/local-agent/)
+[Click here to open](https://preview-hour-supporting-pipes.trycloudflare.com/a/local-agent/)
 
 - Local: http://127.0.0.1:8807/
 - Source: https://github.com/dipak5501/local-agent-manager
 - Last feature: Enhance Local Agent Management Utility
-- Link updated: 2026-12-28T19:09:09.571Z
+- Link updated: 2026-12-28T19:09:48.917Z
