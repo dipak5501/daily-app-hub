@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://mechanisms-corner-nec-joint.trycloudflare.com/a/local-crypto/
+https://opposed-partners-inches-suppliers.trycloudflare.com/a/local-crypto/
 
-[Click here to open](https://mechanisms-corner-nec-joint.trycloudflare.com/a/local-crypto/)
+[Click here to open](https://opposed-partners-inches-suppliers.trycloudflare.com/a/local-crypto/)
 
 - Local: http://127.0.0.1:8791/
 - Source: https://github.com/dipak5501/crypto-tracker-local
 - Last feature: Enhance Local Crypto Tracker with Real-Time Data and User Feedback
-- Link updated: 2026-12-28T20:18:38.630Z
+- Link updated: 2026-12-28T20:19:16.792Z
