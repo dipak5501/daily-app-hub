@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://cage-chances-tears-enforcement.trycloudflare.com/a/local-assistant/
+https://alter-mere-wit-bring.trycloudflare.com/a/local-assistant/
 
-[Click here to open](https://cage-chances-tears-enforcement.trycloudflare.com/a/local-assistant/)
+[Click here to open](https://alter-mere-wit-bring.trycloudflare.com/a/local-assistant/)
 
 - Local: http://127.0.0.1:8814/
 - Source: https://github.com/dipak5501/local-assistant
 - Last feature: —
-- Link updated: 2026-12-28T21:29:26.466Z
+- Link updated: 2026-12-28T21:30:07.215Z
