@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://peak-apparel-forest-playstation.trycloudflare.com/a/local-crypto/
+https://only-denied-managing-accurately.trycloudflare.com/a/local-crypto/
 
-[Click here to open](https://peak-apparel-forest-playstation.trycloudflare.com/a/local-crypto/)
+[Click here to open](https://only-denied-managing-accurately.trycloudflare.com/a/local-crypto/)
 
 - Local: http://127.0.0.1:8791/
 - Source: https://github.com/dipak5501/crypto-tracker-local
 - Last feature: Enhance Local Crypto Tracker with Real-Time Data and User Feedback
-- Link updated: 2026-12-28T20:17:21.086Z
+- Link updated: 2026-12-28T20:18:00.368Z

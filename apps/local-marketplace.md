@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://peak-apparel-forest-playstation.trycloudflare.com/a/local-marketplace/
+https://only-denied-managing-accurately.trycloudflare.com/a/local-marketplace/
 
-[Click here to open](https://peak-apparel-forest-playstation.trycloudflare.com/a/local-marketplace/)
+[Click here to open](https://only-denied-managing-accurately.trycloudflare.com/a/local-marketplace/)
 
 - Local: http://127.0.0.1:8811/
 - Source: https://github.com/dipak5501/java-local-marketplace
 - Last feature: Enhance Local Marketplace with Modern UI
-- Link updated: 2026-12-28T20:17:21.377Z
+- Link updated: 2026-12-28T20:18:00.400Z

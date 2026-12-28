@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://peak-apparel-forest-playstation.trycloudflare.com/a/py-taskcoach/
+https://only-denied-managing-accurately.trycloudflare.com/a/py-taskcoach/
 
-[Click here to open](https://peak-apparel-forest-playstation.trycloudflare.com/a/py-taskcoach/)
+[Click here to open](https://only-denied-managing-accurately.trycloudflare.com/a/py-taskcoach/)
 
 - Local: http://127.0.0.1:8808/
 - Source: https://github.com/dipak5501/task-coach-py
 - Last feature: —
-- Link updated: 2026-12-28T20:17:21.356Z
+- Link updated: 2026-12-28T20:18:00.395Z

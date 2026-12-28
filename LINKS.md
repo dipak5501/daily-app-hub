@@ -1,115 +1,115 @@
 # Direct links
 
-Updated: 2026-12-28T20:17:21.440Z
+Updated: 2026-12-28T20:18:00.415Z
 
 ## ClearInstall
 
-https://peak-apparel-forest-playstation.trycloudflare.com/a/clearinstall/
+https://only-denied-managing-accurately.trycloudflare.com/a/clearinstall/
 
 ## Code Snippet Clipper and Organizer
 
-https://peak-apparel-forest-playstation.trycloudflare.com/a/codeclip/
+https://only-denied-managing-accurately.trycloudflare.com/a/codeclip/
 
 ## Local Wiki Explorer
 
-https://peak-apparel-forest-playstation.trycloudflare.com/a/local-wiki/
+https://only-denied-managing-accurately.trycloudflare.com/a/local-wiki/
 
 ## Local Music Explorer
 
-https://peak-apparel-forest-playstation.trycloudflare.com/a/local-music/
+https://only-denied-managing-accurately.trycloudflare.com/a/local-music/
 
 ## Local Crypto Tracker
 
-https://peak-apparel-forest-playstation.trycloudflare.com/a/local-crypto/
+https://only-denied-managing-accurately.trycloudflare.com/a/local-crypto/
 
 ## Local Artists Directory
 
-https://peak-apparel-forest-playstation.trycloudflare.com/a/local-artists/
+https://only-denied-managing-accurately.trycloudflare.com/a/local-artists/
 
 ## Code Cleaner
 
-https://peak-apparel-forest-playstation.trycloudflare.com/a/codecleaner/
+https://only-denied-managing-accurately.trycloudflare.com/a/codecleaner/
 
 ## CleanMyDevice
 
-https://peak-apparel-forest-playstation.trycloudflare.com/a/cleanmydevice/
+https://only-denied-managing-accurately.trycloudflare.com/a/cleanmydevice/
 
 ## Privacy Guard
 
-https://peak-apparel-forest-playstation.trycloudflare.com/a/privacy-guard/
+https://only-denied-managing-accurately.trycloudflare.com/a/privacy-guard/
 
 ## Local Safety Hub
 
-https://peak-apparel-forest-playstation.trycloudflare.com/a/local-safety/
+https://only-denied-managing-accurately.trycloudflare.com/a/local-safety/
 
 ## Local Safety Watch
 
-https://peak-apparel-forest-playstation.trycloudflare.com/a/local-safety-watch/
+https://only-denied-managing-accurately.trycloudflare.com/a/local-safety-watch/
 
 ## Flashcard Builder for Language Learning
 
-https://peak-apparel-forest-playstation.trycloudflare.com/a/flashcard-builder/
+https://only-denied-managing-accurately.trycloudflare.com/a/flashcard-builder/
 
 ## Local Event Finder
 
-https://peak-apparel-forest-playstation.trycloudflare.com/a/local-eventfinder/
+https://only-denied-managing-accurately.trycloudflare.com/a/local-eventfinder/
 
 ## PyTaskBench
 
-https://peak-apparel-forest-playstation.trycloudflare.com/a/py-taskbench/
+https://only-denied-managing-accurately.trycloudflare.com/a/py-taskbench/
 
 ## Java DeskList
 
-https://peak-apparel-forest-playstation.trycloudflare.com/a/java-desklist/
+https://only-denied-managing-accurately.trycloudflare.com/a/java-desklist/
 
 ## Local Security Audit Tool
 
-https://peak-apparel-forest-playstation.trycloudflare.com/a/local-security-audit/
+https://only-denied-managing-accurately.trycloudflare.com/a/local-security-audit/
 
 ## Local Security Check Utility
 
-https://peak-apparel-forest-playstation.trycloudflare.com/a/local-security-check/
+https://only-denied-managing-accurately.trycloudflare.com/a/local-security-check/
 
 ## Local Task Manager
 
-https://peak-apparel-forest-playstation.trycloudflare.com/a/local-task-manager/
+https://only-denied-managing-accurately.trycloudflare.com/a/local-task-manager/
 
 ## Local Storyboard Creator
 
-https://peak-apparel-forest-playstation.trycloudflare.com/a/local-storyboard/
+https://only-denied-managing-accurately.trycloudflare.com/a/local-storyboard/
 
 ## Local Storyteller
 
-https://peak-apparel-forest-playstation.trycloudflare.com/a/local-storyteller/
+https://only-denied-managing-accurately.trycloudflare.com/a/local-storyteller/
 
 ## Local Agent Management Utility
 
-https://peak-apparel-forest-playstation.trycloudflare.com/a/local-agent/
+https://only-denied-managing-accurately.trycloudflare.com/a/local-agent/
 
 ## Task Coach for Local Task Management
 
-https://peak-apparel-forest-playstation.trycloudflare.com/a/py-taskcoach/
+https://only-denied-managing-accurately.trycloudflare.com/a/py-taskcoach/
 
 ## Local Task Management and Checklist Tool
 
-https://peak-apparel-forest-playstation.trycloudflare.com/a/local-taskcoach/
+https://only-denied-managing-accurately.trycloudflare.com/a/local-taskcoach/
 
 ## Py-Security-Audit
 
-https://peak-apparel-forest-playstation.trycloudflare.com/a/py-security-audit/
+https://only-denied-managing-accurately.trycloudflare.com/a/py-security-audit/
 
 ## Local Marketplace for Handmade Goods and Services
 
-https://peak-apparel-forest-playstation.trycloudflare.com/a/local-marketplace/
+https://only-denied-managing-accurately.trycloudflare.com/a/local-marketplace/
 
 ## Local Code Review Utility
 
-https://peak-apparel-forest-playstation.trycloudflare.com/a/local-code-review/
+https://only-denied-managing-accurately.trycloudflare.com/a/local-code-review/
 
 ## Local Task Coach Manager
 
-https://peak-apparel-forest-playstation.trycloudflare.com/a/local-taskcoach-java/
+https://only-denied-managing-accurately.trycloudflare.com/a/local-taskcoach-java/
 
 ## Local AI Assistant
 
-https://peak-apparel-forest-playstation.trycloudflare.com/a/local-assistant/
+https://only-denied-managing-accurately.trycloudflare.com/a/local-assistant/
