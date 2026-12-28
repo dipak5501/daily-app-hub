@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://estate-developmental-decade-voted.trycloudflare.com/a/codeclip/
+https://exciting-smoking-engine-laden.trycloudflare.com/a/codeclip/
 
-[Click here to open](https://estate-developmental-decade-voted.trycloudflare.com/a/codeclip/)
+[Click here to open](https://exciting-smoking-engine-laden.trycloudflare.com/a/codeclip/)
 
 - Local: http://127.0.0.1:8788/
 - Source: https://github.com/dipak5501/codeclip-app
 - Last feature: Enhance CodeClip with Modern Features
-- Link updated: 2026-12-28T19:05:15.652Z
+- Link updated: 2026-12-28T19:05:54.580Z

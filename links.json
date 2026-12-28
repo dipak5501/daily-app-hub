@@ -1,257 +1,257 @@
 {
-  "updatedAt": "2026-12-28T19:05:15.697Z",
+  "updatedAt": "2026-12-28T19:05:54.621Z",
   "apps": [
     {
       "slug": "clearinstall",
       "title": "ClearInstall",
       "repo": "dipak5501/clearinstall",
-      "url": "https://estate-developmental-decade-voted.trycloudflare.com/a/clearinstall/",
+      "url": "https://exciting-smoking-engine-laden.trycloudflare.com/a/clearinstall/",
       "port": 8787,
       "lastFeature": "Enhance ClearInstall with Modern Security Features",
-      "updatedAt": "2026-12-28T19:05:15.650Z"
+      "updatedAt": "2026-12-28T19:05:54.578Z"
     },
     {
       "slug": "codeclip",
       "title": "Code Snippet Clipper and Organizer",
       "repo": "dipak5501/codeclip-app",
-      "url": "https://estate-developmental-decade-voted.trycloudflare.com/a/codeclip/",
+      "url": "https://exciting-smoking-engine-laden.trycloudflare.com/a/codeclip/",
       "port": 8788,
       "lastFeature": "Enhance CodeClip with Modern Features",
-      "updatedAt": "2026-12-28T19:05:15.652Z"
+      "updatedAt": "2026-12-28T19:05:54.580Z"
     },
     {
       "slug": "local-wiki",
       "title": "Local Wiki Explorer",
       "repo": "dipak5501/localwiki-explorer",
-      "url": "https://estate-developmental-decade-voted.trycloudflare.com/a/local-wiki/",
+      "url": "https://exciting-smoking-engine-laden.trycloudflare.com/a/local-wiki/",
       "port": 8789,
       "lastFeature": "Enhance Local Wiki Explorer with Trend Signals",
-      "updatedAt": "2026-12-28T19:05:15.653Z"
+      "updatedAt": "2026-12-28T19:05:54.582Z"
     },
     {
       "slug": "local-music",
       "title": "Local Music Explorer",
       "repo": "dipak5501/local-music-explorer",
-      "url": "https://estate-developmental-decade-voted.trycloudflare.com/a/local-music/",
+      "url": "https://exciting-smoking-engine-laden.trycloudflare.com/a/local-music/",
       "port": 8790,
       "lastFeature": "Enhance Local Music Explorer",
-      "updatedAt": "2026-12-28T19:05:15.655Z"
+      "updatedAt": "2026-12-28T19:05:54.583Z"
     },
     {
       "slug": "local-crypto",
       "title": "Local Crypto Tracker",
       "repo": "dipak5501/crypto-tracker-local",
-      "url": "https://estate-developmental-decade-voted.trycloudflare.com/a/local-crypto/",
+      "url": "https://exciting-smoking-engine-laden.trycloudflare.com/a/local-crypto/",
       "port": 8791,
       "lastFeature": "Enhance Local Crypto Tracker with Real-Time Data and User Feedback",
-      "updatedAt": "2026-12-28T19:05:15.656Z"
+      "updatedAt": "2026-12-28T19:05:54.585Z"
     },
     {
       "slug": "local-artists",
       "title": "Local Artists Directory",
       "repo": "dipak5501/local-artists-directory",
-      "url": "https://estate-developmental-decade-voted.trycloudflare.com/a/local-artists/",
+      "url": "https://exciting-smoking-engine-laden.trycloudflare.com/a/local-artists/",
       "port": 8792,
       "lastFeature": "Enhance Local Artists Directory",
-      "updatedAt": "2026-12-28T19:05:15.657Z"
+      "updatedAt": "2026-12-28T19:05:54.586Z"
     },
     {
       "slug": "codecleaner",
       "title": "Code Cleaner",
       "repo": "dipak5501/code-cleaner-app",
-      "url": "https://estate-developmental-decade-voted.trycloudflare.com/a/codecleaner/",
+      "url": "https://exciting-smoking-engine-laden.trycloudflare.com/a/codecleaner/",
       "port": 8793,
       "lastFeature": "Enhance Code Cleaner with Public Trend Signals",
-      "updatedAt": "2026-12-28T19:05:15.659Z"
+      "updatedAt": "2026-12-28T19:05:54.587Z"
     },
     {
       "slug": "cleanmydevice",
       "title": "CleanMyDevice",
       "repo": "dipak5501/cleanmydevice-local",
-      "url": "https://estate-developmental-decade-voted.trycloudflare.com/a/cleanmydevice/",
+      "url": "https://exciting-smoking-engine-laden.trycloudflare.com/a/cleanmydevice/",
       "port": 8794,
       "lastFeature": "Enhancing CleanMyDevice with Public Trend Signals",
-      "updatedAt": "2026-12-28T19:05:15.661Z"
+      "updatedAt": "2026-12-28T19:05:54.589Z"
     },
     {
       "slug": "privacy-guard",
       "title": "Privacy Guard",
       "repo": "dipak5501/privacy-guard",
-      "url": "https://estate-developmental-decade-voted.trycloudflare.com/a/privacy-guard/",
+      "url": "https://exciting-smoking-engine-laden.trycloudflare.com/a/privacy-guard/",
       "port": 8795,
       "lastFeature": "Enhance Privacy Guard with AI Risk Detection",
-      "updatedAt": "2026-12-28T19:05:15.662Z"
+      "updatedAt": "2026-12-28T19:05:54.590Z"
     },
     {
       "slug": "local-safety",
       "title": "Local Safety Hub",
       "repo": "dipak5501/safety-hub",
-      "url": "https://estate-developmental-decade-voted.trycloudflare.com/a/local-safety/",
+      "url": "https://exciting-smoking-engine-laden.trycloudflare.com/a/local-safety/",
       "port": 8796,
       "lastFeature": "Enhance Local Safety Hub with Cutting-Edge Technologies",
-      "updatedAt": "2026-12-28T19:05:15.663Z"
+      "updatedAt": "2026-12-28T19:05:54.592Z"
     },
     {
       "slug": "local-safety-watch",
       "title": "Local Safety Watch",
       "repo": "dipak5501/safety-watch",
-      "url": "https://estate-developmental-decade-voted.trycloudflare.com/a/local-safety-watch/",
+      "url": "https://exciting-smoking-engine-laden.trycloudflare.com/a/local-safety-watch/",
       "port": 8797,
       "lastFeature": "Enhance Local Safety Watch with Cutting-Edge Features",
-      "updatedAt": "2026-12-28T19:05:15.665Z"
+      "updatedAt": "2026-12-28T19:05:54.594Z"
     },
     {
       "slug": "flashcard-builder",
       "title": "Flashcard Builder for Language Learning",
       "repo": "dipak5501/lang-flashcards",
-      "url": "https://estate-developmental-decade-voted.trycloudflare.com/a/flashcard-builder/",
+      "url": "https://exciting-smoking-engine-laden.trycloudflare.com/a/flashcard-builder/",
       "port": 8798,
       "lastFeature": "Enhance Flashcard Builder with AI and User Feedback",
-      "updatedAt": "2026-12-28T19:05:15.667Z"
+      "updatedAt": "2026-12-28T19:05:54.595Z"
     },
     {
       "slug": "local-eventfinder",
       "title": "Local Event Finder",
       "repo": "dipak5501/event-finder-local",
-      "url": "https://estate-developmental-decade-voted.trycloudflare.com/a/local-eventfinder/",
+      "url": "https://exciting-smoking-engine-laden.trycloudflare.com/a/local-eventfinder/",
       "port": 8799,
       "lastFeature": "Enhance Local Event Finder",
-      "updatedAt": "2026-12-28T19:05:15.668Z"
+      "updatedAt": "2026-12-28T19:05:54.597Z"
     },
     {
       "slug": "py-taskbench",
       "title": "PyTaskBench",
       "repo": null,
-      "url": "https://estate-developmental-decade-voted.trycloudflare.com/a/py-taskbench/",
+      "url": "https://exciting-smoking-engine-laden.trycloudflare.com/a/py-taskbench/",
       "port": 8800,
       "lastFeature": null,
-      "updatedAt": "2026-12-28T19:05:15.670Z"
+      "updatedAt": "2026-12-28T19:05:54.599Z"
     },
     {
       "slug": "java-desklist",
       "title": "Java DeskList",
       "repo": "dipak5501/java-desklist",
-      "url": "https://estate-developmental-decade-voted.trycloudflare.com/a/java-desklist/",
+      "url": "https://exciting-smoking-engine-laden.trycloudflare.com/a/java-desklist/",
       "port": 8801,
       "lastFeature": "Enhancements for Java DeskList",
-      "updatedAt": "2026-12-28T19:05:15.671Z"
+      "updatedAt": "2026-12-28T19:05:54.600Z"
     },
     {
       "slug": "local-security-audit",
       "title": "Local Security Audit Tool",
       "repo": "dipak5501/sec-audit-tool",
-      "url": "https://estate-developmental-decade-voted.trycloudflare.com/a/local-security-audit/",
+      "url": "https://exciting-smoking-engine-laden.trycloudflare.com/a/local-security-audit/",
       "port": 8802,
       "lastFeature": null,
-      "updatedAt": "2026-12-28T19:05:15.673Z"
+      "updatedAt": "2026-12-28T19:05:54.602Z"
     },
     {
       "slug": "local-security-check",
       "title": "Local Security Check Utility",
       "repo": "dipak5501/java-desksec",
-      "url": "https://estate-developmental-decade-voted.trycloudflare.com/a/local-security-check/",
+      "url": "https://exciting-smoking-engine-laden.trycloudflare.com/a/local-security-check/",
       "port": 8803,
       "lastFeature": "Enhance Local Security Check Utility with Modern Trends",
-      "updatedAt": "2026-12-28T19:05:15.676Z"
+      "updatedAt": "2026-12-28T19:05:54.603Z"
     },
     {
       "slug": "local-task-manager",
       "title": "Local Task Manager",
       "repo": "dipak5501/local-task-manager",
-      "url": "https://estate-developmental-decade-voted.trycloudflare.com/a/local-task-manager/",
+      "url": "https://exciting-smoking-engine-laden.trycloudflare.com/a/local-task-manager/",
       "port": 8804,
       "lastFeature": null,
-      "updatedAt": "2026-12-28T19:05:15.677Z"
+      "updatedAt": "2026-12-28T19:05:54.605Z"
     },
     {
       "slug": "local-storyboard",
       "title": "Local Storyboard Creator",
       "repo": "dipak5501/local-storyboard-java",
-      "url": "https://estate-developmental-decade-voted.trycloudflare.com/a/local-storyboard/",
+      "url": "https://exciting-smoking-engine-laden.trycloudflare.com/a/local-storyboard/",
       "port": 8805,
       "lastFeature": "Enhance Local Storyboard Creator",
-      "updatedAt": "2026-12-28T19:05:15.680Z"
+      "updatedAt": "2026-12-28T19:05:54.606Z"
     },
     {
       "slug": "local-storyteller",
       "title": "Local Storyteller",
       "repo": "dipak5501/local-storyteller",
-      "url": "https://estate-developmental-decade-voted.trycloudflare.com/a/local-storyteller/",
+      "url": "https://exciting-smoking-engine-laden.trycloudflare.com/a/local-storyteller/",
       "port": 8806,
       "lastFeature": null,
-      "updatedAt": "2026-12-28T19:05:15.681Z"
+      "updatedAt": "2026-12-28T19:05:54.608Z"
     },
     {
       "slug": "local-agent",
       "title": "Local Agent Management Utility",
       "repo": "dipak5501/local-agent-manager",
-      "url": "https://estate-developmental-decade-voted.trycloudflare.com/a/local-agent/",
+      "url": "https://exciting-smoking-engine-laden.trycloudflare.com/a/local-agent/",
       "port": 8807,
       "lastFeature": "Enhance Local Agent Management Utility",
-      "updatedAt": "2026-12-28T19:05:15.683Z"
+      "updatedAt": "2026-12-28T19:05:54.610Z"
     },
     {
       "slug": "py-taskcoach",
       "title": "Task Coach for Local Task Management",
       "repo": "dipak5501/task-coach-py",
-      "url": "https://estate-developmental-decade-voted.trycloudflare.com/a/py-taskcoach/",
+      "url": "https://exciting-smoking-engine-laden.trycloudflare.com/a/py-taskcoach/",
       "port": 8808,
       "lastFeature": null,
-      "updatedAt": "2026-12-28T19:05:15.684Z"
+      "updatedAt": "2026-12-28T19:05:54.611Z"
     },
     {
       "slug": "local-taskcoach",
       "title": "Local Task Management and Checklist Tool",
       "repo": null,
-      "url": "https://estate-developmental-decade-voted.trycloudflare.com/a/local-taskcoach/",
+      "url": "https://exciting-smoking-engine-laden.trycloudflare.com/a/local-taskcoach/",
       "port": 8809,
       "lastFeature": "Enhance Local Task Management Tool",
-      "updatedAt": "2026-12-28T19:05:15.686Z"
+      "updatedAt": "2026-12-28T19:05:54.613Z"
     },
     {
       "slug": "py-security-audit",
       "title": "Py-Security-Audit",
       "repo": "dipak5501/py-security-audit",
-      "url": "https://estate-developmental-decade-voted.trycloudflare.com/a/py-security-audit/",
+      "url": "https://exciting-smoking-engine-laden.trycloudflare.com/a/py-security-audit/",
       "port": 8810,
       "lastFeature": null,
-      "updatedAt": "2026-12-28T19:05:15.688Z"
+      "updatedAt": "2026-12-28T19:05:54.614Z"
     },
     {
       "slug": "local-marketplace",
       "title": "Local Marketplace for Handmade Goods and Services",
       "repo": "dipak5501/java-local-marketplace",
-      "url": "https://estate-developmental-decade-voted.trycloudflare.com/a/local-marketplace/",
+      "url": "https://exciting-smoking-engine-laden.trycloudflare.com/a/local-marketplace/",
       "port": 8811,
       "lastFeature": "Enhance Local Marketplace with Modern UI",
-      "updatedAt": "2026-12-28T19:05:15.689Z"
+      "updatedAt": "2026-12-28T19:05:54.615Z"
     },
     {
       "slug": "local-code-review",
       "title": "Local Code Review Utility",
       "repo": "dipak5501/local-code-review-util",
-      "url": "https://estate-developmental-decade-voted.trycloudflare.com/a/local-code-review/",
+      "url": "https://exciting-smoking-engine-laden.trycloudflare.com/a/local-code-review/",
       "port": 8812,
       "lastFeature": null,
-      "updatedAt": "2026-12-28T19:05:15.692Z"
+      "updatedAt": "2026-12-28T19:05:54.617Z"
     },
     {
       "slug": "local-taskcoach-java",
       "title": "Local Task Coach Manager",
       "repo": "dipak5501/taskcoach-manager-java",
-      "url": "https://estate-developmental-decade-voted.trycloudflare.com/a/local-taskcoach-java/",
+      "url": "https://exciting-smoking-engine-laden.trycloudflare.com/a/local-taskcoach-java/",
       "port": 8813,
       "lastFeature": "Enhance Local Task Coach Manager",
-      "updatedAt": "2026-12-28T19:05:15.694Z"
+      "updatedAt": "2026-12-28T19:05:54.618Z"
     },
     {
       "slug": "local-assistant",
       "title": "Local AI Assistant",
       "repo": "dipak5501/local-assistant",
-      "url": "https://estate-developmental-decade-voted.trycloudflare.com/a/local-assistant/",
+      "url": "https://exciting-smoking-engine-laden.trycloudflare.com/a/local-assistant/",
       "port": 8814,
       "lastFeature": null,
-      "updatedAt": "2026-12-28T19:05:15.696Z"
+      "updatedAt": "2026-12-28T19:05:54.620Z"
     }
   ]
 }
