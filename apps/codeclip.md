@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://preview-hour-supporting-pipes.trycloudflare.com/a/codeclip/
+https://peak-apparel-forest-playstation.trycloudflare.com/a/codeclip/
 
-[Click here to open](https://preview-hour-supporting-pipes.trycloudflare.com/a/codeclip/)
+[Click here to open](https://peak-apparel-forest-playstation.trycloudflare.com/a/codeclip/)
 
 - Local: http://127.0.0.1:8788/
 - Source: https://github.com/dipak5501/codeclip-app
 - Last feature: Enhance CodeClip with Modern Features
-- Link updated: 2026-12-28T19:09:48.887Z
+- Link updated: 2026-12-28T20:17:21.064Z
