@@ -1,115 +1,115 @@
 # Direct links
 
-Updated: 2026-12-28T19:06:35.128Z
+Updated: 2026-12-28T19:07:13.336Z
 
 ## ClearInstall
 
-https://turner-prisoner-mass-pub.trycloudflare.com/a/clearinstall/
+https://var-wars-babies-limitations.trycloudflare.com/a/clearinstall/
 
 ## Code Snippet Clipper and Organizer
 
-https://turner-prisoner-mass-pub.trycloudflare.com/a/codeclip/
+https://var-wars-babies-limitations.trycloudflare.com/a/codeclip/
 
 ## Local Wiki Explorer
 
-https://turner-prisoner-mass-pub.trycloudflare.com/a/local-wiki/
+https://var-wars-babies-limitations.trycloudflare.com/a/local-wiki/
 
 ## Local Music Explorer
 
-https://turner-prisoner-mass-pub.trycloudflare.com/a/local-music/
+https://var-wars-babies-limitations.trycloudflare.com/a/local-music/
 
 ## Local Crypto Tracker
 
-https://turner-prisoner-mass-pub.trycloudflare.com/a/local-crypto/
+https://var-wars-babies-limitations.trycloudflare.com/a/local-crypto/
 
 ## Local Artists Directory
 
-https://turner-prisoner-mass-pub.trycloudflare.com/a/local-artists/
+https://var-wars-babies-limitations.trycloudflare.com/a/local-artists/
 
 ## Code Cleaner
 
-https://turner-prisoner-mass-pub.trycloudflare.com/a/codecleaner/
+https://var-wars-babies-limitations.trycloudflare.com/a/codecleaner/
 
 ## CleanMyDevice
 
-https://turner-prisoner-mass-pub.trycloudflare.com/a/cleanmydevice/
+https://var-wars-babies-limitations.trycloudflare.com/a/cleanmydevice/
 
 ## Privacy Guard
 
-https://turner-prisoner-mass-pub.trycloudflare.com/a/privacy-guard/
+https://var-wars-babies-limitations.trycloudflare.com/a/privacy-guard/
 
 ## Local Safety Hub
 
-https://turner-prisoner-mass-pub.trycloudflare.com/a/local-safety/
+https://var-wars-babies-limitations.trycloudflare.com/a/local-safety/
 
 ## Local Safety Watch
 
-https://turner-prisoner-mass-pub.trycloudflare.com/a/local-safety-watch/
+https://var-wars-babies-limitations.trycloudflare.com/a/local-safety-watch/
 
 ## Flashcard Builder for Language Learning
 
-https://turner-prisoner-mass-pub.trycloudflare.com/a/flashcard-builder/
+https://var-wars-babies-limitations.trycloudflare.com/a/flashcard-builder/
 
 ## Local Event Finder
 
-https://turner-prisoner-mass-pub.trycloudflare.com/a/local-eventfinder/
+https://var-wars-babies-limitations.trycloudflare.com/a/local-eventfinder/
 
 ## PyTaskBench
 
-https://turner-prisoner-mass-pub.trycloudflare.com/a/py-taskbench/
+https://var-wars-babies-limitations.trycloudflare.com/a/py-taskbench/
 
 ## Java DeskList
 
-https://turner-prisoner-mass-pub.trycloudflare.com/a/java-desklist/
+https://var-wars-babies-limitations.trycloudflare.com/a/java-desklist/
 
 ## Local Security Audit Tool
 
-https://turner-prisoner-mass-pub.trycloudflare.com/a/local-security-audit/
+https://var-wars-babies-limitations.trycloudflare.com/a/local-security-audit/
 
 ## Local Security Check Utility
 
-https://turner-prisoner-mass-pub.trycloudflare.com/a/local-security-check/
+https://var-wars-babies-limitations.trycloudflare.com/a/local-security-check/
 
 ## Local Task Manager
 
-https://turner-prisoner-mass-pub.trycloudflare.com/a/local-task-manager/
+https://var-wars-babies-limitations.trycloudflare.com/a/local-task-manager/
 
 ## Local Storyboard Creator
 
-https://turner-prisoner-mass-pub.trycloudflare.com/a/local-storyboard/
+https://var-wars-babies-limitations.trycloudflare.com/a/local-storyboard/
 
 ## Local Storyteller
 
-https://turner-prisoner-mass-pub.trycloudflare.com/a/local-storyteller/
+https://var-wars-babies-limitations.trycloudflare.com/a/local-storyteller/
 
 ## Local Agent Management Utility
 
-https://turner-prisoner-mass-pub.trycloudflare.com/a/local-agent/
+https://var-wars-babies-limitations.trycloudflare.com/a/local-agent/
 
 ## Task Coach for Local Task Management
 
-https://turner-prisoner-mass-pub.trycloudflare.com/a/py-taskcoach/
+https://var-wars-babies-limitations.trycloudflare.com/a/py-taskcoach/
 
 ## Local Task Management and Checklist Tool
 
-https://turner-prisoner-mass-pub.trycloudflare.com/a/local-taskcoach/
+https://var-wars-babies-limitations.trycloudflare.com/a/local-taskcoach/
 
 ## Py-Security-Audit
 
-https://turner-prisoner-mass-pub.trycloudflare.com/a/py-security-audit/
+https://var-wars-babies-limitations.trycloudflare.com/a/py-security-audit/
 
 ## Local Marketplace for Handmade Goods and Services
 
-https://turner-prisoner-mass-pub.trycloudflare.com/a/local-marketplace/
+https://var-wars-babies-limitations.trycloudflare.com/a/local-marketplace/
 
 ## Local Code Review Utility
 
-https://turner-prisoner-mass-pub.trycloudflare.com/a/local-code-review/
+https://var-wars-babies-limitations.trycloudflare.com/a/local-code-review/
 
 ## Local Task Coach Manager
 
-https://turner-prisoner-mass-pub.trycloudflare.com/a/local-taskcoach-java/
+https://var-wars-babies-limitations.trycloudflare.com/a/local-taskcoach-java/
 
 ## Local AI Assistant
 
-https://turner-prisoner-mass-pub.trycloudflare.com/a/local-assistant/
+https://var-wars-babies-limitations.trycloudflare.com/a/local-assistant/

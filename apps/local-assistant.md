@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://turner-prisoner-mass-pub.trycloudflare.com/a/local-assistant/
+https://var-wars-babies-limitations.trycloudflare.com/a/local-assistant/
 
-[Click here to open](https://turner-prisoner-mass-pub.trycloudflare.com/a/local-assistant/)
+[Click here to open](https://var-wars-babies-limitations.trycloudflare.com/a/local-assistant/)
 
 - Local: http://127.0.0.1:8814/
 - Source: https://github.com/dipak5501/local-assistant
 - Last feature: —
-- Link updated: 2026-12-28T19:06:35.118Z
+- Link updated: 2026-12-28T19:07:13.325Z
