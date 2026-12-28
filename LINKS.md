@@ -1,115 +1,115 @@
 # Direct links
 
-Updated: 2026-12-28T21:31:24.456Z
+Updated: 2026-12-28T21:32:02.465Z
 
 ## ClearInstall
 
-https://holidays-reproduction-committee-blackberry.trycloudflare.com/a/clearinstall/
+https://bug-workplace-soviet-recording.trycloudflare.com/a/clearinstall/
 
 ## Code Snippet Clipper and Organizer
 
-https://holidays-reproduction-committee-blackberry.trycloudflare.com/a/codeclip/
+https://bug-workplace-soviet-recording.trycloudflare.com/a/codeclip/
 
 ## Local Wiki Explorer
 
-https://holidays-reproduction-committee-blackberry.trycloudflare.com/a/local-wiki/
+https://bug-workplace-soviet-recording.trycloudflare.com/a/local-wiki/
 
 ## Local Music Explorer
 
-https://holidays-reproduction-committee-blackberry.trycloudflare.com/a/local-music/
+https://bug-workplace-soviet-recording.trycloudflare.com/a/local-music/
 
 ## Local Crypto Tracker
 
-https://holidays-reproduction-committee-blackberry.trycloudflare.com/a/local-crypto/
+https://bug-workplace-soviet-recording.trycloudflare.com/a/local-crypto/
 
 ## Local Artists Directory
 
-https://holidays-reproduction-committee-blackberry.trycloudflare.com/a/local-artists/
+https://bug-workplace-soviet-recording.trycloudflare.com/a/local-artists/
 
 ## Code Cleaner
 
-https://holidays-reproduction-committee-blackberry.trycloudflare.com/a/codecleaner/
+https://bug-workplace-soviet-recording.trycloudflare.com/a/codecleaner/
 
 ## CleanMyDevice
 
-https://holidays-reproduction-committee-blackberry.trycloudflare.com/a/cleanmydevice/
+https://bug-workplace-soviet-recording.trycloudflare.com/a/cleanmydevice/
 
 ## Privacy Guard
 
-https://holidays-reproduction-committee-blackberry.trycloudflare.com/a/privacy-guard/
+https://bug-workplace-soviet-recording.trycloudflare.com/a/privacy-guard/
 
 ## Local Safety Hub
 
-https://holidays-reproduction-committee-blackberry.trycloudflare.com/a/local-safety/
+https://bug-workplace-soviet-recording.trycloudflare.com/a/local-safety/
 
 ## Local Safety Watch
 
-https://holidays-reproduction-committee-blackberry.trycloudflare.com/a/local-safety-watch/
+https://bug-workplace-soviet-recording.trycloudflare.com/a/local-safety-watch/
 
 ## Flashcard Builder for Language Learning
 
-https://holidays-reproduction-committee-blackberry.trycloudflare.com/a/flashcard-builder/
+https://bug-workplace-soviet-recording.trycloudflare.com/a/flashcard-builder/
 
 ## Local Event Finder
 
-https://holidays-reproduction-committee-blackberry.trycloudflare.com/a/local-eventfinder/
+https://bug-workplace-soviet-recording.trycloudflare.com/a/local-eventfinder/
 
 ## PyTaskBench
 
-https://holidays-reproduction-committee-blackberry.trycloudflare.com/a/py-taskbench/
+https://bug-workplace-soviet-recording.trycloudflare.com/a/py-taskbench/
 
 ## Java DeskList
 
-https://holidays-reproduction-committee-blackberry.trycloudflare.com/a/java-desklist/
+https://bug-workplace-soviet-recording.trycloudflare.com/a/java-desklist/
 
 ## Local Security Audit Tool
 
-https://holidays-reproduction-committee-blackberry.trycloudflare.com/a/local-security-audit/
+https://bug-workplace-soviet-recording.trycloudflare.com/a/local-security-audit/
 
 ## Local Security Check Utility
 
-https://holidays-reproduction-committee-blackberry.trycloudflare.com/a/local-security-check/
+https://bug-workplace-soviet-recording.trycloudflare.com/a/local-security-check/
 
 ## Local Task Manager
 
-https://holidays-reproduction-committee-blackberry.trycloudflare.com/a/local-task-manager/
+https://bug-workplace-soviet-recording.trycloudflare.com/a/local-task-manager/
 
 ## Local Storyboard Creator
 
-https://holidays-reproduction-committee-blackberry.trycloudflare.com/a/local-storyboard/
+https://bug-workplace-soviet-recording.trycloudflare.com/a/local-storyboard/
 
 ## Local Storyteller
 
-https://holidays-reproduction-committee-blackberry.trycloudflare.com/a/local-storyteller/
+https://bug-workplace-soviet-recording.trycloudflare.com/a/local-storyteller/
 
 ## Local Agent Management Utility
 
-https://holidays-reproduction-committee-blackberry.trycloudflare.com/a/local-agent/
+https://bug-workplace-soviet-recording.trycloudflare.com/a/local-agent/
 
 ## Task Coach for Local Task Management
 
-https://holidays-reproduction-committee-blackberry.trycloudflare.com/a/py-taskcoach/
+https://bug-workplace-soviet-recording.trycloudflare.com/a/py-taskcoach/
 
 ## Local Task Management and Checklist Tool
 
-https://holidays-reproduction-committee-blackberry.trycloudflare.com/a/local-taskcoach/
+https://bug-workplace-soviet-recording.trycloudflare.com/a/local-taskcoach/
 
 ## Py-Security-Audit
 
-https://holidays-reproduction-committee-blackberry.trycloudflare.com/a/py-security-audit/
+https://bug-workplace-soviet-recording.trycloudflare.com/a/py-security-audit/
 
 ## Local Marketplace for Handmade Goods and Services
 
-https://holidays-reproduction-committee-blackberry.trycloudflare.com/a/local-marketplace/
+https://bug-workplace-soviet-recording.trycloudflare.com/a/local-marketplace/
 
 ## Local Code Review Utility
 
-https://holidays-reproduction-committee-blackberry.trycloudflare.com/a/local-code-review/
+https://bug-workplace-soviet-recording.trycloudflare.com/a/local-code-review/
 
 ## Local Task Coach Manager
 
-https://holidays-reproduction-committee-blackberry.trycloudflare.com/a/local-taskcoach-java/
+https://bug-workplace-soviet-recording.trycloudflare.com/a/local-taskcoach-java/
 
 ## Local AI Assistant
 
-https://holidays-reproduction-committee-blackberry.trycloudflare.com/a/local-assistant/
+https://bug-workplace-soviet-recording.trycloudflare.com/a/local-assistant/
