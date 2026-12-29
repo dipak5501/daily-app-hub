@@ -8,5 +8,5 @@ https://titans-preparing-greetings-buffer.trycloudflare.com/a/local-taskcoach-ja
 
 - Local: http://127.0.0.1:8813/
 - Source: https://github.com/dipak5501/taskcoach-manager-java
-- Last feature: Enhancements for Local Task Coach Manager
+- Last feature: Enhance Local Task Coach Manager
 - Link updated: 2026-12-28T22:43:27.164Z
