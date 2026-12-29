@@ -8,5 +8,5 @@ https://titans-preparing-greetings-buffer.trycloudflare.com/a/flashcard-builder/
 
 - Local: http://127.0.0.1:8798/
 - Source: https://github.com/dipak5501/lang-flashcards
-- Last feature: Enhance Flashcard Builder with Modern UI and User Feedback
+- Last feature: Enhance Flashcard Builder with Modern Trends
 - Link updated: 2026-12-28T22:43:26.897Z
