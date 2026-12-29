@@ -8,5 +8,5 @@ https://titans-preparing-greetings-buffer.trycloudflare.com/a/privacy-guard/
 
 - Local: http://127.0.0.1:8795/
 - Source: https://github.com/dipak5501/privacy-guard
-- Last feature: Enhance Privacy Guard with Cutting-Edge Features
+- Last feature: Enhance Privacy Guard with Trend Signals
 - Link updated: 2026-12-28T22:43:26.815Z
