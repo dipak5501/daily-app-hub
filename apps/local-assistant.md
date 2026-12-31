@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://inches-executed-tags-summary.trycloudflare.com/a/local-assistant/
+https://handles-thought-indicated-ons.trycloudflare.com/a/local-assistant/
 
-[Click here to open](https://inches-executed-tags-summary.trycloudflare.com/a/local-assistant/)
+[Click here to open](https://handles-thought-indicated-ons.trycloudflare.com/a/local-assistant/)
 
 - Local: http://127.0.0.1:8814/
 - Source: https://github.com/dipak5501/local-assistant
 - Last feature: —
-- Link updated: 2026-12-31T13:11:50.001Z
+- Link updated: 2026-12-31T13:12:29.309Z

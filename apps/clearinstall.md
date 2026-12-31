@@ -2,11 +2,11 @@
 
 ## Open this app
 
-https://inches-executed-tags-summary.trycloudflare.com/a/clearinstall/
+https://handles-thought-indicated-ons.trycloudflare.com/a/clearinstall/
 
-[Click here to open](https://inches-executed-tags-summary.trycloudflare.com/a/clearinstall/)
+[Click here to open](https://handles-thought-indicated-ons.trycloudflare.com/a/clearinstall/)
 
 - Local: http://127.0.0.1:8787/
 - Source: https://github.com/dipak5501/clearinstall
 - Last feature: Enhance ClearInstall with Modern Security Insights
-- Link updated: 2026-12-31T13:11:49.959Z
+- Link updated: 2026-12-31T13:12:29.258Z
