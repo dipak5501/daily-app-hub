@@ -1,115 +1,115 @@
 # Direct links
 
-Updated: 2026-12-31T11:08:59.065Z
+Updated: 2026-12-31T13:11:11.892Z
 
 ## ClearInstall
 
-https://titans-preparing-greetings-buffer.trycloudflare.com/a/clearinstall/
+https://conferencing-processed-gmt-bargains.trycloudflare.com/a/clearinstall/
 
 ## Code Snippet Clipper and Organizer
 
-https://titans-preparing-greetings-buffer.trycloudflare.com/a/codeclip/
+https://conferencing-processed-gmt-bargains.trycloudflare.com/a/codeclip/
 
 ## Local Wiki Explorer
 
-https://titans-preparing-greetings-buffer.trycloudflare.com/a/local-wiki/
+https://conferencing-processed-gmt-bargains.trycloudflare.com/a/local-wiki/
 
 ## Local Music Explorer
 
-https://titans-preparing-greetings-buffer.trycloudflare.com/a/local-music/
+https://conferencing-processed-gmt-bargains.trycloudflare.com/a/local-music/
 
 ## Local Crypto Tracker
 
-https://titans-preparing-greetings-buffer.trycloudflare.com/a/local-crypto/
+https://conferencing-processed-gmt-bargains.trycloudflare.com/a/local-crypto/
 
 ## Local Artists Directory
 
-https://titans-preparing-greetings-buffer.trycloudflare.com/a/local-artists/
+https://conferencing-processed-gmt-bargains.trycloudflare.com/a/local-artists/
 
 ## Code Cleaner
 
-https://titans-preparing-greetings-buffer.trycloudflare.com/a/codecleaner/
+https://conferencing-processed-gmt-bargains.trycloudflare.com/a/codecleaner/
 
 ## CleanMyDevice
 
-https://titans-preparing-greetings-buffer.trycloudflare.com/a/cleanmydevice/
+https://conferencing-processed-gmt-bargains.trycloudflare.com/a/cleanmydevice/
 
 ## Privacy Guard
 
-https://titans-preparing-greetings-buffer.trycloudflare.com/a/privacy-guard/
+https://conferencing-processed-gmt-bargains.trycloudflare.com/a/privacy-guard/
 
 ## Local Safety Hub
 
-https://titans-preparing-greetings-buffer.trycloudflare.com/a/local-safety/
+https://conferencing-processed-gmt-bargains.trycloudflare.com/a/local-safety/
 
 ## Local Safety Watch
 
-https://titans-preparing-greetings-buffer.trycloudflare.com/a/local-safety-watch/
+https://conferencing-processed-gmt-bargains.trycloudflare.com/a/local-safety-watch/
 
 ## Flashcard Builder for Language Learning
 
-https://titans-preparing-greetings-buffer.trycloudflare.com/a/flashcard-builder/
+https://conferencing-processed-gmt-bargains.trycloudflare.com/a/flashcard-builder/
 
 ## Local Event Finder
 
-https://titans-preparing-greetings-buffer.trycloudflare.com/a/local-eventfinder/
+https://conferencing-processed-gmt-bargains.trycloudflare.com/a/local-eventfinder/
 
 ## PyTaskBench
 
-https://titans-preparing-greetings-buffer.trycloudflare.com/a/py-taskbench/
+https://conferencing-processed-gmt-bargains.trycloudflare.com/a/py-taskbench/
 
 ## Java DeskList
 
-https://titans-preparing-greetings-buffer.trycloudflare.com/a/java-desklist/
+https://conferencing-processed-gmt-bargains.trycloudflare.com/a/java-desklist/
 
 ## Local Security Audit Tool
 
-https://titans-preparing-greetings-buffer.trycloudflare.com/a/local-security-audit/
+https://conferencing-processed-gmt-bargains.trycloudflare.com/a/local-security-audit/
 
 ## Local Security Check Utility
 
-https://titans-preparing-greetings-buffer.trycloudflare.com/a/local-security-check/
+https://conferencing-processed-gmt-bargains.trycloudflare.com/a/local-security-check/
 
 ## Local Task Manager
 
-https://titans-preparing-greetings-buffer.trycloudflare.com/a/local-task-manager/
+https://conferencing-processed-gmt-bargains.trycloudflare.com/a/local-task-manager/
 
 ## Local Storyboard Creator
 
-https://titans-preparing-greetings-buffer.trycloudflare.com/a/local-storyboard/
+https://conferencing-processed-gmt-bargains.trycloudflare.com/a/local-storyboard/
 
 ## Local Storyteller
 
-https://titans-preparing-greetings-buffer.trycloudflare.com/a/local-storyteller/
+https://conferencing-processed-gmt-bargains.trycloudflare.com/a/local-storyteller/
 
 ## Local Agent Management Utility
 
-https://titans-preparing-greetings-buffer.trycloudflare.com/a/local-agent/
+https://conferencing-processed-gmt-bargains.trycloudflare.com/a/local-agent/
 
 ## Task Coach for Local Task Management
 
-https://titans-preparing-greetings-buffer.trycloudflare.com/a/py-taskcoach/
+https://conferencing-processed-gmt-bargains.trycloudflare.com/a/py-taskcoach/
 
 ## Local Task Management and Checklist Tool
 
-https://titans-preparing-greetings-buffer.trycloudflare.com/a/local-taskcoach/
+https://conferencing-processed-gmt-bargains.trycloudflare.com/a/local-taskcoach/
 
 ## Py-Security-Audit
 
-https://titans-preparing-greetings-buffer.trycloudflare.com/a/py-security-audit/
+https://conferencing-processed-gmt-bargains.trycloudflare.com/a/py-security-audit/
 
 ## Local Marketplace for Handmade Goods and Services
 
-https://titans-preparing-greetings-buffer.trycloudflare.com/a/local-marketplace/
+https://conferencing-processed-gmt-bargains.trycloudflare.com/a/local-marketplace/
 
 ## Local Code Review Utility
 
-https://titans-preparing-greetings-buffer.trycloudflare.com/a/local-code-review/
+https://conferencing-processed-gmt-bargains.trycloudflare.com/a/local-code-review/
 
 ## Local Task Coach Manager
 
-https://titans-preparing-greetings-buffer.trycloudflare.com/a/local-taskcoach-java/
+https://conferencing-processed-gmt-bargains.trycloudflare.com/a/local-taskcoach-java/
 
 ## Local AI Assistant
 
-https://titans-preparing-greetings-buffer.trycloudflare.com/a/local-assistant/
+https://conferencing-processed-gmt-bargains.trycloudflare.com/a/local-assistant/
