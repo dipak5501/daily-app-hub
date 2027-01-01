@@ -8,5 +8,5 @@ https://handles-thought-indicated-ons.trycloudflare.com/a/codecleaner/
 
 - Local: http://127.0.0.1:8793/
 - Source: https://github.com/dipak5501/code-cleaner-app
-- Last feature: Enhance Code Cleaner with Trend Insights
+- Last feature: Enhance Code Cleaner with Trend Signals
 - Link updated: 2026-12-31T13:12:29.267Z
